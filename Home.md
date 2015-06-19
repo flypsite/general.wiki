@@ -8,4 +8,4 @@ Eine FlypSite wächst dynamisch, ein iFrame normalerweise nicht. [Ab jetzt schon
 
 Derzeit entwickeln wir eine **neue Collector-Seite**, mit besonderem Fokus auf aussagekräftige Meldungen bei Collector-Fehlern (z.B. Ratelimit-Meldungen von Twitter...).
 
-Das Thema **Auto-Weiterleiten und Filtern** ist ebenfalls in Arbeit. Cool stuff coming! [Codename Plumber2](Filter-Modify)
+Das Thema **Auto-Weiterleiten und Filtern** ist ebenfalls in Arbeit. Cool stuff coming! Codename Plumber2...
