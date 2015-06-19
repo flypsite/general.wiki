@@ -1,4 +1,4 @@
-## Kollektoren ##
+## Die Collectors-Seite ##
 
 Die Collectors-Seite ist der Maschinenraum von FlypSite. Hier stellen wir Ihnen alle Mittel bereit, um aus den Sozialen Medien (und einigen mehr...) die Inhalte zu sammeln, die Sie für Ihre Berichterstattung brauchen.
 
