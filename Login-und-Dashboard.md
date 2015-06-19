@@ -26,3 +26,19 @@ Nach der Auswahl eines Events finden Sie auf dem Dashboard folgende Information 
 * Links zum FLYPSITE-Plugin (Chrome & Firefox)
 * Link zum Löschen des Events
 * Embed-Code für die zum Event gehörenden Clients
+
+***
+
+## Menüs (auf allen Backend-Seiten)
+In der Menuleiste oben links finden Sie Informationen zu Ihrem Account:
+
+![User-Menü](handbuch/usermenu.png)
+
+* Ihr  persönlicher Username.
+* Über “Account” gelangen Sie in die Account-Einstellungen, in denen Sie u.a. ihr Passwort und ihre E-Mail-Adresse ändern können.
+* Sofern Sie die Berechtigung haben, können Sie über “Manage Authors” neue Benutzer hinzufügen und deren Accountdetails editieren.
+* Über “Logout” loggen Sie sich aus dem FlypSite-Backend aus.
+
+Oben rechts in der Menüleiste steht der Name Ihrer Firma oder Redaktion. Wenn Sie zu mehreren Redaktionen gehören, können Sie mithilfe des DropDown-Menüs zwischen diesen wechseln.
+
+![Owner-Menü](handbuch/ownermenu.png)
