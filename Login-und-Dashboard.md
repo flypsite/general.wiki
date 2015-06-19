@@ -2,16 +2,27 @@
 Rufen Sie in einem standardkonformen Browser (Chrome, Firefox, Safari) das Backend unter https://flyphq.com auf.
 Füllen Sie im Log-in-Dialog die Felder entsprechend Ihrer Zugangsdaten aus und loggen Sie sich ein.
 
-***Noch keine Zugangsdaten?***
+***Noch keine Zugangsdaten?*** *Bitte wenden Sie sich an die FlypSite-Verantwortlichen Ihrer Redaktion: Sie können Sie einfach zur Mitarbeit einladen!*
 
-*Bitte wenden Sie sich an die FlypSite-Verantwortlichen Ihrer Redaktion: Sie können Sie einfach zur Mitarbeit einladen!*
+***Noch kein FlypSite-Kunde?*** *Bitte wenden Sie sich an joachim@viergleicheins.de für einen Testzugang!*
 
-***Noch kein FlypSite-Kunde?***
+***Warum ist MSIE nicht auf der Liste der unterstützten Browser?*** *Alte Versionen von MSIE können und wollen wir nicht unterstützen; aktuelle könnten funktionieren – werden von uns aber nicht explizit supportet. Warum? Weil wir selbst auch keinen MSIE nutzen... Sorry!*
 
-*Bitte wenden Sie sich an joachim@viergleicheins.de für einen Testzugang!*
-
-***Warum ist MSIE nicht auf der Liste der unterstützten Browser?***
-
-*Alte Versionen von MSIE können und wollen wir nicht unterstützen; aktuelle könnten funktionieren – werden von uns aber nicht explizit supportet. Warum? Weil wir selbst auch keinen MSIE nutzen... Sorry!*
+***
 
 ## Das Dashboard ##
+*Oder: Wo bin ich und geht es uns gut?*
+
+
+Nach dem erfolgreichen Einloggen befinden Sie sich auf dem Dashboard. Wählen Sie aus der rechten Liste den Event aus, den sie bearbeiten möchten. Sie können die Liste der Events auch filtern, oder dort einen neuen Event anlegen. 
+Nach der Auswahl eines Events finden Sie auf dem Dashboard folgende Information und Links:
+
+* Start- und Endzeitpunkt ihres Events
+* Live-Statistik
+* Status der Kollektoren
+* vorhandene Clients
+* Email-Adresse des Events
+* Token des Browser-Plugins und des Maongo-Players
+* Links zum FLYPSITE-Plugin (Chrome & Firefox)
+* Link zum Löschen des Events
+* Embed-Code für die zum Event gehörenden Clients
