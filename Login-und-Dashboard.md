@@ -13,8 +13,10 @@ Füllen Sie im Log-in-Dialog die Felder entsprechend Ihrer Zugangsdaten aus und 
 ## Das Dashboard ##
 *Oder: Wo bin ich und geht es uns gut?*
 
-
 Nach dem erfolgreichen Einloggen befinden Sie sich auf dem Dashboard. Wählen Sie aus der rechten Liste den Event aus, den sie bearbeiten möchten. Sie können die Liste der Events auch filtern, oder dort einen neuen Event anlegen. 
+
+***Und was ist eigentlich ein Event? [hier](FlypSite-Events)***
+
 Nach der Auswahl eines Events finden Sie auf dem Dashboard folgende Information und Links:
 
 * Start- und Endzeitpunkt ihres Events
