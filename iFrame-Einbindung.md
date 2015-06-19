@@ -1,0 +1,45 @@
+Eine FlypSite wächst dynamisch, ein iFrame normalerweise nicht. Die folgende Lösung erlaubt, aus der FlypSite die benötigte Größe an die aufnehmende Seite zu kommunizieren. Dank an Robert Lenz von Mandarin Medien für den Hinweis auf `postMessage`.
+
+Das folgende Script ist in jedem Event unter der URL `http://event.owner.flyp.tv/g/js/iframe/growing.js` erreichbar und soll in der aufnehmenden Seite an der Stelle eingebunden werden, wo die FlypSite erscheinen soll:
+
+	<script id="f_frame" 
+	src="http://elbjazz15.fkpscorpio.flyp.tv/g/js/iframe/growing.js">
+	</script>
+
+Funktionen:
+* erstellt einen eindeutig benannten iFrame und übergibt den Parameter allowmessaging, der die Resize-Funktionen im FlypSite-Client aktiviert
+* erstellt einen Event-Listener, der das `postMessage` aus dem FlypSite-iframe verarbeitet
+* sendet die aktuelle Scroll-Position an den FlypSite-iFrame
+* sendet ein `postMessage` in den FlypSite-iFrame, um dort das Nachladen von weiteren Nachrichten anzustoßen
+
+
+
+Der Code im Einzelnen:
+
+	(function () {
+		var f_eventurl = document.getElementById('f_frame').getAttribute('src').match(/\/([^\/]+?)\//)[1];
+		var f_body     = document.body, f_html = document.documentElement, f_allowed = false;
+		var f_frameid  = "flypsiteFrame" + Math.round(Math.random()*10e15);
+		document.write('<iframe id="'+ f_frameid +'" class="flypsiteFrame" frameborder="0" src="//'+ f_eventurl +'/?'+ f_frameid +'" width="100%" scrolling="no" seamless="seamless"></iframe>');
+
+		window.addEventListener('message', function(e) {
+			var message = e.data;
+			var marr = message.split(':');
+			var el = document.getElementById(f_frameid);
+			el.style.height = (marr[1]) + "px";
+			f_allowed = true;
+		});
+
+		window.addEventListener('scroll', function(e){
+			var f_height = Math.max( f_body.scrollHeight, f_body.offsetHeight, f_html.clientHeight, f_html.scrollHeight, f_html.offsetHeight );
+			document.getElementById(f_frameid).contentWindow.postMessage('frame-top:' + document.getElementById(f_frameid).getBoundingClientRect().top, '*');
+			if (window.pageYOffset > f_height - window.innerHeight - 130 && f_allowed) {
+				document.getElementById(f_frameid).contentWindow.postMessage('load-more', '*');
+				f_allowed = false;
+			}
+		});
+	}());
+
+Getestet auf allen aktuellen Desktop-Browsern (OSX und Win: FF, Chrome, Safari) und MSIE ab Version 9, auf iOS 7 und 8, Android 4.3, ChromeOS.
+
+Testseiten: http://developer.flyp.tv/if.html, http://developer.flyp.tv/iflist.html.
