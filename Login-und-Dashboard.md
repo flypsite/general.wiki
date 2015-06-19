@@ -47,6 +47,6 @@ Oben rechts in der Menüleiste steht der Name Ihrer Firma oder Redaktion. Wenn S
 
 #### Direktlink zum Client des aktuellen Events ####
 
-![Owner-Menü](handbuch/direktlink.png)
+![Direktlink](handbuch/direktlink.png)
 
 Klicken Sie auf den Eventnamen rechts oben, um von jeder Backend-Seite aus den aktuellen Client aufzurufen. 
