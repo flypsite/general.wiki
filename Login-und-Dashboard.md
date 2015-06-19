@@ -44,3 +44,9 @@ In der Menuleiste oben links finden Sie Informationen zu Ihrem Account:
 Oben rechts in der Menüleiste steht der Name Ihrer Firma oder Redaktion. Wenn Sie zu mehreren Redaktionen gehören, können Sie mithilfe des DropDown-Menüs zwischen diesen wechseln.
 
 ![Owner-Menü](handbuch/ownermenu.png)
+
+#### Direktlink zum Client des aktuellen Events ####
+
+![Owner-Menü](handbuch/direktlink.png)
+
+Klicken Sie auf den Eventnamen rechts oben, um von jeder Backend-Seite aus den aktuellen Client aufzurufen. 
