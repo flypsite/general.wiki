@@ -2,7 +2,8 @@ Welcome to the FlypSite wiki!
 
 ## FlypSite Tipps & Tricks ##
 
-Eine FlypSite wächst dynamisch, ein iFrame normalerweise nicht. [Ab jetzt schon](Dynamischer-iFrame-leicht-gemacht)...
+* Eine FlypSite wächst dynamisch, ein iFrame normalerweise nicht. [Ab jetzt schon](Dynamischer-iFrame-leicht-gemacht)...
+* Die neu entstehende Version des FlypSite-Handbuchs ist [hier](FlypSite-Handbuch) zu finden.
 
 ## Milestones in work ##
 
