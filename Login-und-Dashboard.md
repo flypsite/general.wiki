@@ -13,3 +13,5 @@ Füllen Sie im Log-in-Dialog die Felder entsprechend Ihrer Zugangsdaten aus und 
 ***Warum ist MSIE nicht auf der Liste der unterstützten Browser?***
 
 *Alte Versionen von MSIE können und wollen wir nicht unterstützen; aktuelle könnten funktionieren – werden von uns aber nicht explizit supportet. Warum? Weil wir selbst auch keinen MSIE nutzen... Sorry!*
+
+## Das Dashboard ##
