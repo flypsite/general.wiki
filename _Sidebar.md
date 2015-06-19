@@ -1,7 +1,6 @@
 ## [Home](../) ##
 ## [Willkommen bei FlypSite](FlypSite-Handbuch) ##
-1. [Los gehts](Login)
-1. [Dashboard](Dashboard)
+1. [Login und Dashboard](Login-und-Dashboard)
 1. [FlypSite-Events](FlypSite-Events)
 1. [Kollektoren](Kollektoren)
 1. [Browser-Plugin](Browser-Plugin)
