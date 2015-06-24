@@ -1,5 +1,5 @@
 ## [Home](../) ##
-1. [Datenschutzerklärung](Datenverarbeitung-und-Datenschutz)
+* [Datenschutzerklärung](Datenverarbeitung-und-Datenschutz)
 
 ## [Willkommen bei FlypSite](FlypSite-Handbuch) ##
 1. [Login und Dashboard](Login-und-Dashboard)
