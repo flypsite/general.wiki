@@ -1,5 +1,7 @@
 ## FlypSite: Technische und organisatorische Maßnahmen nach BDSG ##
 
+Stand: 26.11.2014
+
 ### Funktionsweise von FlypSite
 
 FlypSite ist ein Live-CMS zur Berichterstattung aus den sozialen Medien. Es umfasst
