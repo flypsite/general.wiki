@@ -16,9 +16,9 @@ Kunden können das System auf Eventbasis oder dauerhaft als Software-as-a-Servic
 
 Die Server für den Betrieb von FlypSite befinden sich in gesicherten Rechenzentren in Deutschland; es handelt sich um sog. "Dedicated Server" (Rootserver) der Firma 1&1 Internet AG in Montabaur.
 
-  * [[https://hosting.1und1.de/Gtc?linkId=ct.nav.gtc|1&1: AGB]]
-  * [[https://hosting.1und1.de/TcRootserver?linkId=ct.lnk.agbserver|1&1: Besondere Geschäftsbedingungen Server]]
-  * {{:flypsite:datenschutzerklaerung:toms_nach_bdsg.pdf|1&1: Technische und organisatorische Maßnahmen nach Anlage zu §9 BDSG}} (interner Link, PDF beiliegend)
+  * [1&1: AGB](https://hosting.1und1.de/Gtc?linkId=ct.nav.gtc)
+  * [1&1: Besondere Geschäftsbedingungen Server](https://hosting.1und1.de/TcRootserver?linkId=ct.lnk.agbserver)
+  * [1&1: Technische und organisatorische Maßnahmen nach Anlage zu §9 BDSG, PDF](../toms_nach_bdsg.pdf)
 
 
 ### Nachrichten einsammeln ###
@@ -30,21 +30,21 @@ Die hier eingesammelten Daten werden von Usern in den Angeboten von Drittanbiete
 ##### Liste der Drittanbieter-Services: #####
 
   * Twitter: 
-    * [[https://twitter.com/privacy|Datenschutz]]
-    * [[https://about.twitter.com/de/press/brand-assets|Anzeigen von Tweets und anderen Twitter Inhalten]]
-    * [[https://support.twitter.com/articles/318867-richtlinien-fur-die-verwendung-von-tweets-in-broadcasts|Richtlinien für die Verwendung von Tweets in Broadcasts]]
+    * [Datenschutz](https://twitter.com/privacy)
+    * [Anzeigen von Tweets und anderen Twitter Inhalten](https://about.twitter.com/de/press/brand-assets)
+    * [Richtlinien für die Verwendung von Tweets in Broadcasts](https://support.twitter.com/articles/318867-richtlinien-fur-die-verwendung-von-tweets-in-broadcasts)
   * Facebook: 
-    * [[https://de-de.facebook.com/about/privacy/|Datenschutz]]
-    * [[http://de-de.facebook.com/terms.php?locale=DE|Teilen deiner Inhalte und Informationen]]
+    * [Datenschutz](https://de-de.facebook.com/about/privacy/)
+    * [Teilen deiner Inhalte und Informationen](http://de-de.facebook.com/terms.php?locale=DE)
   * Instagram: 
-    * [[https://help.instagram.com/155833707900388/|Datenschutz]]
-    * [[http://instagram.com/about/legal/terms/api/|API Terms of Use]]
+    * [Datenschutz](https://help.instagram.com/155833707900388/)
+    * [API Terms of Use](http://instagram.com/about/legal/terms/api/)
   * Google+ / Youtube: 
-    * [[http://www.google.com/intl/de/policies/privacy/|Datenschutz]]
-    * [[http://www.google.com/intl/en/policies/terms/|Your Content in our Services]]
+    * [Datenschutz](http://www.google.com/intl/de/policies/privacy/)
+    * [Your Content in our Services](http://www.google.com/intl/en/policies/terms/)
   * Vine: 
-    * [[https://vine.co/privacy|Datenschutz]]
-    * [[https://vine.co/logo|Displaying Vine videos]]
+    * [Datenschutz](https://vine.co/privacy)
+    * [Displaying Vine videos](https://vine.co/logo)
 
 
 
@@ -80,7 +80,7 @@ FlypSite benutzt standardmässig keine Zählpixel, bietet den Kunden aber die M�
 ##### Websocket #####
 FlypSite benutzt die Websocket-Technologie, um Inhalte zeitnah an den Webbrowser zu liefern. Dabei bedient sich 4=1 des Dienstes Pusher.com. Durch Pusher.com werden 3rd-Party-Cookies für die Domänen pusherapp.com und pusher.com gesetzt.
 
-  * Pusher.com [[https://pusher.com/legal/privacy|Datenschutz]], [[http://pusher.com/legal/terms|AGB]]
+  * Pusher.com [Datenschutz](https://pusher.com/legal/privacy), [AGB](http://pusher.com/legal/terms)
 
 ##### Cookies #####
 
