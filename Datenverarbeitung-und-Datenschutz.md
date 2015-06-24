@@ -1,4 +1,4 @@
-# Datenverarbeitung und Datenschutz FlypSite
+# FlypSite: Technische und organisatorische Maßnahmen nach BDSG
 
 ### Funktionsweise von FlypSite
 
