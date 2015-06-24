@@ -1,5 +1,7 @@
 ## FlypSite: Technische und organisatorische Maßnahmen nach BDSG ##
 
+Stand: 26.11.2014
+
 ### Funktionsweise von FlypSite
 
 FlypSite ist ein Live-CMS zur Berichterstattung aus den sozialen Medien. Es umfasst
@@ -18,7 +20,7 @@ Die Server für den Betrieb von FlypSite befinden sich in gesicherten Rechenzent
 
   * [1&1: AGB](https://hosting.1und1.de/Gtc?linkId=ct.nav.gtc)
   * [1&1: Besondere Geschäftsbedingungen Server](https://hosting.1und1.de/TcRootserver?linkId=ct.lnk.agbserver)
-  * [1&1: Technische und organisatorische Maßnahmen nach Anlage zu §9 BDSG, PDF](../toms_nach_bdsg.pdf)
+  * [1&1: Technische und organisatorische Maßnahmen nach Anlage zu §9 BDSG, PDF](../TOMs_nach_BDSG.PDF)
 
 
 ### Nachrichten einsammeln ###
