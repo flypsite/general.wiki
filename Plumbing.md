@@ -2,6 +2,8 @@
 
 ### Scripting Joints
 
+Global Variable: message
+
 Message Properties
 - headline
 - text
