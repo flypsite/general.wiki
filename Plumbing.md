@@ -2,7 +2,8 @@
 
 ### Scripting Joints
 
-Global Variable: message
+* log() Globale Funktion
+* message Globales Objekt
 
 Message Properties
 - headline
@@ -12,6 +13,10 @@ Message Properties
 - style
 - size
 
+### Nashorn Engine Scripting
 
+* log() Globale Funktion
+* message Globales Objekt
+* engine Globales Objekt
 
 
