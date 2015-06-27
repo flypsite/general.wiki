@@ -3,6 +3,7 @@ Welcome to the FlypSite wiki!
 ## FlypSite Tipps & Tricks ##
 
 * Eine FlypSite wächst dynamisch, ein iFrame normalerweise nicht. [Ab jetzt schon](Dynamischer-iFrame-leicht-gemacht)...
+* QR-Code gefällig? Das ist [einfach](QR-Code-als-Bild-einbinden)...
 * Die neu entstehende Version des FlypSite-Handbuchs ist [hier](FlypSite-Handbuch) zu finden.
 
 ## Milestones in work ##
