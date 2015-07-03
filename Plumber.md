@@ -78,12 +78,10 @@ Ein einfache Filter wie oben soll ebenfalls zentral wirksam sein (kein #berlin, 
 	var outputs = { 'B': /alster/gi, 'C': /food/gi, 'D': /work/gi };  // Routing-RegExes für die einzelnen Ausgänge
 	var defaultoutput = 'A';
 
-	var tex = message.text;
 	var routed = false;
-
-	if (tex.match(excludes) == null) {
+	if (message.text.match(excludes) == null) {
 	  for (var o in outputs) {
-		if (t.match(outputs[o]) != null) {
+		if (message.text.match(outputs[o]) != null) {
 		  routed = true;
 		  engine.flush(message, o);
 		}
