@@ -2,11 +2,13 @@
 
 Im "Plumber" genannten Tool (erreichbar im Hauptmenü für alle "Experten", für normale Autoren nicht sichtbar) können Sie selbst Klempner spielen: Verbinden Sie Quellen und Listen und routen Sie so automatisch die Nachrichten; filtern Sie nach verschiedenen Kriterien; oder legen Sie eine eigene `Engine` an, in der Sie FlypSite-Nachrichten auf mehrere Ausgänge routen können.
 
-### Pfeile ziehen ###
+### Pfeile ziehen, Pfeile löschen ###
 
 Wenn Sie den Plumber öffnen, Sehen Sie, dass bereits einige Standard-Weiterleitungen verlegt sind: Beispielsweise weisen die Quellen (`SOURCE`) `mail`, `import` und `poll` auf die Liste (`STREAM`) `Importe, Polls und Mails`, die Sie auch im Publisher sehen. Die Quelle `incoming` zeigt auf die Liste `Eingang`.
 
 Diese Verbindungen sind im Plumber editierbar, und sie können selbst weitere anlegen, auch auf Listen, die Sie unter dem Menüpunkt `Streams` selbst anlegen können.
+
+Sie können die meisten Pfeile im Plumber löschen, in dem Sie auf den Pfeil klicken und den Löschen-Dialog bestätigen. Weiterleitungen, die auf der Collectors-Seite angelegt wurden, müssen auch dort entfernt werden.
 
 ### Filter, Modifier, Clone Message ###
 
