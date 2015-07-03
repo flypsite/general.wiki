@@ -85,4 +85,4 @@ Ein einfache Filter wie oben soll ebenfalls zentral wirksam sein (kein #berlin, 
 	  if (!routed) engine.flush(message, defaultoutput);
 	}
 
-![Streams](../handbuch/pl_hamburg4.jpg)
+![Fertig...](../handbuch/pl_hamburg4.jpg)
