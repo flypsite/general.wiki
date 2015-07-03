@@ -62,13 +62,16 @@ Ein einfache Filter wie oben soll ebenfalls zentral wirksam sein (kein #berlin, 
 * Listen im Plumber anordnen
 * Eine nashorn-Engine auf die Spielfläche im Plumber ziehen und benennen
 * Pfeile ziehen: Von twitter #hamburg `OUT`zum `IN` der Engine. Von instagram #hamburg `OUT` ebenfalls zum `IN` der Engine. Von Engine `OUT A` zu Soz. Ausgangsliste, von `OUT B` zu Soz. Ausgangsliste und alster, von `OUT C` zu Red. Ausgangsliste und food, von `OUT D` zu work.
+
+![Pfeile ziehen](../handbuch/pl_hamburg4.jpg)
+
 * Ausgangsfilter auf der Twitter-Quelle: `Media ist Image`
 
 ![Filter](../handbuch/pl_hamburg3.jpg)
 
-* Sämtliche weitere Logik wird in der Engine umgesetzt. Hier ein mögliches Skript:
+* Sämtliche weitere Logik wird in der Engine umgesetzt. Hier ein mögliches Skript, das Sie in den Settings-Dialog der Engine eintragen.
 
-
+	
 	var excludes = /#berlin|#frankfurt|#followback|#tagsforlikes/gi;  // Ausschluss-RegEx
 	var outputs = { 'B': /alster/gi, 'C': /food/gi, 'D': /work/gi };  // Routing-RegExes für die einzelnen Ausgänge
 	var defaultoutput = 'A';
@@ -86,4 +89,4 @@ Ein einfache Filter wie oben soll ebenfalls zentral wirksam sein (kein #berlin, 
 	  if (!routed) engine.flush(message, defaultoutput);
 	}
 
-![Fertig...](../handbuch/pl_hamburg4.jpg)
+![Skripteingabe der Engine](../handbuch/pl_hamburg5.jpg)
