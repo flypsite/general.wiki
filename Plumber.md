@@ -28,6 +28,12 @@ Dem oben abgebildeten Filter entspricht das folgende Skript:
 
 	( message.text.match(/#berlin|#frankfurt|#followback|#tagsforlikes/gi) == null );
 
+### Engines ###
+
+Routing auf bis zu vier Ausgänge und Modifikationen in Abhängigkeit von eigener JavaScript-Logik lassen sich in einer "Nashorn"-Engine realisieren. Vergleichen Sie dazu das untenstehende Beispiel. Auch bei einer Engine können Sie temorär Ausgänge ausschalten wie oben beschrieben.
+
+Um Nachrichten automatisiert auf mehrere Ziele zu verteilen, nutzen Sie eine "Modulo"-Engine. Sie sorgt ohne weitere Konfiguration dafür, dass die eingehenden Nachrichten der Reihe nach auf die aktiven Ausgänge verteilt werden. Abgeschaltete Ausgänge werden nicht berücksichtigt.
+
 ### Objekte und Funktionen im JavaScript-Kontext von Filtern und Engines ###
 
 * `message` Globales Objekt für die aktuelle Nachricht (Filter und Engine)
