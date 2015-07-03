@@ -14,7 +14,7 @@ Sie können die meisten Pfeile im Plumber löschen, in dem Sie auf den Pfeil kli
 
 An allen Aus- und Eingängen können im Plumber Filter und Modifier konfiguriert werden. Das folgende Beispiel filtert am Ausgang einer Instagram-Quelle mit Hashtag #hamburg so, dass nur Nachrichten durchgelassen werden, die nicht einen oder mehrere der Hashtags #berlin, #frankfurt, #followback und #tagsforlikes enthalten.
 
-![Filter-Konfiguration](filter1.png)
+![Filter-Konfiguration](../handbuch/filter1.jpg)
 
 Ist kein Filter konfiguriert oder der Filter deaktiviert, so werden alle Nachrichten durchgeleitet. 
 
@@ -57,17 +57,14 @@ Ein einfache Filter wie oben soll ebenfalls zentral wirksam sein (kein #berlin, 
 * Benötigte Sammler: Twitter Hashtag #hamburg, Instagram Hashtag #hamburg
 * Listen anlegen: Unter dem Menüpunkt Streams legen wir die benötigten Listen alster, work und food an.
 
-![Streams](pl_hamburg1.png)
+![Streams](../handbuch/pl_hamburg1.jpg)
 
 * Listen im Plumber anordnen
 * Eine nashorn-Engine auf die Spielfläche im Plumber ziehen und benennen
 * Pfeile ziehen: Von twitter #hamburg `OUT`zum `IN` der Engine. Von instagram #hamburg `OUT` ebenfalls zum `IN` der Engine. Von Engine `OUT A` zu Soz. Ausgangsliste, von `OUT B` zu Soz. Ausgangsliste und alster, von `OUT C` zu Red. Ausgangsliste und food, von `OUT D` zu work.
-
-![Streams](pl_hamburg2.png)
-
 * Ausgangsfilter auf der Twitter-Quelle: `Media ist Image`
 
-![Streams](pl_hamburg3.png)
+![Filter](../handbuch/pl_hamburg3.jpg)
 
 * Sämtliche weitere Logik wird in der Engine umgesetzt. Hier ein mögliches Skript:
 
@@ -88,4 +85,4 @@ Ein einfache Filter wie oben soll ebenfalls zentral wirksam sein (kein #berlin, 
 	  if (!routed) engine.flush(message, defaultoutput);
 	}
 
-![Streams](pl_hamburg4.png)
+![Streams](../handbuch/pl_hamburg4.jpg)
