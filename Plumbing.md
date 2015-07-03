@@ -8,16 +8,19 @@ Wenn Sie den Plumber öffnen, Sehen Sie, dass bereits einige Standard-Weiterleit
 
 Diese Verbindungen sind im Plumber editierbar, und sie können selbst weitere anlegen, auch auf Listen, die Sie unter dem Menüpunkt `Streams` selbst anlegen können.
 
-### Filter, Modifier, Clone ###
+### Filter, Modifier, Clone Message ###
 
 An allen Aus- und Eingängen können im Plumber Filter und Modifier konfiguriert werden. Das folgende Beispiel filtert am Ausgang einer Instagram-Quelle mit Hashtag #hamburg so, dass nur Nachrichten durchgelassen werden, die nicht einen oder mehrere der Hashtags #berlin, #frankfurt, #followback und #tagsforlikes enthalten.
 
 ![Filter-Konfiguration](filter1.png)
 
-Ist kein Filter konfiguriert oder der Filter deaktiviert, so werden alle Nachrichten durchgeleitet. Um einen Ausgang (einer Quelle, Liste, Engine) temporär auszuschalten, klicken Sie auf das Verbindungselement an `OUT`, für einen Eingang entsprechend an `IN`.
+Ist kein Filter konfiguriert oder der Filter deaktiviert, so werden alle Nachrichten durchgeleitet. 
+
+Um einen Ausgang (einer Quelle, Liste, Engine) temporär auszuschalten, klicken Sie auf das Verbindungselement an `OUT`, für einen Eingang entsprechend an `IN`.
+
 Modifier wirken sich auf alle Instanzen einer Nachricht (in Eingang, in der Instagram-Quelle, ...) aus. Wollen Sie auf einer unabhängigen Kopie Modifikationen vornehmen und diese Kopie weiterleiten, so aktivieren Sie das Häkchen bei `Clone Message`.
 
-Ein Filter kann auch per Skript konfiguriert werden: Liefert das JavaScript den Returnwert `true`, so wird die Nachricht an OUT weitergeleitet, bei `false` nicht.
+Ein Filter kann auch per Skript konfiguriert werden: Liefert das JavaScript bei Evaluierung den Returnwert `true`, so wird die Nachricht an OUT weitergeleitet, bei `false` nicht.
 
 Dem oben abgebildeten Filter entspricht das folgende Skript:
 
@@ -66,27 +69,16 @@ Ein einfache Filter wie oben soll ebenfalls zentral wirksam sein (kein #berlin, 
 
 * Sämtliche weitere Logik wird in der Engine umgesetzt. Hier ein mögliches Skript:
 
-	var excludes = ['#frankfurt', '#berlin', '#followback', '#tagsforlikes']; 
-	// lowercase for excludes and outputs
-	var outputs = { 'B': 'alster', 'C': 'food', 'D': 'work'};
+	var excludes = /#berlin|#frankfurt|#followback|#tagsforlikes/gi;  // Ausschluss-RegEx
+	var outputs = { 'B': /alster/gi, 'C': /food/gi, 'D': /work/gi };  // Routing-RegExes für die einzelnen Ausgänge
 	var defaultoutput = 'A';
 
 	var tex = message.text;
-	var t = tex.toLowerCase();
-
-	var excluded = false;
-	for (var i = 0; i < excludes.length; i++) {
-	  if (t.indexOf(excludes[i]) > -1) {
-		log ('excluded message ' + t);
-		excluded = true;
-		break;
-	  }
-	}
-
 	var routed = false;
-	if (!excluded) {
+
+	if (tex.match(excludes) == null) {
 	  for (var o in outputs) {
-		if (t.indexOf(outputs[o]) > -1) {
+		if (t.match(outputs[o]) != null) {
 		  routed = true;
 		  engine.flush(message, o);
 		}
