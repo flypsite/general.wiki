@@ -32,7 +32,7 @@ Dem oben abgebildeten Filter entspricht das folgende Skript:
 
 * `message` Globales Objekt (Filter und Engine)
 * `engine` Globales Objekt (nur Engine)
-* `engine.flushMessage(message, ausgang)` Nachricht weiterleiten an den Ausgang ausgang ('A', 'B', 'C', 'D')
+* `engine.flushMessage(message, ausgang)` Nachricht weiterleiten an den Ausgang `ausgang` (`'A'`, `'B'`, `'C'`, `'D'`)
 
 Eigenschaften von `message` (r: read, w: write):
 - `headline` (r/w) - Überschrift der Nachricht
