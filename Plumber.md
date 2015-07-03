@@ -71,6 +71,8 @@ Ein einfache Filter wie oben soll ebenfalls zentral wirksam sein (kein #berlin, 
 
 * Sämtliche weitere Logik wird in der Engine umgesetzt. Hier ein mögliches Skript, das Sie in den Settings-Dialog der Engine eintragen.
 
+![Skripteingabe der Engine](../handbuch/pl_hamburg5.jpg)
+
 	
 	var excludes = /#berlin|#frankfurt|#followback|#tagsforlikes/gi;  // Ausschluss-RegEx
 	var outputs = { 'B': /alster/gi, 'C': /food/gi, 'D': /work/gi };  // Routing-RegExes für die einzelnen Ausgänge
@@ -88,5 +90,3 @@ Ein einfache Filter wie oben soll ebenfalls zentral wirksam sein (kein #berlin, 
 	  }
 	  if (!routed) engine.flush(message, defaultoutput);
 	}
-
-![Skripteingabe der Engine](../handbuch/pl_hamburg5.jpg)
