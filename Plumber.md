@@ -30,8 +30,8 @@ Dem oben abgebildeten Filter entspricht das folgende Skript:
 
 ### Objekte und Funktionen im JavaScript-Kontext von Filtern und Engines ###
 
-* `message` Globales Objekt (Filter und Engine)
-* `engine` Globales Objekt (nur Engine)
+* `message` Globales Objekt für die aktuelle Nachricht (Filter und Engine)
+* `engine` Globales Objekt für die aktuelle Engine (nur Engine)
 * `engine.flushMessage(message, ausgang)` Nachricht weiterleiten an den Ausgang `ausgang` (`'A'`, `'B'`, `'C'`, `'D'`)
 
 Eigenschaften von `message` (r: read, w: write):
