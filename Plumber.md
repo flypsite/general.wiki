@@ -37,6 +37,7 @@ Um Nachrichten automatisiert auf mehrere Ziele zu verteilen, nutzen Sie eine "Mo
 ### Objekte und Funktionen im JavaScript-Kontext von Filtern und Engines ###
 
 * `message` Globales Objekt für die aktuelle Nachricht (Filter und Engine)
+* `message.clone()` liefert eine Kopie der Nachricht zurück (nur Engine)
 * `engine` Globales Objekt für die aktuelle Engine (nur Engine)
 * `engine.flushMessage(message, ausgang)` Nachricht weiterleiten an den Ausgang `ausgang` (`'A'`, `'B'`, `'C'`, `'D'`)
 
