@@ -23,3 +23,4 @@ Message Properties
 * Wie route ich die Nachrichten auf einen Output?
 * Wie komme ich an Eigenschaften von message?
 * Sind das alle Message-Properties?
+* Wohin wird geloggt?
