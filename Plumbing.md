@@ -1,26 +1,97 @@
-##Plumbing##
+##Filter und Weiterleitungen im "Plumber"##
 
-### Scripting Joints
+Im "Plumber" genannten Tool (erreichbar im Hauptmenü für alle "Experten", für normale Autoren nicht sichtbar) können Sie selbst Klempner spielen: Verbinden Sie Quellen und Listen und routen Sie so automatisch die Nachrichten; filtern Sie nach verschiedenen Kriterien; oder legen Sie eine eigene `Engine` an, in der Sie FlypSite-Nachrichten auf mehrere Ausgänge routen können.
 
-* log() Globale Funktion
-* message Globales Objekt
+### Pfeile ziehen ###
 
-Message Properties
-- headline
-- text
-- info
-- layout
-- style
-- size
+Wenn Sie den Plumber öffnen, Sehen Sie, dass bereits einige Standard-Weiterleitungen verlegt sind: Beispielsweise weisen die Quellen (`SOURCE`) `mail`, `import` und `poll` auf die Liste (`STREAM`) `Importe, Polls und Mails`, die Sie auch im Publisher sehen. Die Quelle `incoming` zeigt auf die Liste `Eingang`.
 
-### Nashorn Engine Scripting
+Diese Verbindungen sind im Plumber editierbar, und sie können selbst weitere anlegen, auch auf Listen, die Sie unter dem Menüpunkt `Streams` selbst anlegen können.
 
-* log() Globale Funktion
-* message Globales Objekt
-* engine Globales Objekt
+### Filter, Modifier, Clone ###
 
-***Bitte ein Beispiel!!!***
-* Wie route ich die Nachrichten auf einen Output?
-* Wie komme ich an Eigenschaften von message?
-* Sind das alle Message-Properties?
-* Wohin wird geloggt?
+An allen Aus- und Eingängen können im Plumber Filter und Modifier konfiguriert werden. Das folgende Beispiel filtert am Ausgang einer Instagram-Quelle mit Hashtag #hamburg so, dass nur Nachrichten durchgelassen werden, die nicht einen oder mehrere der Hashtags #berlin, #frankfurt, #followback und #tagsforlikes enthalten.
+
+![Filter-Konfiguration](filter1.png)
+
+Ist kein Filter konfiguriert oder der Filter deaktiviert, so werden alle Nachrichten durchgeleitet. Um einen Ausgang (einer Quelle, Liste, Engine) temporär auszuschalten, klicken Sie auf das Verbindungselement an `OUT`, für einen Eingang entsprechend an `IN`.
+Modifier wirken sich auf alle Instanzen einer Nachricht (in Eingang, in der Instagram-Quelle, ...) aus. Wollen Sie auf einer unabhängigen Kopie Modifikationen vornehmen und diese Kopie weiterleiten, so aktivieren Sie das Häkchen bei `Clone Message`.
+
+Ein Filter kann auch per Skript konfiguriert werden: Liefert das JavaScript den Returnwert `true`, so wird die Nachricht an OUT weitergeleitet, bei `false` nicht.
+
+Dem oben abgebildeten Filter entspricht das folgende Skript:
+
+	( message.text.match(/#berlin|#frankfurt|#followback|#tagsforlikes/gi) == null );
+
+### Objekte und Funktionen im JavaScript-Kontext von Filtern und Engines ###
+
+* `message` Globales Objekt (Filter und Engine)
+* `engine` Globales Objekt (nur Engine)
+* `engine.flushMessage(message, ausgang)` Nachricht weiterleiten an den Ausgang ausgang ('A', 'B', 'C', 'D')
+
+Eigenschaften von `message` (r: read, w: write):
+- `headline` (r/w) - Überschrift der Nachricht
+- `text` (r/w)     - Text der Nachricht
+- `info` (r/w)     - Infofeld der Nachricht
+- `layout` (r/w)   - der Nachricht zugewiesenes Layout (CSS-Klasse, z.B. postcard_text)
+- `style` (r/w)    - der Nachricht zugewiesener Stil (CSS-Klasse, z.B. s1-s8, e1-e4)
+- `size` (r/w)     - der Nachricht zugewiesene Basisgröße (CSS-Klasse, z.B. base, double im Classic-Client)
+
+	log(): Wohin wird geloggt? `processor2.log`
+
+### Praktische Anwendung: #hamburg ###
+
+Wir nehmen an, dass wir aus Instagram und Twitter Bilder sammeln wollen, die den Hashtag #hamburg tragen. Entsprechende Sammler für #hamburg haben wir für beide Services angelegt.
+
+Ziel ist es, Bilder in einem Zwei-Listen-Client zu veröffentlichen: Touristische Hamburg-Bilder in Soziale Ausgangsliste (out2), alles was mit Essen zu tun hat in Redaktionelle Ausgangsliste (out1).
+
+Bilder, die mit der Alster zu tun haben, möchten wir zusätzlich in einer Liste alster sammeln, solche, die mit Arbeit zu tun haben, in einer Liste work. Auch die Essensbilder sollen nicht nur in out1, sondern in eine eigene Liste food einlaufen.
+
+Ein einfache Filter wie oben soll ebenfalls zentral wirksam sein (kein #berlin, #frankfurt, #followback und #tagsforlikes).
+
+* Benötigte Sammler: Twitter Hashtag #hamburg, Instagram Hashtag #hamburg
+* Listen anlegen: Unter dem Menüpunkt Streams legen wir die benötigten Listen alster, work und food an.
+
+![Streams](pl_hamburg1.png)
+
+* Listen im Plumber anordnen
+* Eine nashorn-Engine auf die Spielfläche im Plumber ziehen und benennen
+* Pfeile ziehen: Von twitter #hamburg `OUT`zum `IN` der Engine. Von instagram #hamburg `OUT` ebenfalls zum `IN` der Engine. Von Engine `OUT A` zu Soz. Ausgangsliste, von `OUT B` zu Soz. Ausgangsliste und alster, von `OUT C` zu Red. Ausgangsliste und food, von `OUT D` zu work.
+
+![Streams](pl_hamburg2.png)
+
+* Ausgangsfilter auf der Twitter-Quelle: `Media ist Image`
+
+![Streams](pl_hamburg3.png)
+
+* Sämtliche weitere Logik wird in der Engine umgesetzt. Hier ein mögliches Skript:
+
+	var excludes = ['#frankfurt', '#berlin', '#followback', '#tagsforlikes']; 
+	// lowercase for excludes and outputs
+	var outputs = { 'B': 'alster', 'C': 'food', 'D': 'work'};
+	var defaultoutput = 'A';
+
+	var tex = message.text;
+	var t = tex.toLowerCase();
+
+	var excluded = false;
+	for (var i = 0; i < excludes.length; i++) {
+	  if (t.indexOf(excludes[i]) > -1) {
+		log ('excluded message ' + t);
+		excluded = true;
+		break;
+	  }
+	}
+
+	var routed = false;
+	if (!excluded) {
+	  for (var o in outputs) {
+		if (t.indexOf(outputs[o]) > -1) {
+		  routed = true;
+		  engine.flush(message, o);
+		}
+	  }
+	  if (!routed) engine.flush(message, defaultoutput);
+	}
+
+![Streams](pl_hamburg4.png)
