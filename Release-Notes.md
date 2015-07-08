@@ -3,13 +3,15 @@ Neueste oben...
 
 - **Der Plumber ist da!** Aus einer Funktion, die bisher nur 4=1 bei der Event-Einrichtung nutzen konnte, ist nun ein echtes Feature geworden. Mit dem Plumber können nun alle FlypSite-Experten Klempner spielen und Rohre verlegen. Oder eher Pfeile ziehen und damit automatische Weiterleitungen von Nachrichten aus einer Quelle in eine Liste oder von Liste zu Liste bewirken. Dabei können Filter für die Nachrichten und Modifikatoren aktiviert werden: ein mächtiges Feature für alle, die sich bisher schon mit Auto-Forwarding u.ä. beschäftigt haben. Dokumentiert (mit Anwendungsbeispiel) im Handbuch: [Plumber](Plumber).
 - **Homepage-Element:** Schon länger verfügbar, aber noch nicht dokumentiert. Mit dem Homepage-Element können Sie eine automatisch ablaufende Slideshow der neuesten Nachrichten einer öffentlichen Liste als Standalone-Client oder als JavaScript-Include nutzen. Unterstützt werden Bild- und Textnachrichten, die in optimaler Größe zur Anzeige gebracht werden.
-- **Github** Die Kommunikation zu FlypSite soll öffentlicher werden, zugänglicher und interaktiver. Ausgehend von dieser Maxime haben wir uns für Github entschieden, wo es nun den öffentlichen [flypsite/general](/flypsite/general) und den privaten [flypsite/private](/flypsite/private) Bereich gibt. Im öffentlichen Bereich sind für jeden zugänglich:
-    - Bugtracking
-    - das Wiki mit Tipps und Tricks und weitgehend neu geschriebener Dokumentation
-    - Codeschnipsel und mehr
-Wollen Sie Bugs reporten, benötigen Sie einen Github-Account.
-Der private Bereich ist (vor allem) für diejenigen Kunden gedacht, die sicherheitsrelevante oder in anderer Weise problematische Bugs melden wollen. Zugriff haben nur FlypSite-Kunden mit dauerhafter Buchung; bitte teilen Sie uns Ihren Github-Useraccount mit, damit wir Sie freischalten können.
+- **Github:** Die Kommunikation zu FlypSite soll öffentlicher werden, zugänglicher und interaktiver. Ausgehend von dieser Maxime haben wir uns für Github entschieden, wo es nun den öffentlichen [flypsite/general](/flypsite/general) und den privaten [flypsite/private](/flypsite/private) Bereich gibt. Im ***öffentlichen*** Bereich sind für jeden zugänglich:
 
+    - Bugtracking
+    - das Wiki mit Tipps und Tricks und neu geschriebener Dokumentation
+    - Codeschnipsel und mehr
+
+    Wollen Sie Bugs reporten, benötigen Sie einen Github-Account.
+    Der ***private*** Bereich ist (vor allem) für diejenigen Kunden gedacht, die sicherheitsrelevante oder in anderer Weise problematische Bugs melden wollen. Zugriff haben nur FlypSite-Kunden mit dauerhafter Buchung; bitte teilen Sie uns Ihren Github-Useraccount mit, damit wir Sie freischalten können.
+- **Die Collectors-Seite wurde überarbeitet**, insbesondere gibt es nun ein besseres Handling der Status- und Fehlermeldungen der verschiedenen Services. 
 
 #### 2.1.0 (2015-04-15)			
 - **Neuer Facebook-Kollektor**
