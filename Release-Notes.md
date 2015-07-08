@@ -1,28 +1,39 @@
 Neueste oben...
+#### 2.2.0 (2015-07-12)
+
+- **Der Plumber ist da!** Aus einer Funktion, die bisher nur 4=1 bei der Event-Einrichtung nutzen konnte, ist nun ein echtes Feature geworden. Mit dem Plumber können nun alle FlypSite-Experten Klempner spielen und Rohre verlegen. Oder eher Pfeile ziehen und damit automatische Weiterleitungen von Nachrichten aus einer Quelle in eine Liste oder von Liste zu Liste bewirken. Dabei können Filter für die Nachrichten und Modifikatoren aktiviert werden: ein mächtiges Feature für alle, die sich bisher schon mit Auto-Forwarding u.ä. beschäftigt haben. Dokumentiert (mit Anwendungsbeispiel) im Handbuch: [Plumber](Plumber).
+- **Homepage-Element:** Schon länger verfügbar, aber noch nicht dokumentiert. Mit dem Homepage-Element können Sie eine automatisch ablaufende Slideshow der neuesten Nachrichten einer öffentlichen Liste als Standalone-Client oder als JavaScript-Include nutzen. Unterstützt werden Bild- und Textnachrichten, die in optimaler Größe zur Anzeige gebracht werden.
+- **Github** Die Kommunikation zu FlypSite soll öffentlicher werden, zugänglicher und interaktiver. Ausgehend von dieser Maxime haben wir uns für Github entschieden, wo es nun den öffentlichen [flypsite/general](/flypsite/general) und den privaten [flypsite/private](/flypsite/private) Bereich gibt. Im öffentlichen Bereich sind für jeden zugänglich:
+    - Bugtracking
+    - das Wiki mit Tipps und Tricks und weitgehend neu geschriebener Dokumentation
+    - Codeschnipsel und mehr
+Wollen Sie Bugs reporten, benötigen Sie einen Github-Account.
+Der private Bereich ist (vor allem) für diejenigen Kunden gedacht, die sicherheitsrelevante oder in anderer Weise problematische Bugs melden wollen. Zugriff haben nur FlypSite-Kunden mit dauerhafter Buchung; bitte teilen Sie uns Ihren Github-Useraccount mit, damit wir Sie freischalten können.
+
 
 #### 2.1.0 (2015-04-15)			
-- Neuer Facebook-Kollektor
+- **Neuer Facebook-Kollektor**
   Facebook stellt zum 1. Mai einige API-Features um, die bisher von Flypsite genutzt wurden. 
   Wir haben das zum Anlass genommen, unsere Sammler-Infrastruktur zu überarbeiten und den 
   Facebook-Sammler komplett zu erneuern. Das Sammeln von Kommentaren ist ab jetzt optional 
   und lässt sich im Backend konfigurieren. Außerdem haben wir uns bemüht, die Qualität von 
   Fehlermeldungen deutlich zu verbessern, um direkt sehen zu können, woran es liegt, wenn 
   mal was nicht funktioniert.
-- Neuer Bild-Upload
+- **Neuer Bild-Upload**
   Beim Anlegen einer neuen Nachricht im Publisher lassen sich jetzt auch Bilder direkt hochladen. 
   Zudem können die Felder "Info" und "Link" direkt mit angegeben werden.
-- "Two List with Video“-Client
+- **"Two List with Video“-Client**
   Neben dem normalen Two List-Client gibt es jetzt einen neuen responsiven Two List-Client 
   mit der Möglichkeit einen Livestream einzubinden. Ein Banner wurde ebenfalls integriert.
-- Signage-Ausspielung des Classic-Clients
+- **Signage-Ausspielung des Classic-Clients**
   Zusätzlich zur normalen Ausspielung des Classic-Clients haben wir eine Signage-Variante ins Backend integriert. 
   Diese stellt nur die sieben Kacheln des Hauptgrids dar und zentriert sich immer automatisch in der Bildmitte.
   Diese lässt sich im Backend über das Dashboard aufrufen. 
-- Autopublish-Funktionalität
+- **Autopublish-Funktionalität**
   In der Kollektor-Konfiguration lässt sich eine Weiterleitung für die Nachrichten
   des entsprechenden Kollektors einstellen. Dabei kann es sich sowohl um eine Weiterleitung
   in eine öffentliche wie auch in eine private Liste handeln.
-- CSS-Editor
+- **CSS-Editor**
   Für alle Kunden die selbst am Erscheinungsbild ihrer FlypSite arbeiten wollen, haben
   wir einen CSS-Editor im Special-Menu integriert, mit dem sich sowohl das Kundendesign als auch
   das event-spezifische Design konfigurieren lässt.
