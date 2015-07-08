@@ -13,7 +13,7 @@ Neueste oben...
     Der ***private*** Bereich ist (vor allem) für diejenigen Kunden gedacht, die sicherheitsrelevante oder in anderer Weise problematische Bugs melden wollen. Zugriff haben nur FlypSite-Kunden mit dauerhafter Buchung; bitte teilen Sie uns Ihren Github-Useraccount mit, damit wir Sie freischalten können.
 - **Die Collectors-Seite wurde überarbeitet**, insbesondere gibt es nun ein besseres Handling der Status- und Fehlermeldungen der verschiedenen Services.
 - **Haupt-Menü im Backend aufgeräumt:** Für "Autoren" sind nun Dashboard, Collectors, Publisher und ggf. DnD (Drag-n-Drop-Publisher) verfügbar; "Experten" sehen  Dashboard, Collectors, Streams, Plumber, Publisher, (DnD), Special. Damit ist die Aufgabenverteilung aus unserer Sicht so, dass der "Autor" Nachrichten sammelt/erstellt und publiziert, während der "Experte" zusätzlich weitere Listen einrichtet, komplexere Weiterleitungen und Automatismen einrichtet und die Ausspielung konfiguriert (via Clients und Specials/CSS-Editor).
-- neuer Classic-Client mit mehr Luft (Abstände zwischen den Kacheln)
+- neuer **Classic-Client** mit mehr Luft zwischen den Kacheln - verfügbar, wenn Sie einen neuen Classic-Event anlegen!
 
 #### 2.1.0 (2015-04-15)			
 - **Neuer Facebook-Kollektor**
