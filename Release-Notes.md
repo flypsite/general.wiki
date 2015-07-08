@@ -1,0 +1,90 @@
+## Release Notes ##
+Neueste oben...
+
+#### 2.1.0 (2015-04-15)			
+- Neuer Facebook-Kollektor
+  Facebook stellt zum 1. Mai einige API-Features um, die bisher von Flypsite genutzt wurden. 
+  Wir haben das zum Anlass genommen, unsere Sammler-Infrastruktur zu überarbeiten und den 
+  Facebook-Sammler komplett zu erneuern. Das Sammeln von Kommentaren ist ab jetzt optional 
+  und lässt sich im Backend konfigurieren. Außerdem haben wir uns bemüht, die Qualität von 
+  Fehlermeldungen deutlich zu verbessern, um direkt sehen zu können, woran es liegt, wenn 
+  mal was nicht funktioniert.
+- Neuer Bild-Upload
+  Beim Anlegen einer neuen Nachricht im Publisher lassen sich jetzt auch Bilder direkt hochladen. 
+  Zudem können die Felder "Info" und "Link" direkt mit angegeben werden.
+- "Two List with Video“-Client
+  Neben dem normalen Two List-Client gibt es jetzt einen neuen responsiven Two List-Client 
+  mit der Möglichkeit einen Livestream einzubinden. Ein Banner wurde ebenfalls integriert.
+- Signage-Ausspielung des Classic-Clients
+  Zusätzlich zur normalen Ausspielung des Classic-Clients haben wir eine Signage-Variante ins Backend integriert. 
+  Diese stellt nur die sieben Kacheln des Hauptgrids dar und zentriert sich immer automatisch in der Bildmitte.
+  Diese lässt sich im Backend über das Dashboard aufrufen. 
+- Autopublish-Funktionalität
+  In der Kollektor-Konfiguration lässt sich eine Weiterleitung für die Nachrichten
+  des entsprechenden Kollektors einstellen. Dabei kann es sich sowohl um eine Weiterleitung
+  in eine öffentliche wie auch in eine private Liste handeln.
+- CSS-Editor
+  Für alle Kunden die selbst am Erscheinungsbild ihrer FlypSite arbeiten wollen, haben
+  wir einen CSS-Editor im Special-Menu integriert, mit dem sich sowohl das Kundendesign als auch
+  das event-spezifische Design konfigurieren lässt.
+
+#### 2.0.6 (2014-10-22)
+- An Nachrichten kann eine Liste angehängt werden. Diese wird im Classic-Client im Overlay angezeigt. 
+  Im Publisher wird die Anzahl der Einträge angezeigt, und die Liste kann rechts angezeigt werden
+- Die Overlay-Anzeige der Bilder im Publisher wurde verschönert
+- "postcard_text" Kacheln rendern nun auch ohne Bild
+
+#### 2.0.5 (2014-10-15)			
+- Sharing-Leiste (FB, Twitter, G+) mit HTML-Include eingebaut. Diese Leiste ist im BE an/abschaltbar
+- Automatischer Screenshotter für die Sharing-Funktion eingebaut. Liefert aktuelle Screenshots für 
+  Twitter-Cards und Facebook-Shares
+- FlypSites mit og: und twitter: Tags ausgestattet
+
+#### 2.0.4 (2014-09-25)			
+- Instagram Video
+- Neuer Editor zum Anlegen einer Nachricht. ("new message")
+- Option für mehrzeilige Chateingabe im Frontend (Clients)
+- Möglichkeit zur Ausgabe eines Textprotokolls für eine Liste 
+- Lazy Loading. Es werden initial nur die Bilder im sichtbaren Bereich geladen.
+- Verbesserung des postcard_text layouts (Kleinerer text, jetzt ist mehr vom Bild zu sehen)
+- Die Usernamen die im Frontend angezeigt werden sind jetzt editierbar
+- Nachrichten aus dem Backend (new message) haben jetzt einen (editierbaren) Absender
+- Bugfixes
+
+#### 2.0.3 (2014-09-11)
+- System-Stabilisierung, -Optimierung und -Beschleunigung
+- Allgemeine Bugfixes.
+			
+#### 2.0.2 (2014-08-14)
+- Neue Slideshows können direkt über die Medienklammer angelegt werden. ('#slideshow' und eine sinnvolle 
+  Beschreibung der Slideshow eingeben)
+- Streams-Editor für Experten verfügbar gemacht. Neuen Stream anlegen, vorhandene leeren und umbenennen.
+- Password reset. Falls man sein Passwort vergessen hat, kann man sich ein neues Token zuschicken lassen
+  und ein neues Passwort eintragen.	
+- RSS-Sammler sammelt nun auch initial die letzten 20 Einträge und die Links zu einzelnen Einträgen im 
+  RSS-Feed ein.
+- Kleine BugFixes
+  			
+#### 2.0.1 (2014-08-07)
+- Slideshow hat nun ein Lazy-Loading, das erste Bild wird angezeigt, die weiteren Bilder werden erst auf 
+  Klick geladen.
+- Beschreibungstext eines Events verlängert, kann nun 1000 Zeichen enthalten.
+- Shortener bei der Anzeige des Beschreibungstextes in der Event-Liste korrigiert.
+- Eingabefelder mit sinnvollen Platzhaltern versehen.
+- Diese Versionsbeschreibung eingeführt.
+
+#### 2.0.0 (2014-07-31)
+- Ändern der Client-Einstellungen
+  Passen Sie Ihre Client-Ausspielungen mit zahlreichen Einstellungsmöglichkeiten an. (S. 22)
+- Instagram
+  Jetzt können auch Bilder von Instagram gesammelt werden – basierend auf #Hashtag- oder @User-Suche. (S. 14)
+- Benutzerverwaltung
+  Die Benutzerverwaltung wurde auf persönliche Accounts umgestellt, jeder Nutzer hat seinen eigenen Zugang.
+  Neue Autoren können von Nutzern mit Manager-Rechten eingeladen, bestehende Autoren verwaltet werden. 
+  Nutzer können – wenn sie die erforderlichen Rechte haben – zu anderen Marken / Ownern wechseln. (S. 5/6)
+- Vereinfachtes Anlegen von Events
+  In wenigen Clicks zum neuen Event. Außerdem die Beschreibung der Eventtypen verbessert. 
+- Neues Handbuch
+  Das Handbuch ist nun in der aktuellen Version auf allen Seiten unter dem Menupunkt 'Handbuch' verfügbar und 
+  hat jetzt auch ein verlinktes Inhaltsverzeichnis.
+- Kleine Anpassungen in den Sammlern und der Extension, Anpassung der GUI, minor BugFixes
