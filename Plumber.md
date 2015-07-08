@@ -30,9 +30,11 @@ Dem oben abgebildeten Filter entspricht das folgende Skript:
 
 ### Engines ###
 
-Routing auf bis zu vier Ausgänge und Modifikationen in Abhängigkeit von eigener JavaScript-Logik lassen sich in einer "Nashorn"-Engine realisieren. Vergleichen Sie dazu das untenstehende Beispiel. Auch bei einer Engine können Sie temorär Ausgänge ausschalten wie oben beschrieben.
+Routing auf bis zu neun Ausgänge und Modifikationen in Abhängigkeit von eigener JavaScript-Logik lassen sich in einer "Nashorn"-Engine realisieren. Vergleichen Sie dazu das untenstehende Beispiel. Auch bei einer Engine können Sie temporär Ausgänge ausschalten wie oben beschrieben.
 
-Um Nachrichten automatisiert auf mehrere Ziele zu verteilen, nutzen Sie eine "Modulo"-Engine. Sie sorgt ohne weitere Konfiguration dafür, dass die eingehenden Nachrichten der Reihe nach auf die aktiven Ausgänge verteilt werden. Abgeschaltete Ausgänge werden nicht berücksichtigt.
+Um Nachrichten automatisiert auf mehrere Ziele zu verteilen, nutzen Sie eine "Round Robin"-Engine. Sie sorgt ohne weitere Konfiguration dafür, dass die eingehenden Nachrichten der Reihe nach auf die aktiven Ausgänge verteilt werden. Abgeschaltete Ausgänge werden nicht berücksichtigt.
+
+Die InOut-Engine bietet nur je einen Ein- und Ausgang. Sie kann als Routing-Ziel genutzt werden, wenn Sie nicht zusätzliche Listen anlegen wollen. Filtern und Modifizieren können Sie wie bei Listen auch. 
 
 ### Objekte und Funktionen im JavaScript-Kontext von Filtern und Engines ###
 
@@ -67,10 +69,10 @@ Ein einfache Filter wie oben soll ebenfalls zentral wirksam sein (kein #berlin, 
 ![Streams](handbuch/pl_hamburg1.jpg)
 
 * Listen im Plumber anordnen
-* Eine nashorn-Engine auf die Spielfläche im Plumber ziehen und benennen
-* Pfeile ziehen: Von twitter #hamburg `OUT`zum `IN` der Engine. Von instagram #hamburg `OUT` ebenfalls zum `IN` der Engine. Von Engine `OUT A` zu Soz. Ausgangsliste, von `OUT B` zu Soz. Ausgangsliste und alster, von `OUT C` zu Red. Ausgangsliste und food, von `OUT D` zu work.
+* Eine nashorn-Engine auf die Spielfläche im Plumber ziehen und benennen (z.B. mit "Verteiler"). Wenn Sie nicht 4, sondern beispielsweise 7 Ausgänge benötigen, benennen Sie die Engine im Dialog mit "Verteiler /7". Maximalzahl der Ausgänge ist 9.
+* Pfeile ziehen: Von twitter #hamburg `OUT`zum `IN` der Engine. Von instagram #hamburg `OUT` ebenfalls zum `IN` der Engine. Von Engine `OUT1` zu Soz. Ausgangsliste, von `OUT2` zu Soz. Ausgangsliste und alster, von `OUT3` zu Red. Ausgangsliste und food, von `OUT4` zu work.
 
-![Pfeile ziehen](handbuch/pl_hamburg4.jpg)
+![Pfeile ziehen](handbuch/pl_hamburg6.jpg)
 
 * Ausgangsfilter auf der Twitter-Quelle: `Media ist Image`
 
@@ -78,12 +80,12 @@ Ein einfache Filter wie oben soll ebenfalls zentral wirksam sein (kein #berlin, 
 
 * Sämtliche weitere Logik wird in der Engine umgesetzt. Hier ein mögliches Skript, das Sie in den Settings-Dialog der Engine eintragen.
 
-![Skripteingabe der Engine](handbuch/pl_hamburg5.jpg)
+![Skripteingabe der Engine](handbuch/pl_hamburg7.jpg)
 
 	
 	var excludes = /#berlin|#frankfurt|#followback|#tagsforlikes/gi;  // Ausschluss-RegEx
-	var outputs = { 'B': /alster/gi, 'C': /food/gi, 'D': /work/gi };  // Routing-RegExes für die einzelnen Ausgänge
-	var defaultoutput = 'A';
+	var outputs = { 'OUT2': /alster/gi, 'OUT3': /food/gi, 'OUT4': /work/gi };  // Routing-RegExes für die einzelnen Ausgänge
+	var defaultoutput = 'OUT1';
 
 	var routed = false;
 	if (message.text.match(excludes) == null) {
