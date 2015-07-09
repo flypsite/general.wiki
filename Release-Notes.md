@@ -33,7 +33,7 @@ Neueste oben...
   Zusätzlich zur normalen Ausspielung des Classic-Clients haben wir eine Signage-Variante ins Backend integriert. 
   Diese stellt nur die sieben Kacheln des Hauptgrids dar und zentriert sich immer automatisch in der Bildmitte.
   Diese lässt sich im Backend über das Dashboard aufrufen. 
-- **Autopublish-Funktionalität**
+- **Autoforward-Funktionalität**
   In der Kollektor-Konfiguration lässt sich eine Weiterleitung für die Nachrichten
   des entsprechenden Kollektors einstellen. Dabei kann es sich sowohl um eine Weiterleitung
   in eine öffentliche wie auch in eine private Liste handeln.
