@@ -8,7 +8,27 @@ Welche Listen dargestellt werden wählen Sie im jeweiligen Aufklappmenü über d
 
 Der Drag-n-Drop-Publisher (DnD) bietet mehr Komfort zum Befüllen des Classic-Clients. Hier ziehen Sie Nachrichten aus der Liste auf eine Position des Classic-Grids; danach wird die Vorschau der Nachricht (in allen zur Verfügung stehenden Layouts) sichtbar. Wählen Sie ein Layout und evtl. auch einen Style und klicken Sie dann auf die Nachricht, um sie zu veröffentlichen.
 
-*Tipp: Manchmal, z.B. bei Videonachrichten, ist die ganze Nachrichtenfläche mit interaktiven Funktionen belegt. Klicken Sie dann auf den Layout-Namen, um die Nachricht zu veröffentlichen!*
+*Tipp: Manchmal, z.B. bei Videonachrichten, ist die ganze Nachrichtenfläche mit interaktiven Funktionen belegt. Klicken Sie im DnD dann auf den Layout-Namen, um die Nachricht zu veröffentlichen!*
+
+![Nachricht](handbuch/nachricht.jpg)
+
+1. User-Icon / Nachrichten-Icon
+2. User-Name
+3. User-Handle sowie die Quelle, und ggf. der Modus, mit dem die Nachricht gefunden wurde
+4. Headline
+5. Nachrichtentext
+6. ggf. ein Link (nur sinnvoll bei Teaser- und iFrame-Layouts)
+7. Medientyp, wenn ein Bild/Video vorhanden ist
+8. Quickpublish: publiziert in die Soziale Ausgangsliste
+9. "Medienklammer": s.u.
+10. Nachricht aus dieser Liste löschen
+11. Publizieren: Verschiebt die Nachricht in die rechts ausgewählte Zielliste
+12. Miniatur des Bildes bzw. Vorschaubildes des angehängten Videos
+13. Ein grüner Punkt zeigt an, dass diese Nachricht in mindestens einer öffentlichen Liste publiziert wurde
+14. Style der Nachricht
+15. zugewiesenes Template
+16. zugewiesene Größe
+17. Zeitpunkt, zu dem die Nachricht in FlypSite eingelaufen ist
 
 #### Eigene Nachrichten anlegen ####
 
@@ -38,6 +58,8 @@ ein, um der Nachricht das Medium zuzuweisen. Nicht in jedem Fall wird FlypSite e
 
 #### Der Bildausschnitt-Editor ####
 
+![Bildausschnitt-Editor](handbuch/bildausschnitt.jpg)
+
 Öffnen Sie den Bildausschnitt-Editor im Publisher/DnD mit einem Klick auf das Bild.
 
 * Legen Sie anhand der gelb-gestrichelten Linie den Bildausschnitt fest.
@@ -49,6 +71,8 @@ Öffnen Sie den Bildausschnitt-Editor im Publisher/DnD mit einem Klick auf das 
 Im Classic-Client, in der Homepagekomponente und u.U. in anderen Verwendungen (Sendegrafik) werden Sie u.U. nicht genau den festgelegten Bildausschnitt sehen. Diese Clients nutzen die Informationen, um den optimalen Bildausschnitt zu ermitteln, *der dann im vom Client festgelegten Seitenverhältnis dargestellt wird.* Der festgelegte Bildmittelpunkt wird dabei immer sichtbar sein.
 
 #### User blockieren ####
+
+![User editieren](handbuch/user.jpg)
 
 User, deren Nachrichten Sie für Ihre redaktionelle Berichterstattung nicht benötigen, können Sie mit zwei Klicks blockieren: Klicken Sie auf das User-Icon im Publisher, um auf die User-editieren-Seite zu kommen. Dort klicken Sie auf `User blockieren`.
 
