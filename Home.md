@@ -2,7 +2,7 @@ Welcome to the FlypSite wiki!
 
 ## Aktuelle Infos ##
 * [Bildauslieferung über HTTPS](Cloudfront-Auslieferung)
-* [Release-Notes](Release-Notes)
+* Informationen zum FlypSite-Release vom 12.07. und zu den vorangehenden Relases in den [Release-Notes](Release-Notes)
 
 ## FlypSite Tipps & Tricks ##
 
@@ -12,6 +12,4 @@ Welcome to the FlypSite wiki!
 
 ## Milestones in work ##
 
-Derzeit entwickeln wir eine **neue Collector-Seite**, mit besonderem Fokus auf aussagekräftige Meldungen bei Collector-Fehlern (z.B. Ratelimit-Meldungen von Twitter...).
-
-Das Thema **Auto-Weiterleiten und Filtern** ist ebenfalls in Arbeit. Cool stuff coming! Codename Plumber2...
+sh. [Release-Notes](Release-Notes)
