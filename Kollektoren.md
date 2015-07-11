@@ -9,6 +9,10 @@ Für Ihre Berichterstattung stehen Twitter, Facebook, Instagram, Google+, RSS, M
 
 #### Funktionsweise der Kollektoren ####
 
+Wichtig ist eine **Grundregel**: FlypSite-Kollektoren sind keine Suchen, die zurückliegende Ergebnisse liefern; vielmehr sammeln Sie neu einlaufende Nachrichten, sobald sie einen Kollektor einschalten. Diese Nachrichten stehen dann im Publisher dauerhaft zur Verfügung (es sei denn, sie werden im jeweiligen Service gelöscht).
+
+
+
 #### Service-Spezifika####
  
 #### Autorisierung ####
