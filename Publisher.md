@@ -32,11 +32,21 @@ Das kleine Büroklammer-Icon an jeder Nachricht öffnet einen Dialog mit einem E
 * eine Video-URL (YouTube-Seite, direkte URL auf eine MP4-Datei, ...)
 * eine URL einer Webseite, die ein Bild/Video enthält
 
-ein, um der Nachricht das Medium zuzuweisen. Nicht in jedem Fall wird FlypSite ein Medium finden; 
+ein, um der Nachricht das Medium zuzuweisen. Nicht in jedem Fall wird FlypSite ein Medium finden; dann ändert sich die Nachricht nicht. Im Normalfall sollte das gewünschte Medium importiert werden, und die Nachricht sich automatisch aktualisieren.
+
+*Tipp: Hinter der Medienklammer verstecken sich noch einige Spezialfunktionen. Geben Sie im Dialog `#slideshow Ein Name` ein, um eine benannte, leere Slideshow zu erzeugen. Es erscheint eine Anzeige `Dieser Container enthält 0 Nachrichten (xxxxx)  show >`. Klicken Sie auf `show`, um die Inhaltsliste für die Slideshow (die noch leer ist) im rechten Publisher-Bereich zu öffnen. Hierher können Sie nun eigene Nachrichten (Texte und Bilder) in die Slideshow verschieben.
 
 #### Der Bildausschnitt-Editor ####
 
+Öffnen Sie den Bildausschnitt-Editor im Publisher/DnD mit einem Klick auf das Bild.
 
+* Legen Sie anhand der gelb-gestrichelten Linie den Bildausschnitt fest.
+* Mit einem Klick ins Bild können Sie zudem die Bildmitte festlegen.
+* Aktivieren Sie "Zoom", um in Listenclients den Bildausschnitt zu erzwingen.
+* In der Preview sehen Sie die getätigten Veränderung des Bildausschnitts in verschiedenen Seitenverhältnissen.
+* Verlassen Sie den Bildausschnitt-Editor mit einem Klick auf das X. Ein Speichern ist nicht nötig.
+
+Im Classic-Client, in der Homepagekomponente und u.U. in anderen Verwendungen (Sendegrafik) werden Sie u.U. nicht genau den festgelegten Bildausschnitt sehen. Diese Clients nutzen die Informationen, um den optimalen Bildausschnitt zu ermitteln, *der dann im vom Client festgelegten Seitenverhältnis dargestellt wird.* Der festgelegte Bildmittelpunkt wird dabei immer sichtbar sein.
 
 #### User blockieren ####
 
