@@ -29,5 +29,10 @@ Folgende Nachrichten-Templates stehen zur Verfügung (Nachrichtentext* steht fü
 
 #### Styles und Templates im Publisher setzen ####
 
+Beim Editieren einer Nachricht (Stift-Icon klicken) im Publisher/DnD können Sie die Style-Angabe am Fuß der Nachricht (`**plain** | message | base`) editieren. Ebenso lässt sich dort das Template umschalten (`plain | **message** | base`).
+
 #### Styles und Templates bei Weiterleitungen und im Plumber setzen ####
 
+* Setzen Sie einen userspezifischen Style, in dem Sie im Publisher auf das Usericon klicken und auf der User-editieren-Seite dann eine Weiterleitung auf eine Liste sowie einen Style zuweisen.
+* Setzen Sie für eine Quelle (Collectors-Seite) oder Liste (Streams-Seite) einen Style und ein Template, indem Sie eine Weiterleitung zuweisen und dann auf `Filter zuweisen` klicken. In den `Modifiers` lassen sich Style und Template einstellen.
+* Nutzen Sie den [Plumber](Plumber), um für Quellen und Listen Style- und Template-Zuweisungen vorzunehmen.
