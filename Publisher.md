@@ -20,9 +20,17 @@ Neben der Eingabe von Überschrift und Text können Sie hier auch ein Bild hochl
 
 Mit Klick auf das Stift-Icon können Sie Nachrichten im Publisher und DnD zum Editieren "öffnen". Klicken Sie erneut auf das Stift-Icon, um Ihre Änderung zu sichern.
 
-*Tipp: Neben den offensichtlichen Eingabefeldern sind auch die Felder für Style, Layout und Size editierbar: `plain | message | base`. "Öffnen" Sie die Nachricht mit Klick auf das Stift-Icon, dann doppelklicken Sie beispielsweise auf die Style-Angabe `plain`. Überschreiben Sie sie mit einem anderen Style (z.B. `s1` bis `s8`). 
+*Tipp: Neben den offensichtlichen Eingabefeldern sind auch die Felder für Style, Layout und Size editierbar: `plain | message | base`. "Öffnen" Sie die Nachricht mit Klick auf das Stift-Icon, dann doppelklicken Sie beispielsweise auf die Style-Angabe `plain`. Überschreiben Sie sie mit einem anderen Style (z.B. `s1` bis `s8`). [Styles und Templates](Styles-und-Templates) sind im entsprechenden Abschnitt erläutert. Die Size-Angabe (z.B. `base`) sollten Sie nicht ändern (wird im DnD automatisch geändert).*
+
+***Wichtig: Eine Nachricht gibt es in FlypSite normalerweise genau einmal - im ganzen Event. Selbst wenn die Nachricht in mehreren Listen existiert, ist es immer dieselbe Nachricht und eine Änderung wirkt sich in allen diesen Instanzen der Nachricht gleichermaßen aus. Editieren Sie also eine Nachricht im Eingang, die bereits veröffentlicht ist, so wird auch die veröffentlichte Nachricht geändert!*** Benötigen Sie eine Kopie der Nachricht (einen "Clone"), so haben Sie im [Plumber](Plumber) die Möglichkeit, diese herzustellen; die Funktion ist im Filter-Dialog angesiedelt.
 
 #### Die "Medienklammer" ####
+
+Das kleine Büroklammer-Icon an jeder Nachricht öffnet einen Dialog mit einem Eingabefeld. Fügen Sie hier
+* eine Bild-URL
+* eine Video-URL (YouTube-Seite, direkte URL auf eine MP4-Datei, ...)
+* eine URL einer Webseite, die ein Bild/Video enthält
+ein, um der Nachricht das Medium zuzuweisen. Nicht in jedem Fall wird FlypSite ein Medium finden; 
 
 #### Der Bildausschnitt-Editor ####
 
