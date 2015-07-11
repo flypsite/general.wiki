@@ -27,9 +27,11 @@ Mit Klick auf das Stift-Icon können Sie Nachrichten im Publisher und DnD zum Ed
 #### Die "Medienklammer" ####
 
 Das kleine Büroklammer-Icon an jeder Nachricht öffnet einen Dialog mit einem Eingabefeld. Fügen Sie hier
+
 * eine Bild-URL
 * eine Video-URL (YouTube-Seite, direkte URL auf eine MP4-Datei, ...)
 * eine URL einer Webseite, die ein Bild/Video enthält
+
 ein, um der Nachricht das Medium zuzuweisen. Nicht in jedem Fall wird FlypSite ein Medium finden; 
 
 #### Der Bildausschnitt-Editor ####
