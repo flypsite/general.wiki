@@ -1,8 +1,8 @@
 Welcome to the FlypSite wiki!
 
 ## Aktuelle Infos ##
-* [Bildauslieferung über HTTPS](Cloudfront-Auslieferung)
 * Informationen zum FlypSite-Release vom 12.07. und zu den vorangehenden Releases in den [Release-Notes](Release-Notes)
+* [Bildauslieferung über HTTPS](Cloudfront-Auslieferung)
 
 ## FlypSite Tipps & Tricks ##
 
