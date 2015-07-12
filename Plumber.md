@@ -41,7 +41,7 @@ Die InOut-Engine bietet nur je einen Ein- und Ausgang. Sie kann als Routing-Ziel
 * `message` Globales Objekt für die aktuelle Nachricht (Filter und Engine)
 * `message.clone()` liefert eine Kopie der Nachricht zurück (nur Engine)
 * `engine` Globales Objekt für die aktuelle Engine (nur Engine)
-* `engine.flushMessage(message, ausgang)` Nachricht weiterleiten an den Ausgang `ausgang` (`'A'`, `'B'`, `'C'`, `'D'`)
+* `engine.flushMessage(message, ausgang)` Nachricht weiterleiten an den Ausgang `ausgang` (`'OUT1'`, `'OUT2'`, ...)
 
 Eigenschaften von `message` (r: read, w: write):
 - `headline` (r/w) - Überschrift der Nachricht
