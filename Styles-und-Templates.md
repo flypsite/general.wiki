@@ -10,7 +10,7 @@ Vordefinierte CSS-Klassen im Standard-Umfang von FlypSite. U.U. sind zusätzlich
 
 ![Standard-Styles](handbuch/styles.jpg)
 
-Folgende Nachrichten-Templates stehen zur Verfügung (Nachrichtentext* steht für Headline und Text, Beispiele s.u.):
+Folgende Nachrichten-Templates stehen zur Verfügung (Nachrichtentext* steht für Headline und Text):
 
 * `image_link` Nur Bild, vollflächig verlinkt
 * `image` Bild und Nachrichtentext*, keine User-Info
