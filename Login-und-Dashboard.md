@@ -34,7 +34,7 @@ Nach der Auswahl eines Events finden Sie auf dem Dashboard folgende Information 
 ## Menüs (auf allen Backend-Seiten)
 In der Menuleiste oben links finden Sie Informationen zu Ihrem Account:
 
-![User-Menü](handbuch/usermenu.png)
+![User-Menü](handbuch/usermenu.jpg)
 
 * Ihr  persönlicher Username.
 * Über “Account” gelangen Sie in die Account-Einstellungen, in denen Sie u.a. ihr Passwort und ihre E-Mail-Adresse ändern können.
@@ -43,10 +43,6 @@ In der Menuleiste oben links finden Sie Informationen zu Ihrem Account:
 
 Oben rechts in der Menüleiste steht der Name Ihrer Firma oder Redaktion. Wenn Sie zu mehreren Redaktionen gehören, können Sie mithilfe des DropDown-Menüs zwischen diesen wechseln.
 
-![Owner-Menü](handbuch/ownermenu.png)
-
 #### Direktlink zum Client des aktuellen Events ####
-
-![Direktlink](handbuch/direktlink.png)
 
 Klicken Sie auf den Eventnamen rechts oben, um von jeder Backend-Seite aus den aktuellen (Default-)Client aufzurufen. 
