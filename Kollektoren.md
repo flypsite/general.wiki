@@ -17,7 +17,7 @@ Einen Funktionstest können Sie für die einzelnen Services so machen:
 
 * Twitter: Twittern Sie mit einem der konfigurierten Hashtags, oder als einer der User, die Sie als Quelle eingetragen haben.
 * Instagram: vgl. Twitter.
-* Facebook/Google+: Es werden die letzten 12 Posts eingesammelt. Kommentare werden nicht rückwirkend eingesammelt, zum Test also einen aktuellen Post in Facebook kommentieren.
+* Facebook/Google+: Es werden die aktuellsten 12 Posts eingesammelt, Sie sehen also sofort, dass der Kollektor sammelt. Kommentare werden nicht rückwirkend eingesammelt, zum Test also einen aktuellen Post in Facebook kommentieren.
 * RSS: Es wird der aktuelle Bestand des eingetragenen RSS-Feeds initial eingesammelt.
 * Mail: senden Sie eine Mail an die im Dashboard angezeigte Mailadresse (oder eine der zusätzlich konfigurierten)
 
