@@ -9,7 +9,7 @@ Bitte machen Sie sich beim Anlegen eines Events die Mühe, Event-Startdatum und 
 Übrigens müssen Sie Sammler **immer** manuell starten - sie laufen bei Eventstart nicht alleine los! (Checkliste oder Collectors-Seite).
 
 ### Neuen Event anlegen ###
-Mit FLYPSITE lassen sich ganz einfach neue Events anlegen. Man kann zwischen den folgenden Event-Typen auswählen:
+Mit FlypSite lassen sich einfach neue Events anlegen (Userrecht: Creator). Man kann zwischen den folgenden Event-Typen auswählen:
 
 **Two-List Event**
 
