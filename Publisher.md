@@ -58,7 +58,7 @@ ein, um der Nachricht das Medium zuzuweisen. Nicht in jedem Fall wird FlypSite e
 
 #### Der Bildausschnitt-Editor ####
 
-![Bildausschnitt-Editor](handbuch/bildausschnitt.jpg)
+![Bildausschnitt-Editor](handbuch/bildeditor.jpg)
 
 Öffnen Sie den Bildausschnitt-Editor im Publisher/DnD mit einem Klick auf das Bild.
 
@@ -72,7 +72,7 @@ Im Classic-Client, in der Homepagekomponente und u.U. in anderen Verwendungen (S
 
 #### User blockieren ####
 
-![User editieren](handbuch/user.jpg)
+![User editieren](handbuch/useredit.jpg)
 
 User, deren Nachrichten Sie für Ihre redaktionelle Berichterstattung nicht benötigen, können Sie mit zwei Klicks blockieren: Klicken Sie auf das User-Icon im Publisher, um auf die User-editieren-Seite zu kommen. Dort klicken Sie auf `User blockieren`.
 
