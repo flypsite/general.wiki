@@ -25,7 +25,7 @@ Einen Funktionstest können Sie für die einzelnen Services so machen:
 
 Twitter-, Facebook- und Instagram-Kollektoren müssen autorisiert sein (eine User-Anmeldung muss erfolgen). Bei Twitter wird dies von FlypSite automatisch gemacht; wollen Sie allerdings einen Account-Stream (die Timeline eines bestimmten Users) einsammeln, so müssen Sie auch als dieser User angemeldet sein. Bei Facebook und Instagram melden Sie sich mit Ihrem Account an.
 
-*Tipp:* Falls die Anmeldung in Google Chrome fehlschlägt, versuchen Sie es in einem Inkognito-Fenster!
+*Tipp: Falls die Anmeldung in Google Chrome fehlschlägt, versuchen Sie es in einem Inkognito-Fenster!*
 
 #### Arbeiten mit Kollektoren und Listen ####
 
