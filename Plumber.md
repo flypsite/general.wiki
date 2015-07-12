@@ -51,8 +51,6 @@ Eigenschaften von `message` (r: read, w: write):
 - `style` (r/w)    - der Nachricht zugewiesener Stil (CSS-Klasse, z.B. s1-s8, e1-e4)
 - `size` (r/w)     - der Nachricht zugewiesene Basisgröße (CSS-Klasse, z.B. base, double im Classic-Client)
 
-	log(): Wohin wird geloggt? `processor2.log`
-
 ### Praktische Anwendung: #hamburg ###
 
 Wir nehmen an, dass wir aus Instagram und Twitter Bilder sammeln wollen, die den Hashtag #hamburg tragen. Entsprechende Sammler für #hamburg haben wir für beide Services angelegt.
