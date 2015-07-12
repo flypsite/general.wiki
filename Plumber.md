@@ -8,7 +8,7 @@ Wenn Sie den Plumber öffnen, Sehen Sie, dass bereits einige Standard-Weiterleit
 
 Diese Verbindungen sind im Plumber editierbar, und sie können selbst weitere anlegen, auch auf Listen, die Sie unter dem Menüpunkt `Streams` selbst anlegen können.
 
-Sie können die meisten Pfeile im Plumber löschen, in dem Sie auf den Pfeil klicken und den Löschen-Dialog bestätigen. Weiterleitungen, die auf der Collectors-Seite angelegt wurden, müssen auch dort entfernt werden.
+Sie können die meisten Pfeile im Plumber löschen, in dem Sie auf den Pfeil klicken und den Löschen-Dialog bestätigen. Weiterleitungen, die auf der Collectors- oder Streams-Seite angelegt wurden, müssen auch dort entfernt werden.
 
 ### Filter, Modifier, Clone Message ###
 
