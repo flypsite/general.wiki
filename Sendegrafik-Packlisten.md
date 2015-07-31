@@ -1,4 +1,4 @@
-### Mobiles Sendegrafik-Setup ###
+#### Mobiles Sendegrafik-Setup ####
 
 * 1 Steuerrechner (Macbook) mit Netzteil
 * 1 Senderechner (Macbook) mit Netzteil
@@ -7,7 +7,7 @@
 * 2 Ethernetkabel
 * 2 SDI-Kabel
 
-### "Express"-Sendegrafik-Setup ###
+#### "Express"-Sendegrafik-Setup ####
 
 * 1 Steuerrechner (Macbook) mit Netzteil
 * 1 Senderechner (Macbook) mit Netzteil
@@ -16,7 +16,7 @@
 * 2 Ethernetkabel
 * 2 SDI-Kabel
 
-### Browser / SDI-Setup ###
+#### Browser / SDI-Setup ####
 
 * 1 Senderechner (Macbook) mit Netzteil
 * 1 Blackmagic MiniConverter HDMI-SDI mit Netzteil
