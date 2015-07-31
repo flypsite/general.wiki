@@ -64,5 +64,5 @@ Alternativ bieten wir ein Hardware-Setup zur Ausgabe von SDI an, bestehend aus e
 * Macbook mit Mini Converter verbinden (HDMI-Kabel)
 * SDI-Kabel (Fill) an einen der Ausgänge `SDI Out` anschließen
 
-
+[Packlisten](Sendegrafik-Packlisten).
 Diese Seite als [PDF downloaden/drucken](Sendegrafik-Aufbau.pdf).
