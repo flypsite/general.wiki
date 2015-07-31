@@ -42,10 +42,10 @@ Bitte öffnen Sie die Systemeinstellungen (Apfel-Menü > Systemeinstellungen >  
 ***Trouble***: Falls Ethernet nicht verbunden ist, bitte Netzwerk (Kabel, Router, Konnektivität) überprüfen (lassen).
 
 #### Steuerrechner ####
-Starten Sie die Software "FlypCaster". 
-* Dialog "Event wählen": Falls Sie hier nicht die gewünschte Autorisierung vorfinden, fügen Sie eine Autorisierung hinzu und starten Sie den FlypCaster neu. Danach werden in diesem Dialog Ihr Owner und die zugehörigen Events angezeigt.
-* Klicken Sie auf das Settings-Icon rechts unten und tragen Sie im Settings-Dialog die eben notierte IP-Adresse des Senderechners ein (zwei Mal, in die Felder "IP-Adresse"). Bestätigen Sie mit OK und starten Sie den FlypCaster neu.
-* Schalten Sie zum Test einmal im Aufklapper `Template-Auswahl` das Grafik-template um. Am Senderechner sehen Sie dann, dass der MaongoPlayer sich beendet und nach wenigen Augenblicken mit dem gewählten Template neu startet. 
+Starten Sie die Software `FlypCaster`. 
+* Dialog `Event wählen`: Falls Sie hier nicht die gewünschte Autorisierung vorfinden, fügen Sie eine Autorisierung hinzu und starten Sie den FlypCaster neu. Danach werden in diesem Dialog Ihr Owner und die zugehörigen Events angezeigt.
+* Klicken Sie auf das Settings-Icon rechts unten und tragen Sie im Settings-Dialog die eben notierte IP-Adresse des Senderechners ein (zwei Mal, in die Felder `IP-Adresse`). Bestätigen Sie mit OK und starten Sie den FlypCaster neu.
+* Schalten Sie zum Test einmal im Aufklapper `Template-Auswahl` das Grafiktemplate um. Am Senderechner sehen Sie dann, dass der MaongoPlayer sich beendet und nach wenigen Augenblicken mit dem gewählten Template neu startet. 
 
 ***Trouble***: Wenn der MaongoPlayer nicht reagiert: Auch hier das Netzwerk überprüfen (Kabel, Router, Konnektivität). Beide Rechner müssen im selben Netz sein. Im Notfall den Support anrufen.
 
