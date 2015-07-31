@@ -10,7 +10,8 @@ Bild 1 zeigt den Gesamtaufbau, Bild 2 die Rückseite des Blackmagic Ultrastudio 
 * Beide Rechner mit Netzteil und Strom sowie Ethernet verbinden.
 * Den Senderechner via Thunderbolt mit Blackmagic Ultrastudio 4K verbinden.
 
-![Sendegrafik2](handbuch/sg2.jpg)
+![Bild 2](handbuch/sg2.jpg) 
+[größer] (handbuch/sg2.jpg)
 
 * Blackmagic Ultrastudio 4K mit Strom verbinden.
 * Thunderbolt anschließen (Blitz-Icon)
