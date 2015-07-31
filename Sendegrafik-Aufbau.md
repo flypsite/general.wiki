@@ -22,7 +22,34 @@ Bild 1 zeigt den Gesamtaufbau, Bild 2 die Rückseite des Blackmagic Ultrastudio 
 
 ***Noch ein Tipp***: Falls ein Kabel für "Sync" bereitliegt: das kann an `Ref In` angeschlossen werden.
 
-### Software-Einstellungen ###
+### Alternativ: TV-Aufbau mit Blackmagic Ultrastudio Express ###
+
+Alternativ zum Ultrastudio 4K kann ein SDI-Sendebild auch mit den kleinen "Express"-Boxen von Blackmagic ausgegeben werden (nur Fill). Der Rechner-Aufbau entspricht dem bereits gezeigten, die Blackmagic-Box bezieht Strom über das Thunderbolt-Kabel vom Rechner. Da kein Key-Signal ausgegeben wird, ist das Senden von Bauchbinden u.ä. mit diesem Setup nicht möglich.
+
+![Bild 3](handbuch/sg3.jpg) 
+[größer] (handbuch/sg3.jpg)
+
+* Thunderbolt an Blackmagic Ultrastudio Express anschließen (Blitz-Icon)
+* SDI-Kabel aus der Senderegie an `SDI Out` (Fill) anschließen.
+
+### Software-Einstellungen: FlypCaster und MaongoPlayer ###
+
+#### Senderechner ####
+Auf dem **Senderechner** muss die Software `MaongoPlayer` laufen. Ist dies nicht der Fall, rufen Sie bitte den Support an!
+
+Bitte öffnen Sie die Systemeinstellungen (Apfel-Menü > Systemeinstellungen >  Netzwerk), vergewissern Sie sich, dass Ethernet "Verbunden" anzeigt, wählen Sie Ethernet an und notieren Sie die IP-Adresse (192.168.0.13 o.ä.). 
+
+***Trouble***: Falls Ethernet nicht verbunden ist, bitte Netzwerk (Kabel, Router, Konnektivität) überprüfen (lassen).
+
+#### Steuerrechner ####
+Starten Sie die Software `FlypCaster`. 
+* Dialog `Event wählen`: Falls Sie hier nicht die gewünschte Autorisierung vorfinden, fügen Sie eine Autorisierung hinzu und starten Sie den FlypCaster neu. Danach werden in diesem Dialog Ihr Owner und die zugehörigen Events angezeigt.
+* Klicken Sie auf das Settings-Icon rechts unten und tragen Sie im Settings-Dialog die eben notierte IP-Adresse des Senderechners ein (zwei Mal, in die Felder `IP-Adresse`). Bestätigen Sie mit OK und starten Sie den FlypCaster neu.
+* Schalten Sie zum Test einmal im Aufklapper `Template-Auswahl` das Grafiktemplate um. Am Senderechner sehen Sie dann, dass der MaongoPlayer sich beendet und nach wenigen Augenblicken mit dem gewählten Template neu startet. 
+
+***Trouble***: Wenn der MaongoPlayer nicht reagiert: Auch hier das Netzwerk überprüfen (Kabel, Router, Konnektivität). Beide Rechner müssen im selben Netz sein. Im Notfall den Support anrufen.
+
+
 
 ### Homepage-Element auf SDI ausgeben (LED-Wand-Bespielung) ###
 
@@ -38,4 +65,4 @@ Alternativ bieten wir ein Hardware-Setup zur Ausgabe von SDI an, bestehend aus e
 * SDI-Kabel (Fill) an einen der Ausgänge `SDI Out` anschließen
 
 
-
+Diese Seite als [PDF downloaden/drucken](Sendegrafik-Aufbau.pdf).
