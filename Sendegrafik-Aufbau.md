@@ -6,6 +6,7 @@ Aufbau mit zwei Macbooks und Blackmagic Ultrastudio 4K, zur Ausgabe von SDI-Key 
 Bild 1 zeigt den Gesamtaufbau, Bild 2 die Rückseite des Blackmagic Ultrastudio 4K.
 
 ![Bild 1](handbuch/sg1schrift.jpg)
+[größer] (handbuch/sg1.jpg)
 
 * Beide Rechner mit Netzteil und Strom sowie Ethernet verbinden.
 * Den Senderechner via Thunderbolt mit Blackmagic Ultrastudio 4K verbinden.
