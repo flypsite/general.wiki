@@ -22,7 +22,17 @@ Bild 1 zeigt den Gesamtaufbau, Bild 2 die Rückseite des Blackmagic Ultrastudio 
 
 ***Noch ein Tipp***: Falls ein Kabel für "Sync" bereitliegt: das kann an `Ref In` angeschlossen werden.
 
-### Software-Einstellungen ###
+### Alternativ: TV-Aufbau mit Blackmagic Ultrastudio Express ###
+
+Alternativ zum Ultrastudio 4K kann ein SDI-Sendebild auch mit den kleinen "Express"-Boxen von Blackmagic ausgegeben werden (nur Fill). Der Rechner-Aufbau entspricht dem bereits gezeigten, die Blackmagic-Box bezieht Strom über das Thunderbolt-Kabel vom Rechner. Da kein Key-Signal ausgegeben wird, ist das Senden von Bauchbinden u.ä. mit diesem Setup nicht möglich.
+
+![Bild 3](handbuch/sg3.jpg) 
+[größer] (handbuch/sg3.jpg)
+
+* Thunderbolt an Blackmagic Ultrastudio Express anschließen (Blitz-Icon)
+* SDI-Kabel aus der Senderegie an `SDI Out` (Fill) anschließen.
+
+### Software-Einstellungen: FlypCaster und MaongoPlayer ###
 
 ### Homepage-Element auf SDI ausgeben (LED-Wand-Bespielung) ###
 
