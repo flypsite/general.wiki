@@ -45,7 +45,10 @@ Bitte öffnen Sie die Systemeinstellungen (Apfel-Menü > Systemeinstellungen >  
 
 #### Steuerrechner ####
 Starten Sie die Software `FlypCaster`. (`flypcaster_aktuell.jar` doppelklicken)
-* Dialog `Event wählen`: Falls Sie hier nicht die gewünschte Autorisierung vorfinden, fügen Sie eine Autorisierung hinzu und starten Sie den FlypCaster neu. Danach werden in diesem Dialog Ihr Owner und die zugehörigen Events angezeigt.
+* Dialog `Event wählen`: Falls Sie hier nicht die gewünschte Autorisierung vorfinden, fügen Sie eine Autorisierung hinzu und starten Sie den FlypCaster neu. Danach werden in diesem Dialog Ihr Token und die zugehörigen Events angezeigt.
+
+***Tipp***: Wenn eine Autorisierung vorhanden ist, für diese aber keine Events aufgelistet werden, existiert sehr wahrscheinlich keine Internet-Verbindung.
+
 * Klicken Sie auf das Settings-Icon rechts unten und tragen Sie im Settings-Dialog die eben notierte IP-Adresse des Senderechners ein (zwei Mal, in die Felder `IP-Adresse`). Bestätigen Sie mit OK und starten Sie den FlypCaster neu.
 * Schalten Sie zum Test einmal im Aufklapper `Template-Auswahl` das Grafiktemplate um. Am Senderechner sehen Sie dann, dass der MaongoPlayer sich beendet und nach wenigen Augenblicken mit dem gewählten Template neu startet. 
 
