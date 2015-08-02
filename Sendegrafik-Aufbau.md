@@ -10,6 +10,7 @@ Bild 1 zeigt den Gesamtaufbau, Bild 2 die Rückseite des Blackmagic Ultrastudio 
 
 * Beide Rechner mit Netzteil und Strom sowie Ethernet verbinden.
 * Den Senderechner via Thunderbolt mit Blackmagic Ultrastudio 4K verbinden.
+* Anmeldung für beide Macs: SDI Video Playout (onair), Passwort: onair
 
 ***Tipp***: Es kann vorkommen, dass die Macbook-Akkus leer sind. In diesem Fall bitte 5 Minuten ans Netzteil hängen und dann lange auf den Einschaltknopf drücken, um den jeweiligen Rechner zu starten.
 
