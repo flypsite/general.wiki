@@ -11,6 +11,8 @@ Bild 1 zeigt den Gesamtaufbau, Bild 2 die Rückseite des Blackmagic Ultrastudio 
 * Beide Rechner mit Netzteil und Strom sowie Ethernet verbinden.
 * Den Senderechner via Thunderbolt mit Blackmagic Ultrastudio 4K verbinden.
 
+***Tipp***: Es kann vorkommen, dass die Macbook-Akkus leer sind. In diesem Fall bitte 5 Minuten ans Netzteil hängen und dann lange auf den Einschaltknopf drücken, um den jeweiligen Rechner zu starten.
+
 ![Bild 2](handbuch/sg2.jpg) 
 [größer] (handbuch/sg2.jpg)
 
@@ -42,7 +44,7 @@ Bitte öffnen Sie die Systemeinstellungen (Apfel-Menü > Systemeinstellungen >  
 ***Trouble***: Falls Ethernet nicht verbunden ist, bitte Netzwerk (Kabel, Router, Konnektivität) überprüfen (lassen).
 
 #### Steuerrechner ####
-Starten Sie die Software `FlypCaster`. 
+Starten Sie die Software `FlypCaster`. (`flypcaster_aktuell.jar` doppelklicken)
 * Dialog `Event wählen`: Falls Sie hier nicht die gewünschte Autorisierung vorfinden, fügen Sie eine Autorisierung hinzu und starten Sie den FlypCaster neu. Danach werden in diesem Dialog Ihr Owner und die zugehörigen Events angezeigt.
 * Klicken Sie auf das Settings-Icon rechts unten und tragen Sie im Settings-Dialog die eben notierte IP-Adresse des Senderechners ein (zwei Mal, in die Felder `IP-Adresse`). Bestätigen Sie mit OK und starten Sie den FlypCaster neu.
 * Schalten Sie zum Test einmal im Aufklapper `Template-Auswahl` das Grafiktemplate um. Am Senderechner sehen Sie dann, dass der MaongoPlayer sich beendet und nach wenigen Augenblicken mit dem gewählten Template neu startet. 
