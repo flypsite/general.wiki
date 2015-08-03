@@ -5,7 +5,7 @@ Neueste oben...
 - Verbesserung des Nachrichtenhandlings im Grid des Classic-Clients: Die Nachrichten können nun aktualisiert werden, ohne sie neu zu veröffentlichen.
 - Auswahl des Default-Clients: Es gibt nun für Experten unter "Clients" eine neue Möglichkeit festzulegen, welcher Client unter der index.html eines jeden Events ausgeliefert werden soll. Browserweichen für den Classic-Client können dabei als Default-Client ausgewählt werden.
 - "Twolist with video" und "Classic with a little space" sind nun in neu angelegten Events verfügbar (and als Default-Clients auswählbar).
-- Zahlreiche Verbesserungen an allen HTML-Clients
+- Zahlreiche Bugfixes und Verbesserungen an allen HTML-Clients
 
 #### 2.2.0 (2015-07-12)
 
