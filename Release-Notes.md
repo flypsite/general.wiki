@@ -7,7 +7,7 @@ Neueste oben...
 - "Twolist with video" und "Classic with a little space" sind nun in neu angelegten Events verfügbar (and als Default-Clients auswählbar).
 - Zahlreiche Bugfixes und Verbesserungen an allen HTML-Clients
 
-#### 2.2.0 (2015-07-12)
+#### 2.2.0 (2015-07-12) Der Klempner ist da!
 
 - **Der Plumber ist da!** Aus einer Funktion, die bisher nur 4=1 bei der Event-Einrichtung nutzen konnte, ist nun ein echtes Feature geworden. Mit dem Plumber können nun alle FlypSite-Experten Klempner spielen und Rohre verlegen. Oder eher Pfeile ziehen und damit automatische Weiterleitungen von Nachrichten aus einer Quelle in eine Liste oder von Liste zu Liste bewirken. Dabei können Filter für die Nachrichten und Modifikatoren aktiviert werden: ein mächtiges Feature für alle, die sich bisher schon mit Auto-Forwarding u.ä. beschäftigt haben. Dokumentiert (mit Anwendungsbeispiel) im Handbuch: [Plumber](Plumber).
 - **Homepage-Element:** Schon länger verfügbar, aber noch nicht dokumentiert. Mit dem Homepage-Element können Sie eine automatisch ablaufende Slideshow der neuesten Nachrichten einer öffentlichen Liste als Standalone-Client oder als JavaScript-Include nutzen. Unterstützt werden Bild- und Textnachrichten, die in optimaler Größe zur Anzeige gebracht werden.
