@@ -1,4 +1,12 @@
 Neueste oben...
+#### 2.2.1 (2015-08-03) Maintenance Release
+
+- SEO/noscript: Ein kleiner Satz an aktuellen Nachrichten wird nun in allen Clients initial im &lt;noscript&gt;-Tag ausgeliefert. Das führt zu besserer Indizierbarkeit der FlypSite durch Bots, da wir damit den Suchmaschinen auch sich ändernde Nachrichteninhalte anbieten. Auch User, die Javascript ausgeschaltet haben, sehen diese Nachrichten.
+- Verbesserung des Nachrichtenhandlings im Grid des Classic-Clients: Die Nachrichten können nun aktualisiert werden, ohne sie neu zu veröffentlichen.
+- Auswahl des Default-Clients: Es gibt nun für Experten unter "Clients" eine neue Möglichkeit festzulegen, welcher Client unter der index.html eines jeden Events ausgeliefert werden soll. Browserweichen für den Classic-Client können dabei als Default-Client ausgewählt werden.
+- Twolist with video und Classic with a little space sind nun in neu angelegten Events verfügbar (and als Default-Clients auswählbar).
+- Zahlreiche Verbesserungen an allen HTML-Clients
+
 #### 2.2.0 (2015-07-12)
 
 - **Der Plumber ist da!** Aus einer Funktion, die bisher nur 4=1 bei der Event-Einrichtung nutzen konnte, ist nun ein echtes Feature geworden. Mit dem Plumber können nun alle FlypSite-Experten Klempner spielen und Rohre verlegen. Oder eher Pfeile ziehen und damit automatische Weiterleitungen von Nachrichten aus einer Quelle in eine Liste oder von Liste zu Liste bewirken. Dabei können Filter für die Nachrichten und Modifikatoren aktiviert werden: ein mächtiges Feature für alle, die sich bisher schon mit Auto-Forwarding u.ä. beschäftigt haben. Dokumentiert (mit Anwendungsbeispiel) im Handbuch: [Plumber](Plumber).
