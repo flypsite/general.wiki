@@ -73,3 +73,5 @@ Alternativ bieten wir ein Hardware-Setup zur Ausgabe von SDI an, bestehend aus e
 [Packlisten](Sendegrafik-Packlisten).
 
 Diese Seite als [PDF downloaden/drucken](Sendegrafik-Aufbau.pdf).
+
+Fotos: Benjamin Hüllenkremer / bigbasspic.de
