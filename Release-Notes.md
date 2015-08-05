@@ -1,5 +1,5 @@
 Neueste oben...
-#### 2.2.1 (2015-08-03) Reports, SEO, Default-Client
+#### 2.2.1 (2015-08-04) Reports, SEO, Default-Client
 
 - **Die Reports-Seite** ist nun (für "Experten") unter dem Menüeintrag "Specials" erreichbar. Sie können für den Gesamt-Eventzeitraum oder für Teile selbst detaillierte Reports generieren. Eine optimierte Druckansicht bringt das alles auch hübsch auf's Papier. 
 - **SEO**/noscript: Ein kleiner Satz an aktuellen Nachrichten wird nun in allen Clients initial im &lt;noscript&gt;-Tag ausgeliefert. Das führt zu besserer Indizierbarkeit der FlypSite durch Bots, da wir damit den Suchmaschinen auch sich ändernde Nachrichteninhalte im HTML anbieten. Auch User, die Javascript ausgeschaltet haben, sehen diese Nachrichten.
