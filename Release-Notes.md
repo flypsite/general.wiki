@@ -6,9 +6,9 @@ Neueste oben...
 - Auswahl des Default-Clients: Es gibt nun für Experten unter "Clients" eine neue Möglichkeit festzulegen, welcher Client unter der index.html eines jeden Events ausgeliefert werden soll. Browserweichen für den Classic-Client können dabei als Default-Client ausgewählt werden.
 - "Twolist with video" und "Classic with a little space" sind nun in neu angelegten Events verfügbar (and als Default-Clients auswählbar).
 - Verbesserung des Nachrichtenhandlings im Grid des Classic-Clients: Die Nachrichten können nun aktualisiert werden, ohne sie neu zu veröffentlichen.
-- Fix Collectors/Facebook-Kommentare: https://github.com/flypsite/general/issues/12
-- Fix Collectors/Instagram Error Condition: https://github.com/flypsite/general/issues/11
-- Fix Collectors/Twitter Anim. GIFs: https://github.com/flypsite/general/issues/7
+- Fix Collectors/Facebook-Kommentare: [Bug 12](https://github.com/flypsite/general/issues/12)
+- Fix Collectors/Instagram Error Condition: [Bug 11](https://github.com/flypsite/general/issues/11)
+- Fix Collectors/Twitter Anim. GIFs: [Bug 7](https://github.com/flypsite/general/issues/7)
 - Bugfixes und Verbesserungen an allen HTML-Clients
 
 #### 2.2.0 (2015-07-12) Der Klempner ist da!
