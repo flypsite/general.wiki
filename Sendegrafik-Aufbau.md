@@ -23,6 +23,8 @@ Bild 1 zeigt den Gesamtaufbau, Bild 2 die Rückseite des Blackmagic Ultrastudio 
 
 ***Tipp***: Falls bei der Regie nur ein weißes Bild ankommt, sind die beiden SDI-Kabel vertauscht.
 
+***Tipp 2***: Falls nach erfolgreichem Aufbau und Laden eines Templates auf dem Senderechner der Knopf "Video Card" rot bleibt und keine SDI-Ausgabe erfolgt: Der Senderechner kann keine Verbindung zur Blackmagic herstellen. Bitte Thunderbolt-Kabel entfernen, Senderechner und Blackmagic ausschalten. Beide neu starten **und erst dann das Thunderboltkabel verbinden**. 
+
 ***Noch ein Tipp***: Falls ein Kabel für "Sync" bereitliegt: das kann an `Ref In` angeschlossen werden.
 
 ### Alternativ: TV-Aufbau mit Blackmagic Ultrastudio Express ###
