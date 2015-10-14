@@ -4,6 +4,11 @@ Neueste oben...
 
 - Responsive Tiles *beta*: Für neu angelegte Listenevents gibt es nun einen neuen Web-Client mit quadratischen Kacheln, voll-responsiv, hübsch ;-)
 - In diesem Release ist alles für die HTTPS-Auslieferung vorbereitet; sobald weitere vorbereitende Schritte im Livesystem erledigt sind, wird HTTPS für alle Clients zur Verfügung freigeschaltet.
+- Asset-Manager ergänzt den CSS-Editor: Die Kombination von Uploadmöglichkeit und CSS-Editor für Event- und Owner-Styles eröffnet noch mehr Möglichkeiten, FlypSites an CI-Erfordernise anzupassen - oder einfach fancy aussehen zu lassen...
+- Default-Client: jetzt tatsächlich für Experten erreichbar (in 2.2.1 angekündigt, aber noch versteckt)
+- Fix Bug 14: Fehler bei der Report-Generierung
+- Fix Bug 15: Facebook-Darstellung: Strip HTML
+- Fix Bug 18: Facebook-Sammler (User beim initialen Sammeln)
 
 
 #### 2.2.1 (2015-08-04) Reports, SEO, Default-Client
