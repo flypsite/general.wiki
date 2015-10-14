@@ -4,7 +4,7 @@ Neueste oben...
 
 - Responsive Tiles *beta*: Für neu angelegte Listenevents gibt es nun einen neuen Web-Client mit quadratischen Kacheln, voll-responsiv, hübsch ;-)
 - In diesem Release ist alles für die HTTPS-Auslieferung vorbereitet; sobald weitere vorbereitende Schritte im Livesystem erledigt sind, wird HTTPS für alle Clients zur Verfügung freigeschaltet.
-- 
+
 
 #### 2.2.1 (2015-08-04) Reports, SEO, Default-Client
 
