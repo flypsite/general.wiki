@@ -1,4 +1,11 @@
 Neueste oben...
+
+#### 2.3 (2015-10-14) Responsive Tiles, HTTPS vor der Tür
+
+- Responsive Tiles *beta*: Für neu angelegte Listenevents gibt es nun einen neuen Web-Client mit quadratischen Kacheln, voll-responsiv, hübsch ;-)
+- In diesem Release ist alles für die HTTPS-Auslieferung vorbereitet; sobald weitere vorbereitende Schritte im Livesystem erledigt sind, wird HTTPS für alle Clients zur Verfügung freigeschaltet.
+- 
+
 #### 2.2.1 (2015-08-04) Reports, SEO, Default-Client
 
 - **Die Reports-Seite** ist nun (für "Experten") unter dem Menüeintrag "Specials" erreichbar. Sie können für den Gesamt-Eventzeitraum oder für Teile selbst detaillierte Reports generieren. Eine optimierte Druckansicht bringt das alles auch hübsch auf's Papier. 
