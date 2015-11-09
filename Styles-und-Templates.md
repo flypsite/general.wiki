@@ -55,3 +55,15 @@ Um eine Nachricht mit angehängtem Bild ***ohne*** dieses Bild darzustellen, wä
 Um eine vollflächige Verlinkung auf einer Nachricht zu erreichen, wählen Sie `text_link`, `image_link` oder `image_text_link`. Das alte `teaser`-Layout heißt jetzt `image_text_link`.
 
 Die `message`- und `postcard`-Layouts sind für SocialMedia-Nachrichten voreingestellt (inkl. User-Info, wie von den Services gefordert).
+
+#### size-Einstellung ####
+
+Momentan ist der "Responsive Tiles"-Client der einzige, bei dem Sie direkt die Größe der Tiles beeinflussen können. 
+
+Einstellmöglichkeiten für `size`:
+
+* `base`: normal große (quadratische) Kachel (eine Einheit)
+* `double`: zwei Einheiten waagrecht
+* `grande`: vier Einheiten quadratisch
+
+Der Drag-and-Drop-Editor (DnD) setzt die `size`-Angaben für den Classic-Client automatisch. Im Listen-Client haben die `size`-Angaben keine Auswirkung.
