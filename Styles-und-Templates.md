@@ -1,18 +1,35 @@
 ## Styles und Templates anwenden ##
 
-Beim Editieren von Nachrichten im Editor sowie bei automatischen Weiterleitungen können Sie Styles und Templates der Nachrichten festlegen.
+Beim Editieren von Nachrichten im Publisher sowie bei automatischen Weiterleitungen können Sie Styles und Templates der Nachrichten festlegen.
 
-Folgende Styles stehen zur Verfügung:
+### Publisher ###
+
+* Klicken Sie auf das Stift-Icon an einer Nachricht.
+* Doppelklicken Sie in der Zeile unten auf den Style-Namen oder den Layout-Namen, um ihn vollständig auszuwählen: 
+* ![Layouts](handbuch/layouts.jpg)
+* Tragen Sie das neue Layout ein.
+* Speichern Sie mit erneutem Klick auf das Stift-Icon.
+
+#### Styles und Templates für User, bei Auto-Forward und im Plumber setzen ####
+
+* Setzen Sie einen userspezifischen Style, in dem Sie im Publisher auf das Usericon klicken und auf der User-editieren-Seite einen Style zuweisen. Wenn auch Nachrichten, die bereits ausgespielt wurden, geändert werden sollen, klicken Sie auf `Update messages`.
+* Setzen Sie für eine Quelle (Collectors-Seite) oder Liste (Streams-Seite) einen Style und ein Template, indem Sie eine Weiterleitung zuweisen und dann auf `Filter zuweisen` klicken. Im sich öffnenden Dialog können Sie "Modifier" aktivieren und dann Style-, Template- und Size-Einstellungen vornehmen.
+* Nutzen Sie den [Plumber](Plumber), um für Quellen und Listen Style- und Template-Zuweisungen vorzunehmen (Klick auf den "IN"- oder "OUT"-Knopf, im sich öffnenden Dialog können Sie "Modifier" aktivieren und dann Style-, Template- und Size-Einstellungen vornehmen.)
+
+### Welche Werte stehen zur Verfügung? ###
+
+Folgende **Styles** stehen zur Verfügung:
 
 * `s1` bis `s8`
+* `e1` bis `e4`
 
-Vordefinierte CSS-Klassen im Standard-Umfang von FlypSite. U.U. sind zusätzlich die eventspezifischen Styles `e1` bis `e4` definiert.
+Die `s`-Styles sind vordefinierte CSS-Klassen im Standard-Umfang von FlypSite. U.U. sind zusätzlich die eventspezifischen Styles `e1` bis `e4` definiert.
 
 ![Standard-Styles](handbuch/styles.jpg)
 
-Folgende Nachrichten-Templates stehen zur Verfügung:
+Folgende Nachrichten-**Templates** stehen zur Verfügung:
 
-![Standard-Styles](handbuch/layouts.jpg)
+![Layouts](handbuch/layouts.jpg)
 
 Die verfügbaren Features für die einzelnen Layouts sehen Sie in den Spalten 3-8, und hier noch einmal aufgeschlüsselt:
 
@@ -38,13 +55,3 @@ Um eine Nachricht mit angehängtem Bild ***ohne*** dieses Bild darzustellen, wä
 Um eine vollflächige Verlinkung auf einer Nachricht zu erreichen, wählen Sie `text_link`, `image_link` oder `image_text_link`. Das alte `teaser`-Layout heißt jetzt `image_text_link`.
 
 Die `message`- und `postcard`-Layouts sind für SocialMedia-Nachrichten voreingestellt (inkl. User-Info, wie von den Services gefordert).
-
-#### Styles und Templates im Publisher setzen ####
-
-Beim Editieren einer Nachricht (Stift-Icon klicken) im Publisher/DnD können Sie die Style-Angabe am Fuß der Nachricht (`**plain** | message | base`) editieren. Ebenso lässt sich dort das Template umschalten (`plain | **message** | base`).
-
-#### Styles und Templates bei Weiterleitungen und im Plumber setzen ####
-
-* Setzen Sie einen userspezifischen Style, in dem Sie im Publisher auf das Usericon klicken und auf der User-editieren-Seite dann eine Weiterleitung auf eine Liste sowie einen Style zuweisen.
-* Setzen Sie für eine Quelle (Collectors-Seite) oder Liste (Streams-Seite) einen Style und ein Template, indem Sie eine Weiterleitung zuweisen und dann auf `Filter zuweisen` klicken. In den `Modifiers` lassen sich Style und Template einstellen.
-* Nutzen Sie den [Plumber](Plumber), um für Quellen und Listen Style- und Template-Zuweisungen vorzunehmen.
