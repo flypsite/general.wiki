@@ -14,7 +14,7 @@ Folgende Nachrichten-Templates stehen zur Verfügung:
 
 ![Standard-Styles](handbuch/layouts.jpg)
 
-Die verfügbaren Features für die einzelnen Layouts sehen Sie in den Spalten 3-8.
+Die verfügbaren Features für die einzelnen Layouts sehen Sie in den Spalten 3-8, und hier noch einmal aufgeschlüsselt:
 
 * `message`: Headline, Text und User-Info, kein Bild
 * `message_big`: Headline, Text (große Schrift), User-Info, kein Bild
