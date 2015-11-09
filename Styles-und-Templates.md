@@ -35,7 +35,7 @@ Die verfügbaren Features für die einzelnen Layouts sehen Sie in den Spalten 3-
 
 Um eine Nachricht mit angehängtem Bild ***ohne*** dieses Bild darzustellen, wählen Sie `message` oder eines der `text`-Layouts.
 
-Um eine vollflächige Verlinkung auf einer Nachricht zu erreichen, wählen Sie `text_link`, ìmage_link` oder `image_text_link`.
+Um eine vollflächige Verlinkung auf einer Nachricht zu erreichen, wählen Sie `text_link`, `image_link` oder `image_text_link`.
 
 Die `message`- und `postcard`-Layouts sind für SocialMedia-Nachrichten voreingestellt (inkl. User-Info, wie von den Services gefordert).
 
