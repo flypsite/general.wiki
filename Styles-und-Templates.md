@@ -33,7 +33,7 @@ Die verfügbaren Features für die einzelnen Layouts sehen Sie in den Spalten 3-
 * `iframe`: Anzeige eines iFrames (nutzt Link für die Source des iFrames)
 * `video`: Anzeige eines Videos (bei vorhandenem Video-Media)
 
-Um eine Nachricht mit angehängtem Bild ***ohne*** dieses Bild darzustellen, wählen Sie `message` oder eines der `text`-Layouts.
+Um eine Nachricht mit angehängtem Bild ***ohne*** dieses Bild darzustellen, wählen Sie `message` oder `text`.
 
 Um eine vollflächige Verlinkung auf einer Nachricht zu erreichen, wählen Sie `text_link`, `image_link` oder `image_text_link`. Das alte `teaser`-Layout heißt jetzt `image_text_link`.
 
