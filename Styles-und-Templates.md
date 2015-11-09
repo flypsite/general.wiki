@@ -10,22 +10,28 @@ Vordefinierte CSS-Klassen im Standard-Umfang von FlypSite. U.U. sind zusätzlich
 
 ![Standard-Styles](handbuch/styles.jpg)
 
-Folgende Nachrichten-Templates stehen zur Verfügung (Nachrichtentext* steht für Headline und Text):
+Folgende Nachrichten-Templates stehen zur Verfügung:
 
-* `image_link` Nur Bild, vollflächig verlinkt
-* `image` Bild und Nachrichtentext*, keine User-Info
-* `message` Nachrichtentext* und User-Info, kein Bild
-* `postcard_text` Bild und Nachrichtentext* und User-Info
-* `postcard` Bild und User-Info, kein Nachrichtentext*
-* `teaser` horizontal oder vertikal geteilte Kachel (Bild und Nachrichtentext*, kein User-Info) mit vollflächiger Verlinkung
-* `text_big` großer Nachrichtentext*, kein Bild, kein Userinfo
-* `text_link` Nachrichtentext*, kein Bild, kein Userinfo, mit vollflächiger Verlinkung
-* `text_small` Überschrift und kleiner Text, kein Bild, kein Userinfo
-* `text` Nachrichtentext*, kein Bild, kein Userinfo
-* `time` sehr große Schrift zur Anzeige einer Uhrzeit (22:22h)
-* `slideshow` Anzeige einer Slideshow
-* `iframe` Anzeige eines iFrames (nutzt Link für die Source des iFrames)
-* `video` Anzeige eines Videos (bei vorhandenem Video-Media)
+![Standard-Styles](handbuch/layouts.jpg)
+
+Die verfügbaren Features für die einzelnen Layouts sehen Sie in den Spalten 3-8.
+
+* `message`: Headline, Text und User-Info, kein Bild
+* `message_big`: Headline, Text (große Schrift), User-Info, kein Bild
+* `postcard`: Bild und User-Info, kein Nachrichtentext
+* `postcard_text`: Bild, Headline, Text und User-Info
+* `text`: Headline, Text, kein Bild, kein Userinfo
+* `text_big`: große Headline und Text, kein Bild, kein Userinfo
+* `text_small`: Headline und kleiner Text, kein Bild, kein Userinfo
+* `text_link`: Headline, Text, kein Bild, kein Userinfo, mit vollflächiger Verlinkung, mit Link-Info
+* `image`: Nur Bild, kein Text, keine User-Info
+* `image_text`: Bild, Headline, Text, keine User-Info
+* `image_link`: Nur Bild, vollflächig verlinkt, mit Link-Info
+* `image_text_link`/`teaser`: Bild, Headline, Text, keine User-Info, mit vollflächiger Verlinkung, mit Link-Info
+* `time`: sehr große Schrift zur Anzeige einer Uhrzeit (22:22h)
+* `slideshow`: Anzeige einer Slideshow
+* `iframe`: Anzeige eines iFrames (nutzt Link für die Source des iFrames)
+* `video`: Anzeige eines Videos (bei vorhandenem Video-Media)
 
 #### Styles und Templates im Publisher setzen ####
 
