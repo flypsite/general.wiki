@@ -33,6 +33,12 @@ Die verfügbaren Features für die einzelnen Layouts sehen Sie in den Spalten 3-
 * `iframe`: Anzeige eines iFrames (nutzt Link für die Source des iFrames)
 * `video`: Anzeige eines Videos (bei vorhandenem Video-Media)
 
+Um eine Nachricht mit angehängtem Bild ***ohne*** dieses Bild darzustellen, wählen Sie `message` oder eines der `text`-Layouts.
+
+Um eine vollflächige Verlinkung auf einer Nachricht zu erreichen, wählen Sie `text_link`, ìmage_link` oder `image_text_link`.
+
+Die `message`- und `postcard`-Layouts sind für SocialMedia-Nachrichten voreingestellt (inkl. User-Info, wie von den Services gefordert).
+
 #### Styles und Templates im Publisher setzen ####
 
 Beim Editieren einer Nachricht (Stift-Icon klicken) im Publisher/DnD können Sie die Style-Angabe am Fuß der Nachricht (`**plain** | message | base`) editieren. Ebenso lässt sich dort das Template umschalten (`plain | **message** | base`).
