@@ -6,7 +6,7 @@ Beim Editieren von Nachrichten im Publisher sowie bei automatischen Weiterleitun
 
 * Klicken Sie auf das Stift-Icon an einer Nachricht.
 * Doppelklicken Sie in der Zeile unten auf den Style-Namen oder den Layout-Namen, um ihn vollständig auszuwählen: 
-* ![Layouts](handbuch/layouts.jpg)
+* ![Set Styles](handbuch/setstyles.jpg)
 * Tragen Sie das neue Layout ein.
 * Speichern Sie mit erneutem Klick auf das Stift-Icon.
 
