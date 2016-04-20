@@ -7,17 +7,19 @@
 
 * Beispiel-Code
 
-`<script>
-function getPixel(id, param) {
-  switch(id) {
-    case 'more-messages':
-        // do something
-        break;
-    case 'video':
-        // do something
-        break;
-    default:
-        // do something
-  }
-}
-</script>`
+`
+	<script>
+	function getPixel(id, param) {
+	  switch(id) {
+		case 'more-messages':
+			// do something
+			break;
+		case 'video':
+			// do something
+			break;
+		default:
+			// do something
+	  }
+	}
+	</script>
+`
