@@ -13,4 +13,4 @@
 1. [Styles und Templates](Styles-und-Templates)
 1. [User-Verwaltung](User-Verwaltung)
 1. [Sendegrafik-Aufbau](Sendegrafik-Aufbau)
-1. [Zaehlpixel](Zählpixel)
+1. [Zählpixel](Zaehlpixel)
