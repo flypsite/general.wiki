@@ -5,9 +5,9 @@
 1. 'slideshow', getriggert beim Klick auf einen Slideshow-Button
 
 
-* Beispiel-Code
 
-	
+
+	<script>
 	function getPixel(id, param) {
 	  switch(id) {
 		case 'more-messages':
@@ -20,4 +20,4 @@
 			// do something
 	  }
 	}
-	
+	</script>
