@@ -1,11 +1,23 @@
 ## Zählpixel ##
-Über “Manage Authors” haben Sie die Möglichkeit neue Benutzer einzuladen und Einstellungen für diese vorzunehmen. "Manage Authors" erfordert das Recht "Manager". Die Funktion ist im [User-Menü oben links](Login-und-Dashboard#men%C3%BCs-auf-allen-backend-seiten) zu finden.
+Über die HTML-Injection (Clients) kann eine auf Clientbasis definierte Funktion genutzt werden, die bei verschiedene User-Interaktionen vom System automatisch aufgerufen wird. Hiermit können z.B. Zählpixel abgerufen werden. Im Übergabeparameter 'id' können folgende Werte (String) vorkommen:
+1. 'more-messages', getriggert beim automatischen Nachladen der Seite / Scrollen
+1. 'video', getriggert beim Auf- / Zuklappen den Videobereiches
+1. 'slideshow', getriggert beim Klick auf einen Slideshow-Button
 
 
-
-* Code
+* Beispiel-Code
 
 `<script>
-function getPixel(param) {
+function getPixel(id, param) {
+  switch(id) {
+    case 'more-messages':
+        // do something
+        break;
+    case 'video':
+        // do something
+        break;
+    default:
+        // do something
+  }
 }
 </script>`
