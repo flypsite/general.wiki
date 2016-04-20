@@ -1,5 +1,5 @@
 ## Zählpixel ##
-Über die HTML-Injection [Clients](Clients) kann eine auf Clientbasis definierte Funktion genutzt werden, die bei verschiedene User-Interaktionen vom System automatisch aufgerufen wird. Hiermit können z.B. Zählpixel abgerufen werden. Im Übergabeparameter 'id' können folgende Werte (String) vorkommen:
+Über die HTML-Injection [Clients](FlypSite-Clients) kann eine auf Clientbasis definierte Funktion genutzt werden, die bei verschiedene User-Interaktionen vom System automatisch aufgerufen wird. Hiermit können z.B. Zählpixel abgerufen werden. Im Übergabeparameter 'id' können folgende Werte (String) vorkommen:
 * 'more-messages', getriggert beim automatischen Nachladen der Seite / Scrollen
 * 'video', getriggert beim Auf- / Zuklappen den Videobereiches
 * 'slideshow', getriggert beim Klick auf einen Slideshow-Button
