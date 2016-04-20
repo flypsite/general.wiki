@@ -7,7 +7,7 @@
 
 * Beispiel-Code
 
-
+`
 	<script>
 	function getPixel(id, param) {
 	  switch(id) {
@@ -22,3 +22,4 @@
 	  }
 	}
 	</script>
+`
