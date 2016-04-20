@@ -5,7 +5,7 @@
 1. 'slideshow', getriggert beim Klick auf einen Slideshow-Button
 
 
-
+**Beispiel-Code**
 
 	<script>
 	function getPixel(id, param) {
