@@ -7,8 +7,7 @@
 
 * Beispiel-Code
 
-`
-	<script>
+`	<script>
 	function getPixel(id, param) {
 	  switch(id) {
 		case 'more-messages':
