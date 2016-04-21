@@ -16,6 +16,9 @@
 		case 'video':
 			// do something
 			break;
+		case 'slideshow':
+			// do something
+			break;
 		default:
 			// do something
 	  }
