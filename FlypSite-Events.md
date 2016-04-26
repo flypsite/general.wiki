@@ -1,7 +1,7 @@
 ## FlypSite-Events ##
 
 ### Was ist ein "Event"? ###
-Ein "Event" ist die Ordnungseinheit in FlypSite. Sie können Autoren für genau einen Event einladen, Sie können (unter Specials/CSS-Editor/event.css) eventspezifische Gestaltungsänderungen für die Web-Clients vornehmen, und sie bearbeiten alleine oder gemeinsam mit anderen die Nachrichten eines Events. Die Dauer eines Events kann dabei sehr unterschiedlich sein: Bei der Berichterstattung über ein Konzert ist das Event vielleicht nur 4 Stunden lang; beim Liveblog einer [Wanderung durch die Alpen](http://europa-grenzenlos.ndr.flyp.tv) kann es auch einmal drei Monate lang sein. Auch Dauerevents, die ein Jahr oder länger laufen, sind denkbar.
+Ein "Event" ist die Ordnungseinheit in FlypSite. Sie können Autoren für genau einen Event einladen, Sie können (unter Specials/CSS-Editor/event.css) eventspezifische Gestaltungsänderungen für die Web-Clients vornehmen, und sie bearbeiten alleine oder gemeinsam mit anderen die Nachrichten eines Events. Die Dauer eines Events kann dabei sehr unterschiedlich sein: Bei der Berichterstattung über ein Konzert ist das Event vielleicht nur 4 Stunden lang; beim Liveblog einer [Wanderung durch die Alpen](https://live.flyp.tv/ndr/europa-grenzenlos/twolist.html) kann es auch einmal drei Monate lang sein. Auch Dauerevents, die ein Jahr oder länger laufen, sind denkbar.
 
 ### Eventzeiten sind wichtig! ###
 Bitte machen Sie sich beim Anlegen eines Events die Mühe, Event-Startdatum und Eventdauer anzugeben (in der Checkliste beim Neuanlegen eines Events, später erreichbar vom Dashboard). Wenn ein Event keine Startzeitpunkt/Dauer hat, werden laufende Sammler 24 Stunden nach Start automatisch ausgeschaltet. 
