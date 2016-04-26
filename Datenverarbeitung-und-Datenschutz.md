@@ -82,7 +82,7 @@ FlypSite benutzt standardmässig keine Zählpixel, bietet den Kunden aber die M�
 ##### Websocket #####
 FlypSite benutzt die Websocket-Technologie, um Inhalte zeitnah an den Webbrowser zu liefern. Dabei bedient sich 4=1 des Dienstes Pusher.com. Durch Pusher.com werden 3rd-Party-Cookies für die Domänen pusherapp.com und pusher.com gesetzt.
 
-  * Pusher.com [Datenschutz](https://pusher.com/legal/privacy), [AGB](http://pusher.com/legal/terms)
+  * Pusher.com <a href="https://pusher.com/legal/privacy" target="_blank">Datenschutz</a>, <a href="http://pusher.com/legal/terms" target="_blank">AGB</a>
 
 ##### Cookies #####
 
