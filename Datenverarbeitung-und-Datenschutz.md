@@ -18,9 +18,9 @@ Kunden können das System auf Eventbasis oder dauerhaft als Software-as-a-Servic
 
 Die Server für den Betrieb von FlypSite befinden sich in gesicherten Rechenzentren in Deutschland; es handelt sich um sog. "Dedicated Server" (Rootserver) der Firma 1&1 Internet AG in Montabaur.
 
-  * [1&1: AGB](https://hosting.1und1.de/Gtc?linkId=ct.nav.gtc)
-  * [1&1: Besondere Geschäftsbedingungen Server](https://hosting.1und1.de/TcRootserver?linkId=ct.lnk.agbserver)
-  * [1&1: Technische und organisatorische Maßnahmen nach Anlage zu §9 BDSG, PDF](../TOMs_nach_BDSG.PDF)
+  * <a href="https://hosting.1und1.de/Gtc?linkId=ct.nav.gtc" target="_blank">1&1: AGB</a>
+  * <a href="https://hosting.1und1.de/TcRootserver?linkId=ct.lnk.agbserver" target="_blank">1&1: Besondere Geschäftsbedingungen Server</a>
+  * <a href="../TOMs_nach_BDSG.PDF" target="_blank">1&1: Technische und organisatorische Maßnahmen nach Anlage zu §9 BDSG, PDF</a>
 
 
 ### Nachrichten einsammeln ###
@@ -32,21 +32,21 @@ Die hier eingesammelten Daten werden von Usern in den Angeboten von Drittanbiete
 ##### Liste der Drittanbieter-Services: #####
 
   * Twitter: 
-    * [Datenschutz](https://twitter.com/privacy)
-    * [Anzeigen von Tweets und anderen Twitter Inhalten](https://about.twitter.com/de/press/brand-assets)
-    * [Richtlinien für die Verwendung von Tweets in Broadcasts](https://support.twitter.com/articles/318867-richtlinien-fur-die-verwendung-von-tweets-in-broadcasts)
+    * <a href="https://twitter.com/privacy" target="_blank">Datenschutz</a>
+    * <a href="https://about.twitter.com/de/press/brand-assets" target="_blank">Anzeigen von Tweets und anderen Twitter Inhalten</a>
+    * <a href="https://support.twitter.com/articles/318867-richtlinien-fur-die-verwendung-von-tweets-in-broadcasts" target="_blank">Richtlinien für die Verwendung von Tweets in Broadcasts</a>
   * Facebook: 
-    * [Datenschutz](https://de-de.facebook.com/about/privacy/)
-    * [Teilen deiner Inhalte und Informationen](http://de-de.facebook.com/terms.php?locale=DE)
+    * <a href="https://de-de.facebook.com/about/privacy/" target="_blank">Datenschutz</a>
+    * <a href="http://de-de.facebook.com/terms.php?locale=DE" target="_blank">Teilen deiner Inhalte und Informationen</a>
   * Instagram: 
-    * [Datenschutz](https://help.instagram.com/155833707900388/)
-    * [API Terms of Use](http://instagram.com/about/legal/terms/api/)
+    * <a href="https://help.instagram.com/155833707900388/" target="_blank">Datenschutz</a>
+    * <a href="http://instagram.com/about/legal/terms/api/" target="_blank">API Terms of Use</a>
   * Google+ / Youtube: 
-    * [Datenschutz](http://www.google.com/intl/de/policies/privacy/)
-    * [Your Content in our Services](http://www.google.com/intl/en/policies/terms/)
+    * <a href="http://www.google.com/intl/de/policies/privacy/" target="_blank">Datenschutz</a>
+    * <a href="http://www.google.com/intl/en/policies/terms/" target="_blank">Your Content in our Services</a>
   * Vine: 
-    * [Datenschutz](https://vine.co/privacy)
-    * [Displaying Vine videos](https://vine.co/logo)
+    * <a href="https://vine.co/privacy" target="_blank">Datenschutz</a>
+    * <a href="https://vine.co/logo" target="_blank">Displaying Vine videos</a>
 
 
 
