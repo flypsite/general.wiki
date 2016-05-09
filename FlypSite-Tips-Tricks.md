@@ -1,2 +1,4 @@
-## FlypSite Tips & Tricks ##
-Über die HTML-Injection auf der Seite [Clients](FlypSite-Clients) kann eine auf Clientbasis definierte Funktion genutzt werden, die bei verschiedene User-Interaktionen vom System automatisch aufgerufen wird. Hiermit können 
+## FlypSite Tipps & Tricks ##
+
+* Eine FlypSite wächst dynamisch, ein iFrame normalerweise nicht. [Ab jetzt schon](Dynamischer-iFrame-leicht-gemacht)...
+* QR-Code gefällig? Das ist [einfach](QR-Code-als-Bild-einbinden)...
