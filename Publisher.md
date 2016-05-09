@@ -24,11 +24,12 @@ Der Drag-n-Drop-Publisher (DnD) bietet mehr Komfort zum Befüllen des Classic-Cl
 10. Nachricht aus dieser Liste löschen
 11. Publizieren: Verschiebt die Nachricht in die rechts ausgewählte Zielliste
 12. Miniatur des Bildes bzw. Vorschaubildes des angehängten Videos
-13. Ein grüner Punkt zeigt an, dass diese Nachricht in mindestens einer öffentlichen Liste publiziert wurde
+13. Diese Nachricht markieren
 14. Style der Nachricht
 15. zugewiesenes Template
 16. zugewiesene Größe
 17. Zeitpunkt, zu dem die Nachricht in FlypSite eingelaufen ist
+18. Das grüne Rechteck zeigt an, dass diese Nachricht in mindestens einer öffentlichen Liste publiziert wurde
 
 #### Eigene Nachrichten anlegen ####
 
