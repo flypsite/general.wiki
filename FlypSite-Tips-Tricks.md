@@ -1,0 +1,2 @@
+## FlypSite Tips & Tricks ##
+Über die HTML-Injection auf der Seite [Clients](FlypSite-Clients) kann eine auf Clientbasis definierte Funktion genutzt werden, die bei verschiedene User-Interaktionen vom System automatisch aufgerufen wird. Hiermit können 
