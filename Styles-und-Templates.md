@@ -8,7 +8,7 @@ Beim Editieren von Nachrichten im Publisher sowie bei automatischen Weiterleitun
 * Klicken Sie in der Zeile unten auf den Style-Namen oder den Layout-Namen:
 * ![Set Styles](handbuch/setstyles.jpg)
 * Wählen sie das Layout oder den Style aus der Liste aus.
-* Speichern Sie mit erneutem Klick auf das Stift-Icon.
+* Speichern Sie mit Klick auf den Haken.
 
 #### Styles und Templates für User, bei Auto-Forward und im Plumber setzen ####
 
