@@ -21,10 +21,6 @@ Nach dem erfolgreichen Einloggen befinden Sie sich auf dem Dashboard. Wählen Si
 
 Nach der Auswahl eines Events finden Sie auf dem Dashboard folgende Information und Links:
 
-
-
-![Login](handbuch/1Login.png){:style="float: right;margin-right: 7px;margin-top: 7px;"}
-
 * Link zum FlypSite Handbuch
 * Start- und Endzeitpunkt ihres Events und Link zur Checkliste
 * Live-Statistik
