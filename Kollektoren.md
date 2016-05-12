@@ -11,7 +11,7 @@ Für Ihre Berichterstattung stehen Twitter, Facebook, Instagram, Google+, RSS, M
 
 Wichtig ist eine **Grundregel**: FlypSite-Kollektoren sind keine Suchen, die zurückliegende Ergebnisse liefern; vielmehr sammeln Sie neu einlaufende Nachrichten, sobald Sie einen Kollektor einschalten. Diese Nachrichten stehen dann im Publisher dauerhaft zur Verfügung (es sei denn, sie werden im jeweiligen Service gelöscht).
 
-Der Sprachfilter (Spalte `lang` in der Liste der Quellen) steht für alle Kollektoren unabhängig von den Services zur Verfügung. Er erwartet einen einzelnen Wert, z.B. `de` für Deutsch, `en` für Englisch, um nur Nachrichten dieser Sprache einzusammeln.
+Der Sprachfilter (Spalte `lang` in der Liste der Quellen) steht für alle Kollektoren unabhängig von den Services zur Verfügung. Er erwartet einen einzelnen Wert, z.B. `de` für Deutsch, `en` für Englisch, um nur Nachrichten dieser Sprache einzusammeln. Alternativ können auch mehrere Sprachen (mit Komma getrennt) eingetragen werden.
 
 Einen Funktionstest können Sie für die einzelnen Services so machen:
 
