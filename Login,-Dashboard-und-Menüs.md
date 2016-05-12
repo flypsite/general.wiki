@@ -19,6 +19,8 @@ Nach dem erfolgreichen Einloggen befinden Sie sich auf dem Dashboard. Wählen Si
 
 ***Und was ist eigentlich ein Event?*** Mehr Informationen [hier](FlypSite-Events).
 
+![User-Menü](handbuch/4dashboard.png)
+
 Nach der Auswahl eines Events finden Sie auf dem Dashboard folgende Information und Links:
 
 * Link zum FlypSite Handbuch
