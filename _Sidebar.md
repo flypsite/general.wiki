@@ -14,4 +14,4 @@
 1. [User-Verwaltung](User-Verwaltung)
 1. [Sendegrafik-Aufbau](Sendegrafik-Aufbau)
 1. [Zählpixel](Zaehlpixel)
-1. [FlypSite Tips & Tricks](FlypSite-Tips-Tricks)
+1. [FlypSite Tipps & Tricks](FlypSite-Tips-Tricks)
