@@ -25,7 +25,7 @@ Nach der Auswahl eines Events finden Sie auf dem Dashboard folgende Information 
 * Start- und Endzeitpunkt ihres Events und Link zur Checkliste
 * Live-Statistik
 * Status der Kollektoren und Link zur Collectorseite
-* Link zum Bearbeiten des Users, Avatar, Userstyle u.a.
+* Link zum Bearbeiten des Users: Avatar, Userstyle u.a.
 * vorhandene Clients
 * Email-Adresse des Events
 * Token des Browser-Plugins
