@@ -49,7 +49,7 @@ In der Menuleiste oben links finden Sie Informationen zu Ihrem Account:
 Klicken Sie auf den Eventnamen rechts oben, um von jeder Backend-Seite aus den aktuellen (Default-)Client aufzurufen. 
 
 
-![Owner-Wechsel](handbuch/2menu1.png)
+![Owner-Wechsel](handbuch/3menu2.png)
 
 Oben rechts in der Menüleiste steht der Name Ihrer Firma oder Redaktion. Wenn Sie zu mehreren Redaktionen gehören, können Sie mithilfe des DropDown-Menüs zwischen diesen wechseln.
 
