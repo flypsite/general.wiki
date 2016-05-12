@@ -46,7 +46,7 @@ In der Menuleiste oben links finden Sie Informationen zu Ihrem Account:
 
 #### Direktlink zum Client des aktuellen Events ####
 
-5. Klicken Sie auf den Eventnamen rechts oben, um von jeder Backend-Seite aus den aktuellen (Default-)Client aufzurufen. 
+5 Klicken Sie auf den Eventnamen rechts oben, um von jeder Backend-Seite aus den aktuellen (Default-)Client aufzurufen. 
 
 
 ![Owner-Wechsel](handbuch/2menu1.png)
