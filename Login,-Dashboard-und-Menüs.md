@@ -21,13 +21,15 @@ Nach dem erfolgreichen Einloggen befinden Sie sich auf dem Dashboard. Wählen Si
 
 Nach der Auswahl eines Events finden Sie auf dem Dashboard folgende Information und Links:
 
-* Start- und Endzeitpunkt ihres Events
+* Link zum FlypSite Handbuch
+* Start- und Endzeitpunkt ihres Events und Link zur Checkliste
 * Live-Statistik
-* Status der Kollektoren
+* Status der Kollektoren und Link zur Collectorseite
+* Link zum Bearbeiten des Users, Avatar, Userstyle u.a.
 * vorhandene Clients
 * Email-Adresse des Events
-* Token des Browser-Plugins und des Maongo-Players
-* Links zum FLYPSITE-Plugin (Chrome & Firefox)
+* Token des Browser-Plugins
+* Links zum FlypSite-Plugin (Chrome & Firefox)
 * Link zum Löschen des Events
 * Embed-Code für die zum Event gehörenden Clients
 * Vorschau des Clients The FlypSite Teaser
