@@ -39,15 +39,17 @@ In der Menuleiste oben links finden Sie Informationen zu Ihrem Account:
 
 ![User-Menü](handbuch/2menu1.png)
 
-* Ihr  persönlicher Username.
-* Über “Account” gelangen Sie in die Account-Einstellungen, in denen Sie u.a. ihr Passwort und ihre E-Mail-Adresse ändern können.
-* Sofern Sie die Berechtigung haben, können Sie über “Manage Authors” neue Benutzer hinzufügen und deren Accountdetails editieren.
-* Über “Logout” loggen Sie sich aus dem FlypSite-Backend aus.
-
-![Owner-Wechsel(handbuch/3menu2.png)
-
-Oben rechts in der Menüleiste steht der Name Ihrer Firma oder Redaktion. Wenn Sie zu mehreren Redaktionen gehören, können Sie mithilfe des DropDown-Menüs zwischen diesen wechseln.
+1. Ihr  persönlicher Username.
+2. Über “Account” gelangen Sie in die Account-Einstellungen, in denen Sie u.a. ihr Passwort und ihre E-Mail-Adresse ändern können.
+3. Sofern Sie die Berechtigung haben, können Sie über “Manage Authors” neue Benutzer hinzufügen und deren Accountdetails editieren.
+4. Über “Logout” loggen Sie sich aus dem FlypSite-Backend aus.
 
 #### Direktlink zum Client des aktuellen Events ####
 
 Klicken Sie auf den Eventnamen rechts oben, um von jeder Backend-Seite aus den aktuellen (Default-)Client aufzurufen. 
+
+
+![Owner-Wechsel](handbuch/2menu1.png)
+
+Oben rechts in der Menüleiste steht der Name Ihrer Firma oder Redaktion. Wenn Sie zu mehreren Redaktionen gehören, können Sie mithilfe des DropDown-Menüs zwischen diesen wechseln.
+
