@@ -15,11 +15,13 @@ Füllen Sie im Log-in-Dialog die Felder entsprechend Ihrer Zugangsdaten aus und 
 ## Das Dashboard ##
 *Oder: Wo bin ich und geht es uns gut?*
 
-Nach dem erfolgreichen Einloggen befinden Sie sich auf dem Dashboard. Wählen Sie aus der rechten Liste den Event aus, den sie bearbeiten möchten. Sie können die Liste der Events auch filtern, oder dort einen neuen Event anlegen. 
+![Dashboard](handbuch/4dashboard.png)
+
+Nach dem erfolgreichen Einloggen befinden Sie sich auf dem Dashboard. Wählen Sie aus der rechten Liste (1) den Event aus, den sie bearbeiten möchten. Sie können die Liste der Events auch filtern (2), oder dort einen neuen Event anlegen (3). 
 
 ***Und was ist eigentlich ein Event?*** Mehr Informationen [hier](FlypSite-Events).
 
-Nach der Auswahl eines Events finden Sie auf dem Dashboard folgende Information und Links:
+Nach der Auswahl eines Events finden Sie auf dem Dashboard (4) folgende Information und Links:
 
 * Link zum FlypSite Handbuch
 * Start- und Endzeitpunkt ihres Events und Link zur Checkliste
@@ -32,7 +34,7 @@ Nach der Auswahl eines Events finden Sie auf dem Dashboard folgende Information 
 * Links zum FlypSite-Plugin (Chrome & Firefox)
 * Link zum Löschen des Events
 * Embed-Code für die zum Event gehörenden Clients
-* Vorschau des Clients The FlypSite Teaser
+* Vorschau des Clients “The FlypSite Teaser“
 
 ***
 
@@ -54,4 +56,3 @@ Klicken Sie auf den Eventnamen rechts oben, um von jeder Backend-Seite aus den a
 ![Owner-Wechsel](handbuch/3menu2.png)
 
 Oben rechts in der Menüleiste steht der Name Ihrer Firma oder Redaktion. Wenn Sie zu mehreren Redaktionen gehören, können Sie mithilfe des DropDown-Menüs zwischen diesen wechseln.
-
