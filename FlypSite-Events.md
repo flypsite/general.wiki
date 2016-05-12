@@ -13,13 +13,15 @@ Bitte machen Sie sich beim Anlegen eines Events die Mühe, Event-Startdatum und 
 
 Um einen neuen Event anzulegen, klicken Sie im Dashboard auf “Neuen Event anlegen”. Darauf erscheint ein Dialogfenster, in dem Sie wie folgt vorgehen:
 
-* Geben Sie hier den Namen des Events ein
-* Wählen Sie den Event-Typ aus dem Drop-Down Menu aus
-* Bestätigen Sie mit einem Klick auf “Event anlegen” 
+![Neuer Event](handbuch/5neuerevent.png)
+
+1. Geben Sie hier den Namen des Events ein
+2. Wählen Sie den Event-Typ aus dem Drop-Down Menu aus
+3. Bestätigen Sie mit einem Klick auf “Event anlegen” 
 
 Nach dem  Anlegen des Events gelangt man zur Checkliste. In der Checkliste können Sie dem Event einen Titel und eine ausführliche Beschreibung geben und die Eventdauer festlegen. Eine einfache Konfiguration der Kollektoren können Sie direkt in der Checkliste vornehmen. Reichen die Mittel dort nicht aus, wechseln Sie nach dem Abschicken der Checkliste auf die Collectors-Seite. 
 
-## Eventtpen ##
+## Eventtypen ##
 
 #### Broadcast-Event ####
 Dieser Eventtyp enthält einen Minimalbestand an Listen; nutzen Sie ihn für die Sendegrafik-Ausspielung mit FlypCaster, wenn keine Webausspielung geplant ist.
