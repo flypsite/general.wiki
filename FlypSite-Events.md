@@ -11,9 +11,9 @@ Die Dauer eines Events kann dabei sehr unterschiedlich sein: Bei der Berichterst
 
 
 ### Eventzeiten sind wichtig! ###
-Bitte machen Sie sich beim Anlegen eines Events die Mühe, Event-Startdatum und Eventdauer anzugeben (in der Checkliste beim Neuanlegen eines Events, später erreichbar vom Dashboard). Wenn ein Event keine Startzeitpunkt/Dauer hat, werden laufende Sammler 24 Stunden nach Start automatisch ausgeschaltet. 
+Bitte machen Sie sich beim Anlegen eines Events die Mühe, Event-Startdatum und Eventdauer anzugeben (in der Checkliste beim Neuanlegen eines Events, später erreichbar vom Dashboard). Wenn ein Event keine(n) Startzeitpunkt/Dauer hat, werden laufende Kollektoren 24 Stunden nach Start automatisch ausgeschaltet. 
 
-Übrigens müssen Sie Sammler **immer** manuell starten - sie laufen bei Eventstart nicht alleine los! (Checkliste oder Collectors-Seite).
+Übrigens müssen Sie Kollektoren **immer** manuell starten - sie laufen bei Eventstart nicht alleine los! (Checkliste oder Collectors-Seite).
 	
 ### Neuen Event anlegen ###
 
