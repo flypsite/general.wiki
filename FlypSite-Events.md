@@ -1,7 +1,7 @@
 ## FlypSite-Events ##
 
 ### Was ist ein "Event"? ###
-Ein "Event" ist die Ordnungseinheit in FlypSite. Für jede Ihrer Veranstaltungen legen Sie ein neues FlypSite-Event an. Sie haben drei verschiedene Eventtypen zur Verfügung: für Webausspielungen den TwoList- und TwoListWithVideo-Event und den Classic-Event und für Ihre Sendegrafik den Broadcast-Event. 
+Ein "Event" ist die Ordnungseinheit in FlypSite. Für jede Ihrer Veranstaltungen legen Sie ein neues FlypSite-Event an. Drei verschiedene Eventtypen stehen Ihnen zur Verfügung: für Webausspielungen den TwoList- und TwoListWithVideo-Event und den Classic-Event und für Ihre Sendegrafik den Broadcast-Event. 
 
 Sie können Autoren für genau einen Event einladen und Sie bearbeiten alleine oder gemeinsam mit anderen die Nachrichten eines Events.
 
