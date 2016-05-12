@@ -17,10 +17,17 @@ Funktionen:
 Der Code im Einzelnen:
 
 	(function () {
-		var f_eventurl = document.getElementById('f_frame').getAttribute('src').match(/\/([^\/]+?)\//)[1];
+		var scripts = document.getElementsByTagName('script');
+		var current = scripts[scripts.length-1].src;
+		var f_eventurl = current.match(/^(.*)growing.js/)[1];
+		var client = current.match(/client=([^&]+)/);
+		if (client) client = client[1] + ".html";
+		else client = "index.html";
+		f_eventurl = f_eventurl + client;
 		var f_body     = document.body, f_html = document.documentElement, f_allowed = false;
 		var f_frameid  = "flypsiteFrame" + Math.round(Math.random()*10e15);
-		document.write('<iframe id="'+ f_frameid +'" class="flypsiteFrame" frameborder="0" src="//'+ f_eventurl +'/?'+ f_frameid +'" width="100%" scrolling="no" seamless="seamless"></iframe>');
+		var f_orientat = 0;
+		document.write('<iframe id="'+ f_frameid +'" class="flypsiteFrame" frameborder="0" src="'+ f_eventurl +'?'+ f_frameid +'&allowmessaging" height="800px" width="100%" scrolling="no" seamless="seamless"></iframe>');
 
 		window.addEventListener('message', function(e) {
 			var message = e.data;
@@ -29,7 +36,16 @@ Der Code im Einzelnen:
 			el.style.height = (marr[1]) + "px";
 			f_allowed = true;
 		});
-
+	
+		window.addEventListener("orientationchange", function() {
+			// reload iframe
+			var el = document.getElementById(f_frameid);
+			f_orientat = (f_orientat + 1) % 2;
+			el.setAttribute('src', f_eventurl +'?'+ f_frameid +'&allowmessaging&' + f_orientat);
+			window.location.hash = '#top';
+			window.scroll(0,0);
+		}, false);
+	
 		window.addEventListener('scroll', function(e){
 			var f_height = Math.max( f_body.scrollHeight, f_body.offsetHeight, f_html.clientHeight, f_html.scrollHeight, f_html.offsetHeight );
 			document.getElementById(f_frameid).contentWindow.postMessage('frame-top:' + document.getElementById(f_frameid).getBoundingClientRect().top, '*');
