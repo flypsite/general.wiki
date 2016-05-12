@@ -34,7 +34,7 @@ Nach der Auswahl eines Events finden Sie auf dem Dashboard (4) folgende Informat
 * Links zum FlypSite-Plugin (Chrome & Firefox)
 * Link zum Löschen des Events
 * Embed-Code für die zum Event gehörenden Clients
-* Vorschau des Clients The FlypSite Teaser
+* Vorschau des Clients “The FlypSite Teaser“
 
 ***
 
