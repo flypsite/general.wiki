@@ -44,9 +44,9 @@ In der Menuleiste oben links finden Sie Informationen zu Ihrem Account:
 3. Sofern Sie die Berechtigung haben, können Sie über “Manage Authors” neue Benutzer hinzufügen und deren Accountdetails editieren.
 4. Über “Logout” loggen Sie sich aus dem FlypSite-Backend aus.
 
-#### 5. Direktlink zum Client des aktuellen Events ####
+#### Direktlink zum Client des aktuellen Events (5.) ####
 
-5 Klicken Sie auf den Eventnamen rechts oben, um von jeder Backend-Seite aus den aktuellen (Default-)Client aufzurufen. 
+Klicken Sie auf den Eventnamen rechts oben, um von jeder Backend-Seite aus den aktuellen (Default-)Client aufzurufen. 
 
 
 ![Owner-Wechsel](handbuch/2menu1.png)
