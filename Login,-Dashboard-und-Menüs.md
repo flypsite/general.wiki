@@ -2,6 +2,8 @@
 Rufen Sie in einem standardkonformen Browser (Chrome, Firefox, Safari) das Backend unter https://flyphq.com auf.
 Füllen Sie im Log-in-Dialog die Felder entsprechend Ihrer Zugangsdaten aus und loggen Sie sich ein.
 
+![Login](handbuch/1Login.png)
+
 ***Noch keine Zugangsdaten?*** *Bitte wenden Sie sich an die FlypSite-Verantwortlichen Ihrer Redaktion: Sie können Sie einfach zur Mitarbeit einladen!*
 
 ***Noch kein FlypSite-Kunde?*** *Bitte wenden Sie sich an joachim@viergleicheins.de für einen Testzugang!*
@@ -35,12 +37,14 @@ Nach der Auswahl eines Events finden Sie auf dem Dashboard folgende Information 
 ## Menüs (auf allen Backend-Seiten)
 In der Menuleiste oben links finden Sie Informationen zu Ihrem Account:
 
-![User-Menü](handbuch/usermenu.jpg)
+![User-Menü](handbuch/2menu1.png)
 
 * Ihr  persönlicher Username.
 * Über “Account” gelangen Sie in die Account-Einstellungen, in denen Sie u.a. ihr Passwort und ihre E-Mail-Adresse ändern können.
 * Sofern Sie die Berechtigung haben, können Sie über “Manage Authors” neue Benutzer hinzufügen und deren Accountdetails editieren.
 * Über “Logout” loggen Sie sich aus dem FlypSite-Backend aus.
+
+![Owner-Wechsel(handbuch/3menu2.png)
 
 Oben rechts in der Menüleiste steht der Name Ihrer Firma oder Redaktion. Wenn Sie zu mehreren Redaktionen gehören, können Sie mithilfe des DropDown-Menüs zwischen diesen wechseln.
 
