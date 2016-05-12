@@ -1,7 +1,7 @@
 ## FlypSite-Events ##
 
 ### Was ist ein "Event"? ###
-Ein "Event" ist die Ordnungseinheit in FlypSite. Sie haben drei verschiedene Eventtypen zur Verfügung: für Webausspielungen den TwoList Client und den Kachel Client und für Fernsehevents den Broadcast Client. 
+Ein "Event" ist die Ordnungseinheit in FlypSite. Sie haben drei verschiedene Eventtypen zur Verfügung: für Webausspielungen den TwoList Event und den Classic Event und für Fernsehevents den Broadcast Event. 
 
 Sie können Autoren für genau einen Event einladen und Sie bearbeiten alleine oder gemeinsam mit anderen die Nachrichten eines Events.
 
