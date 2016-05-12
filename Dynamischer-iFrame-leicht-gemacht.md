@@ -56,4 +56,4 @@ Der Code im Einzelnen:
 
 Getestet auf allen aktuellen Desktop-Browsern (OSX und Win: FF, Chrome, Safari) und MSIE ab Version 9, auf iOS 7 und 8, Android 4.3, ChromeOS.
 
-Testseiten: http://developer.flyp.tv/if.html, http://developer.flyp.tv/iflist.html.
+Testseite: https://flypsite.github.io/demo/demo_growing.html .
