@@ -33,7 +33,7 @@ Alle eigehenden Nachrichten landen zunächst in der Liste "Eingang". Darüber hi
 
 Benötigen Sie weitere Listen zur Strukturierung Ihrer Arbeit (z.B. eine Twitter-Liste), so können Sie als "Experte" (Userrecht) diese unter "Streams" anlegen. Diese Listen sollten im Normalfall "private" sein.
 
-In den Kollektoren können Sie dann - um im Beispiel Twitter zu bleiben - einige oder alle Twitter-Quellen in die angelegte Twitter-Liste weiterleiten. Bei jeder Source gibt es ein kleines Aufklappmenü; wählen Sie dort `show options`; im Auto-Forward-Menü können Sie auf private oder öffentliche Listen weiterleiten und ggf. auch noch Filter und Modifikatoren setzen (vgl. [Plumber](Plumber) - dort tauchen die Source-Weiterleitungen dann auch auf!). 
+In den Kollektoren können Sie dann - um im Beispiel Twitter zu bleiben - einige oder alle Twitter-Quellen in die angelegte Twitter-Liste weiterleiten. Bei jeder Source gibt es ein kleines Aufklappmenü; wählen Sie dort `show options`; im Auto-Forward-Menü können Sie auf private oder öffentliche Listen weiterleiten und ggf. auch noch Filter und Modifikatoren setzen (vgl. [Plumber](Plumber) - dort tauchen die Source-Weiterleitungen dann auch auf). 
 
 #### Weiterleitung (Autoforward) im Plumber ####
 
@@ -43,4 +43,4 @@ Weitergehende Auto-Weiterleitungen richten Sie am Besten im [Plumber](Plumber) e
 
 Die im Dashboard angezeigte Mailadresse des Events können Sie nutzen, um Nachrichten direkt an den FlypSite-Event zu senden. Sie können auch Bilder anhängen (JPEG, PNG); die Bilder werden von FlypSite auf die Maximalgröße 1000x1000 Pixel eingepasst und ggf. automatisch rotiert.
 
-Eine Bilderstrecke können Sie auch per Mail erstellen: setzen Sie den Titel der Mail (Subject) auf `#slideshow Ein Name` (also inkl. eines eigenen Bezeichners für die Slideshow) und hängen Sie einige Bilder an. Die Nachricht läuft dann als Slideshow im Publisher ein, inkl. einer (editierbaren) Subliste mit den eigenen Bildern.
+Eine Bilderstrecke können Sie auch per Mail erstellen: setzen Sie einen aussagekräftigen Titel für die Mail (Subject) und hängen Sie einige Bilder an. Die Nachricht läuft dann als Slideshow im Publisher ein, inkl. einer (editierbaren) Subliste mit den eigenen Bildern.
