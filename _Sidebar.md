@@ -1,6 +1,7 @@
 ## [Home](../) ##
 * [Datenschutzerklärung](Datenverarbeitung-und-Datenschutz)
     * [Browser-Extension](https://github.com/flypsite/general/wiki/Datenverarbeitung-und-Datenschutz#datenschutzerkl%C3%A4rung-f%C3%BCr-die-easy-flypsite-extension-chrome-und-firefox)
+    * [Datenschutzhinweis für Endnutzer](https://github.com/flypsite/general/wiki/Datenverarbeitung-und-Datenschutz#datenschutzhinweis-f%C3%BCr-enduser)
 * [Release Notes](Release-Notes)
 
 ## [Willkommen bei FlypSite](FlypSite-Handbuch) ##
