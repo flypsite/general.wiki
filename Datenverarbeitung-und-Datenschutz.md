@@ -220,7 +220,7 @@ Die Redaktion kann im FlypSite-Backend selbst sicherstellen, dass Teilnehmer an 
 
 ### Datenschutzerklärung für die "Easy FlypSite Extension" (Chrome und Firefox) ###
 
-	FlypSite ist ein Live-CMS zur Berichterstattung aus den sozialen Medien. 
+FlypSite ist ein Live-CMS zur Berichterstattung aus den sozialen Medien. 
 Die Easy FlypSite-Extension erlaubt Ihnen, Webinhalte an ein spezifische FlypSite-Event zu senden.
 
 Aus diesem Grund werden folgende Daten in Ihrem Browser gespeichert:
