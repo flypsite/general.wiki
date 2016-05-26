@@ -4,3 +4,19 @@ Nachrichten können Sublisten enthalten; offensichtlich ist das bei Slideshows, 
 Sublisten können an beliebigen Nachrichten mit der Medienklammer erzeugt werden.
 
 * Geben Sie im Medienklammer-Dialog `#slideshow Ein Name` an, um eine mit *Ein Name* benannte Slideshow zu erzeugen.
+* Geben Sie im Medienklammer-Dialog `#qa` an, um eine Question-and-Answer-Subliste zu erzeugen.
+
+### Sublisten manuell befüllen ###
+In beiden Fällen wird eine Subliste angelegt, die Sie mit Nachrichten befüllen können, nachdem Sie sie auf der rechten Publisher-Seite aktiviert haben.
+Für Slideshows sind beliebige Nachrichten in allen zur Verfügung stehenden Layouts (ausgenommen video, iframe, slideshow) möglich. Die QA-Sublisten interpretieren die untergeordneten Nachrichten (also die Nachrichten in der Subliste) immer als Layout `message`.
+
+### QA-Workflow ###
+Angenommen, Sie wollen einlaufende Fragen direkt unterhalb der Frage beantworten.
+
+* Im Publisher auf der linken Seite die Liste mit der eingelaufenen Frage auswählen (z.B. `Eingang`)
+* Bei der betreffenden Nachricht auf die Medienklammer klicken, `#qa` eingeben
+* Nach einem kleinen Moment wird in der Nachricht der Hinweis auf die Subliste ("Dieser Container enthält 0 Nachrichten") und der Link `show >` angezeigt.
+* `show >` klicken, die Subliste wird im rechten Bereich des Publishers angezeigt
+* Dort auf `new message` klicken und eine Antwort verfassen, die Antwort absenden.
+
+Das Ergebnis sieht dann so aus: (Abb)
