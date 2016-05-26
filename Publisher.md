@@ -28,7 +28,7 @@ Der Drag-n-Drop-Publisher (DnD) bietet mehr Komfort zum Befüllen des Classic-Cl
 14. Style der Nachricht
 15. zugewiesenes Template
 16. zugewiesene Größe
-17. Zeitpunkt, zu dem die Nachricht in FlypSite eingelaufen ist
+17. Nachrichten-Zeitpunkt (Zeitpunkt des Postens)
 18. Das grüne Rechteck zeigt an, dass diese Nachricht in mindestens einer öffentlichen Liste publiziert wurde
 
 #### Eigene Nachrichten anlegen ####
