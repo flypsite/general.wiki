@@ -3,6 +3,7 @@
 * 'more-messages', getriggert beim automatischen Nachladen der Seite durch Scrollen
 * 'video', getriggert beim Auf- / Zuklappen des Videobereiches
 * 'slideshow', getriggert beim Klick auf einen Slideshow-Button
+* 'poll', getriggert beim Abstimmen in einem FlypSite-Poll
 
 
 **Beispiel-Code**
@@ -17,6 +18,9 @@
 			// do something
 			break;
 		case 'slideshow':
+			// do something
+			break;
+		case 'poll':
 			// do something
 			break;
 		default:
