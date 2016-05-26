@@ -12,18 +12,18 @@ Der Drag-n-Drop-Publisher (DnD) bietet mehr Komfort zum Befüllen des Classic-Cl
 
 ![Nachricht](handbuch/nachricht.jpg)
 
-1. User-Icon / Nachrichten-Icon
+1. User-Icon
 2. User-Name
 3. User-Handle sowie die Quelle, und ggf. der Modus, mit dem die Nachricht gefunden wurde
 4. Headline
 5. Nachrichtentext
-6. ggf. ein Link (nur sinnvoll bei Teaser- und iFrame-Layouts)
+6. ggf. ein Link (nur sinnvoll bei "..._link"-, "iframe" und "video"-Layouts)
 7. Medientyp, wenn ein Bild/Video vorhanden ist
-8. Quickpublish: publiziert in die Soziale Ausgangsliste
+8. Quickpublish: Shortcut, um in die Soziale Ausgangsliste zu publizieren (das Ziel ist im Plumber änderbar)
 9. "Medienklammer": s.u.
 10. Nachricht aus dieser Liste löschen
-11. Publizieren: Verschiebt die Nachricht in die rechts ausgewählte Zielliste
-12. Miniatur des Bildes bzw. Vorschaubildes des angehängten Videos
+11. Publizieren: Lässt die Nachricht in die rechts ausgewählte Zielliste einlaufen
+12. Miniatur des Bildes bzw. Vorschaubildes des angehängten Videos (bei Klick: Bild-Editor)
 13. Diese Nachricht markieren
 14. Style der Nachricht
 15. zugewiesenes Template
