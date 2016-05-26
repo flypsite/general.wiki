@@ -15,8 +15,16 @@ Angenommen, Sie wollen einlaufende Fragen direkt unterhalb der Frage beantworten
 
 * Im Publisher auf der linken Seite die Liste mit der eingelaufenen Frage auswählen (z.B. `Eingang`)
 * Bei der betreffenden Nachricht auf die Medienklammer klicken, `#qa` eingeben
-* Nach einem kleinen Moment wird in der Nachricht der Hinweis auf die Subliste ("Dieser Container enthält 0 Nachrichten") und der Link `show >` angezeigt.
+* Nach einem kleinen Moment wird in der Nachricht der Hinweis auf die Subliste ("Dieser Container enthält 0 Nachrichten") und der Link `show >` angezeigt. Es wird automatisch das Layout `text_qa` gesetzt.
 * `show >` klicken, die Subliste wird im rechten Bereich des Publishers angezeigt
 * Dort auf `new message` klicken und eine Antwort verfassen, die Antwort absenden.
 
 Das Ergebnis sieht dann so aus: (Abb)
+
+### Slideshow-Workflow ###
+Slideshows werden automatisch aus Mails erzeugt, die mehrere Bildanhänge enthalten; auch manche Social-Media-Posts mit mehreren Bildern können als Slideshow einlaufen.
+
+* Sie können diese automatisch erzeugten Sublisten bearbeiten, indem Sie sie mit Klick auf `show >` in die rechte Publisher-Spalte holen: Löschen Sie Nachrichten, fügen Sie welche hinzu, ändern Sie Textinhalte, etc.
+* Eine leere Slideshow erzeugen Sie mit der Medienklammer (Eingabe: `#slideshow EinName`). 
+   * Danach befüllen Sie die Subliste mit Nachrichten.
+   * Fügen Sie ebenfalls mit der Medienklammer der ursprünglichen Nachricht noch ein Preview-Bild hinzu!
