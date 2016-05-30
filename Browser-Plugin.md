@@ -1,6 +1,10 @@
 ## Das Browser-Plugin ##
 
-Mit dem Browser-Plugin für Chrome oder Firefox lassen sich Nachrichten für FlypSite direkt auf twitter.com einsammeln. Außerdem lassen sich von beliebigen Websites Nachrichten einsammeln, soweit diese OpenGraph-Tags enthalten. Die Nachricht enthält dann Headline und Description der jeweiligen Seite, sowie unter Umständen ein Medium (Teaserbild, Video, etc). Bitte überprüfen Sie, ob die aktuellste Browserversion installiert ist, um die Funktionalität des Plugins zu gewährleisten. 
+
+Mit dem Browser-Plugin für Chrome oder Firefox lassen sich Nachrichten für FlypSite direkt auf twitter.com einsammeln. Außerdem lassen sich von beliebigen Websites Nachrichten einsammeln, soweit diese OpenGraph-Tags enthalten. Die Nachricht enthält dann Headline und Description der jeweiligen Seite, sowie unter Umständen ein Medium (Teaserbild, Video, etc.)
+
+#### Firefox ####
+
 
 Für den Firefox-Browser klicken Sie auf den folgenden Link um das Plugin zu installieren:
 
@@ -8,11 +12,12 @@ Für den Firefox-Browser klicken Sie auf den folgenden Link um das Plugin zu in
 
 https://addons.mozilla.org/de/firefox/addon/easy-flypsite-extension-for/
 
-Nach der Installation des Plugins müssen Sie es noch händisch in Ihre Browserleiste hinzufügen.
+Nach der Installation des Plugins müssen Sie es noch händisch in Ihre Browserleiste hinzufügen. Klicken Sie dazu mit der rechten Maustaste auf die Browserleiste und rufen Sie das Customize-Fenster auf. Von dort aus können Sie das Plugin-Icon an die gewünschte Stelle in der Browserleiste ziehen.
 
-![Firefox-Plugin installieren](handbuch/pluginFirefoxInstall.png)
+![Firefox-Plugin installieren](handbuch/pluginFirefoxCustomize.png)
 
-Klicken Sie dazu mit der rechten Maustaste auf die Browserleiste und rufen Sie das Customize-Fenster auf. Von dort aus können Sie das Plugin-Icon an die gewünschte Stelle in der Browserleiste ziehen.
+#### Chrome ####
+
 
 Für den Chrome-Browser klicken Sie auf den folgenden Link um das Plugin zu installieren:
 
@@ -24,6 +29,9 @@ oegamdpbkgccbllocljbccfoakapfgco
 Nach der erfolgreichen Installation befindet sich rechts neben der Adresszeile in Ihrem Chrome-Browser das Plugin-Icon.
 
 ![Plugin installiert](handbuch/pluginInstalliert.png) 
+
+#### Plugin für Event aktivieren ####
+
 
 Um das Plugin mit einem bestimmten Event zu verknüpfen, öffnen Sie das Dashboard des gewünschten Events und klicken Sie auf das Extension-Icon in Ihrem Browser.
 
