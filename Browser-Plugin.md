@@ -1,6 +1,6 @@
 ## Das Browser-Plugin ##
 
-Mit dem Browser-Plugin "Easy FlypSite Extension" für Chrome oder Firefox lassen sich Nachrichten für FlypSite direkt einsammeln. Nutzen Sie die Twittersuche, um auch ältere Tweets gezielt einzusammeln. In Facebook können Sie Inhalte aus dem Kontext des jeweils angemeldeten Users zu Ihrer FlypSite dazufügen. Außerdem lassen sich von beliebigen Websites Nachrichten einsammeln. Falls diese OpenGraph-Tags enthalten, wird zusätzlich zum Text auch das angegebene Bild, Video, etc. an FlypSite geschickt. Die Nachricht enthält dann Headline und Description der jeweiligen Seite, sowie unter Umständen ein Medium (Teaserbild, Video, etc.)
+Mit dem Browser-Plugin "Easy FlypSite Extension" für Chrome oder Firefox lassen sich Nachrichten für FlypSite direkt einsammeln. Nutzen Sie die Twittersuche, um auch ältere Tweets gezielt einzusammeln. In Facebook können Sie Inhalte aus dem Kontext des jeweils angemeldeten Users zu Ihrer FlypSite dazufügen. Außerdem lassen sich von beliebigen Websites Nachrichten einsammeln. Falls diese OpenGraph-Tags enthalten, wird zusätzlich zum Text auch das angegebene Bild, Video, etc. an FlypSite geschickt. Die Nachricht enthält dann Headline und Description der jeweiligen Seite, sowie unter Umständen ein Medium (Teaserbild, Video, etc.). 
 
 #### Firefox ####
 
