@@ -1,12 +1,10 @@
 ## Das Browser-Plugin ##
 
-
-Mit dem Browser-Plugin "Easy FlypSite Extension" für Chrome oder Firefox lassen sich Nachrichten für FlypSite direkt. Sie Außerdem lassen sich von beliebigen Websites Nachrichten einsammeln, soweit diese OpenGraph-Tags enthalten. Die Nachricht enthält dann Headline und Description der jeweiligen Seite, sowie unter Umständen ein Medium (Teaserbild, Video, etc.)
+Mit dem Browser-Plugin "Easy FlypSite Extension" für Chrome oder Firefox lassen sich Nachrichten für FlypSite direkt einsammeln. Nutzen Sie die Twittersuche, um auch ältere Tweets gezielt einzusammeln. In Facebook können Sie Inhalte aus dem Kontext des jeweils angemeldeten Users zu Ihrer FlypSite dazufügen. Außerdem lassen sich von beliebigen Websites Nachrichten einsammeln. Falls diese OpenGraph-Tags enthalten, wird zusätzlich zum Text auch das angegebene Bild, Video, etc. an FlypSite geschickt. Die Nachricht enthält dann Headline und Description der jeweiligen Seite, sowie unter Umständen ein Medium (Teaserbild, Video, etc.)
 
 #### Firefox ####
 
-
-Für den Firefox-Browser klicken Sie auf den folgenden Link um das Plugin zu installieren:
+Für den Firefox-Browser klicken Sie auf den folgenden Button um das Plugin zu installieren:
 
 [![Firefox-Plugin](handbuch/pluginFirefox.png)](https://addons.mozilla.org/de/firefox/addon/easy-flypsite-extension-for/)
 
@@ -16,8 +14,7 @@ Nach der Installation des Plugins müssen Sie es noch händisch in Ihre Browse
 
 #### Chrome ####
 
-
-Für den Chrome-Browser klicken Sie auf den folgenden Link um das Plugin zu installieren:
+Für den Chrome-Browser klicken Sie auf den folgenden Button um das Plugin zu installieren:
 
 [![Chrome-Plugin](handbuch/pluginChrome.png)](https://chrome.google.com/webstore/detail/easy-flypsite-publisher/oegamdpbkgccbllocljbccfoakapfgco)
 
@@ -27,13 +24,11 @@ Nach der erfolgreichen Installation befindet sich rechts neben der Adresszeile i
 
 #### Plugin für Event aktivieren ####
 
-
-Um das Plugin mit einem bestimmten Event zu verknüpfen, öffnen Sie das Dashboard des gewünschten Events und klicken Sie auf das Extension-Icon in Ihrem Browser.
+Um das Plugin mit einem bestimmten Event zu verknüpfen, öffnen Sie das Dashboard des gewünschten Events und klicken Sie auf das Plugin in Ihrem Browser.
 
 ![Eventauswahl](handbuch/pluginEvent.png)
 
 Auf twitter.com und auf facebook.com können Sie Tweets und Posts mit Rechtsklick auf die Uhrzeit einsammeln. Der Tweet oder der Post läuft dann in die Eingangsliste ihres ausgewählten Events ein.
-
 Andere Webinhalte können Sie einsammeln, indem Sie zur gewünschten Seite navigieren und auf das Plugin-Icon in Ihrem Browser klicken.
 
 In beiden Fällen zeigt das Plugin eine Meldung an, für welchen Event der Inhalt gesammelt wurde.
