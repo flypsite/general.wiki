@@ -24,6 +24,8 @@ oegamdpbkgccbllocljbccfoakapfgco
 
 Nach der erfolgreichen Installation befindet sich rechts neben der Adresszeile in Ihrem Chrome-Browser das Plugin-Icon.
 
+![Plugin installiert](handbuch/pluginInstalliert.png) 
+
 Um das Plugin mit einem bestimmten Event zu verknüpfen, öffnen Sie das Dashboard des gewünschten Events und klicken Sie auf das Extension-Icon in Ihrem Browser.
 
 ![Eventauswahl](handbuch/pluginEvent.png)
