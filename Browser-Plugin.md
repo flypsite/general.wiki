@@ -12,7 +12,7 @@ Für den Firefox-Browser klicken Sie auf den folgenden Link um das Plugin zu in
 
 https://addons.mozilla.org/de/firefox/addon/easy-flypsite-extension-for/
 
-Nach der Installation des Plugins müssen Sie es noch händisch in Ihre Browserleiste hinzufügen. Klicken Sie dazu mit der rechten Maustaste auf die Browserleiste und rufen Sie das Customize-Fenster auf. Von dort aus können Sie das Plugin-Icon an die gewünschte Stelle in der Browserleiste ziehen.
+Nach der Installation des Plugins müssen Sie es noch händisch in Ihre Browserleiste hinzufügen. Klicken Sie auf das Icon ganz rechts und rufen Sie das Customize-Fenster auf. Von dort aus können Sie das Plugin-Icon an die gewünschte Stelle in der Browserleiste ziehen.
 
 ![Firefox-Plugin installieren](handbuch/pluginFirefoxCustomize.png)
 
