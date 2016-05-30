@@ -55,4 +55,4 @@ Klicken Sie auf den Eventnamen rechts oben, um von jeder Backend-Seite aus den a
 
 ![Owner-Wechsel](handbuch/3menu2.png)
 
-Oben rechts in der Menüleiste steht der Name Ihrer Firma oder Redaktion. Wenn Sie zu mehreren Redaktionen gehören, können Sie mithilfe des DropDown-Menüs zwischen diesen wechseln.
+Oben rechts in der Menüleiste steht der Name Ihrer Firma oder Redaktion (6). Wenn Sie zu mehreren Redaktionen gehören, können Sie mithilfe des DropDown-Menüs zwischen diesen wechseln.
