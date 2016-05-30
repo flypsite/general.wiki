@@ -23,7 +23,7 @@ Für den Chrome-Browser klicken Sie auf den folgenden Link um das Plugin zu ins
 
 ![Chrome-Plugin](handbuch/pluginChrome.png)
 
-[Chrome-Webstore-URL](https://chrome.google.com/webstore/detail/easy-flypsite-publisher/oegamdpbkgccbllocljbccfoakapfgco)
+[![Chrome-Plugin](handbuch/pluginChrome.png)](https://chrome.google.com/webstore/detail/easy-flypsite-publisher/oegamdpbkgccbllocljbccfoakapfgco)
 
 Nach der erfolgreichen Installation befindet sich rechts neben der Adresszeile in Ihrem Chrome-Browser das Plugin-Icon.
 
