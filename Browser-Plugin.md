@@ -1,7 +1,7 @@
 ## Das Browser-Plugin ##
 
 
-Mit dem Browser-Plugin für Chrome oder Firefox lassen sich Nachrichten für FlypSite direkt auf twitter.com einsammeln. Außerdem lassen sich von beliebigen Websites Nachrichten einsammeln, soweit diese OpenGraph-Tags enthalten. Die Nachricht enthält dann Headline und Description der jeweiligen Seite, sowie unter Umständen ein Medium (Teaserbild, Video, etc.)
+Mit dem Browser-Plugin "FlypSite Easy Extension" für Chrome oder Firefox lassen sich Nachrichten für FlypSite direkt auf twitter.com einsammeln. Außerdem lassen sich von beliebigen Websites Nachrichten einsammeln, soweit diese OpenGraph-Tags enthalten. Die Nachricht enthält dann Headline und Description der jeweiligen Seite, sowie unter Umständen ein Medium (Teaserbild, Video, etc.)
 
 #### Firefox ####
 
