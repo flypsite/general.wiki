@@ -38,7 +38,7 @@ Auf twitter.com und auf facebook.com können Sie Tweets und Posts mit Rechtsklic
 
 ![Plugin Sammeln](handbuch/pluginSammeln.png)
 
-Andere Webinhalte können Sie einsammeln, indem Sie zur gewünschten Seite navigieren und auf das Plugin-Icon in Ihrem Browser klicken.
+Andere Webinhalte können Sie einsammeln, indem Sie zur gewünschten Seite navigieren und auf das Plugin-Icon in Ihrer Browserleiste klicken.
 
 In beiden Fällen zeigt das Plugin eine Meldung an, für welchen Event der Inhalt gesammelt wurde. Alle eingesammelten Nachrichten finden Sie in der Eingangsliste (Publisher) ihres ausgewählten Events.
 
