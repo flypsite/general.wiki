@@ -8,7 +8,7 @@ Für den Firefox-Browser klicken Sie auf den folgenden Button um das Plugin zu 
 
 [![Firefox-Plugin](handbuch/pluginFirefox.png)](https://addons.mozilla.org/de/firefox/addon/easy-flypsite-extension-for/)
 
-Der Browser muss nach der Installation neu gestartet werden. Sie müssen das Plugin es noch händisch in Ihre Browserleiste hinzufügen. Klicken Sie auf das Icon ganz rechts und rufen Sie das Anpassen-Fenster (Customize) auf (1).
+Der Browser muss nach der Installation neu gestartet werden. Sie müssen das Plugin noch händisch in Ihre Browserleiste hinzufügen. Klicken Sie auf das Icon ganz rechts und rufen Sie das Anpassen-Fenster (Customize) auf (1).
 
 ![Firefox-Plugin installieren](handbuch/pluginFirefoxCustomize.png)
 
@@ -31,6 +31,8 @@ Nach der erfolgreichen Installation befindet sich rechts neben der Adresszeile i
 Um das Plugin mit einem bestimmten Event zu verknüpfen, öffnen Sie das Dashboard des gewünschten Events und klicken Sie auf das Plugin in Ihrem Browser.
 
 ![Eventauswahl](handbuch/pluginEvent.png)
+
+#### Nachrichten mit dem Plugin einsammeln ####
 
 Auf twitter.com und auf facebook.com können Sie Tweets und Posts mit Rechtsklick auf die Uhrzeit einsammeln. Der Tweet oder der Post läuft dann in die Eingangsliste ihres ausgewählten Events ein.
 Andere Webinhalte können Sie einsammeln, indem Sie zur gewünschten Seite navigieren und auf das Plugin-Icon in Ihrem Browser klicken.
