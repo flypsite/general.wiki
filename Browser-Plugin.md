@@ -40,8 +40,7 @@ Auf twitter.com und auf facebook.com können Sie Tweets und Posts mit Rechtsklic
 
 Andere Webinhalte können Sie einsammeln, indem Sie zur gewünschten Seite navigieren und auf das Plugin-Icon in Ihrer Browserleiste klicken.
 
-In beiden Fällen zeigt das Plugin eine Meldung an, für welchen Event der Inhalt gesammelt wurde. Alle eingesammelten Nachrichten finden Sie in der Eingangsliste (Publisher) ihres ausgewählten Events.
+In beiden Fällen zeigt das Plugin eine Meldung an, für welchen Event der Inhalt gesammelt wurde. Alle eingesammelten Nachrichten finden Sie im Publisher in der Eingangsliste und in der Liste `Importe, Polls und Mail` des jeweiligen Events.
 
 ![Plugin Rückmeldung](handbuch/pluginRueckmeldung.png)
-
 
