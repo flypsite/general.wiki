@@ -4,7 +4,7 @@ Mit dem Browser-Plugin "Easy FlypSite Extension" für Chrome oder Firefox lassen
 
 #### Firefox ####
 
-Für den Firefox-Browser klicken Sie (im FlypSite-Dashboard oder direkt hier) auf den Firefox-Button, um das Plugin zu installieren:
+Für den Firefox-Browser klicken Sie (im FlypSite-Dashboard oder direkt hier) auf den `Für Firefox`-Button, um das Plugin zu installieren:
 
 [![Firefox-Plugin](handbuch/pluginFirefox.png)](https://addons.mozilla.org/de/firefox/addon/easy-flypsite-extension-for/)
 
