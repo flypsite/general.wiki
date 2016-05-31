@@ -26,13 +26,13 @@ Nach der erfolgreichen Installation befindet sich rechts neben der Adresszeile i
 
 ![Plugin installiert](handbuch/pluginInstalliert.png) 
 
-#### Plugin für Event aktivieren ####
+#### Das Browser-Plugin für einen Event aktivieren ####
 
-Um das Plugin mit einem bestimmten Event zu verknüpfen, öffnen Sie das Dashboard des gewünschten Events und klicken Sie auf das Plugin in Ihrem Browser.
+Um das Plugin mit einem bestimmten Event zu verknüpfen, öffnen Sie das Dashboard des gewünschten Events und klicken Sie auf das Plugin in Ihrer Browserleiste.
 
 ![Eventauswahl](handbuch/pluginEvent.png)
 
-#### Nachrichten mit dem Plugin einsammeln ####
+#### Nachrichten mit dem Browser-Plugin einsammeln ####
 
 Auf twitter.com und auf facebook.com können Sie Tweets und Posts mit Rechtsklick auf die Uhrzeit einsammeln. Der Tweet oder der Post läuft dann in die Eingangsliste ihres ausgewählten Events ein.
 Andere Webinhalte können Sie einsammeln, indem Sie zur gewünschten Seite navigieren und auf das Plugin-Icon in Ihrem Browser klicken.
