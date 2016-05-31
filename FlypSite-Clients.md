@@ -1,10 +1,10 @@
 Unter dem Menüpunkt Clients können Sie die Ausspielung des der HTML-Clients nach Ihren Wünschen anpassen. 
 
-Folgende Anpassungen können Sie über die Schalter vornehmen:
+Folgende Anpassungen können Sie über die Schalter vornehmen:
 
 ![Client-Einstellungen](handbuch/client.jpg)
 
-1. Hier können die den Default Client Ihrer FlypSite einstellen. Default Client bedeutet, dass Sie damit den Link schreiben, der im Backend im Menü oben rechts auf dem Namen des Events liegt.
+1. Hier können Sie den Default Client Ihrer FlypSite einstellen. Default Client bedeutet, dass Sie damit den Link schreiben, der im Backend im Menü oben rechts auf dem Namen des Events liegt.
 2. Hier können Sie für den TwoList-Client die Überschriften (Reiter) anpassen.
 3. Über die HTML-Injection können Sie HTML-Code (z.B. für Zähl-Pixel) in den “head”-
 Bereich und am Ende des “body”-Bereichs einfügen.
