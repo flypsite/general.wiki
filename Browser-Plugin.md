@@ -34,13 +34,13 @@ Um das Plugin mit einem bestimmten Event zu verknüpfen, öffnen Sie das Dashb
 
 #### Nachrichten mit dem Browser-Plugin einsammeln ####
 
-Auf twitter.com und auf facebook.com können Sie Tweets und Posts mit Rechtsklick auf die Uhrzeit einsammeln. Der Tweet oder der Post läuft dann in die Eingangsliste ihres ausgewählten Events ein.
+Auf twitter.com und auf facebook.com können Sie Tweets und Posts mit Rechtsklick auf die Uhrzeit einsammeln. 
 
 ![Plugin Sammeln](handbuch/pluginSammeln.png)
 
 Andere Webinhalte können Sie einsammeln, indem Sie zur gewünschten Seite navigieren und auf das Plugin-Icon in Ihrem Browser klicken.
 
-In beiden Fällen zeigt das Plugin eine Meldung an, für welchen Event der Inhalt gesammelt wurde.
+In beiden Fällen zeigt das Plugin eine Meldung an, für welchen Event der Inhalt gesammelt wurde. Alle eingesammelten Nachrichten finden Sie in der Eingangsliste (Publisher) ihres ausgewählten Events.
 
 ![Plugin Rückmeldung](handbuch/pluginRueckmeldung.png)
 
