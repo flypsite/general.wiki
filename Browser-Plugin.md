@@ -30,11 +30,14 @@ Nach der erfolgreichen Installation befindet sich rechts neben der Adresszeile i
 
 Um das Plugin mit einem bestimmten Event zu verknüpfen, öffnen Sie das Dashboard des gewünschten Events und klicken Sie auf das Plugin in Ihrer Browserleiste.
 
-![Eventauswahl](handbuch/pluginEvent.png)
+![Event auswählen](handbuch/pluginEvent.png)
 
 #### Nachrichten mit dem Browser-Plugin einsammeln ####
 
 Auf twitter.com und auf facebook.com können Sie Tweets und Posts mit Rechtsklick auf die Uhrzeit einsammeln. Der Tweet oder der Post läuft dann in die Eingangsliste ihres ausgewählten Events ein.
+
+![Plugin Sammeln](handbuch/pluginSammeln.png)
+
 Andere Webinhalte können Sie einsammeln, indem Sie zur gewünschten Seite navigieren und auf das Plugin-Icon in Ihrem Browser klicken.
 
 In beiden Fällen zeigt das Plugin eine Meldung an, für welchen Event der Inhalt gesammelt wurde.
