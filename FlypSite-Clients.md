@@ -7,7 +7,7 @@ Folgende Anpassungen können Sie über die Schalter vornehmen:
 1. Hier können Sie den Default Client Ihrer FlypSite einstellen. Default Client bedeutet, dass Sie damit den Link schreiben, der im Backend im Menü oben rechts auf dem Namen des Events liegt.
 2. Hier können Sie für den TwoList-Client die Überschriften (Reiter) anpassen.
 3. Über die HTML-Injection können Sie HTML-Code (z.B. für Zähl-Pixel) in den “head”-
-Bereich und am Ende des “body”-Bereichs einfügen.
+Bereich und am Ende des “body”-Bereichs, sowie z.B. einen Impressumslink in die Menubar einfügen.
 4. Blenden Sie die Menubar mit den Sharing-Funktionen für Facebook, Twitter und Google+ ein.
 5. Deaktivieren Sie hier die Chatfunktion ihres Clients oder passen Sie die Größe an.
 6. Kommentarmöglichkeit für die einzelnen Nachrichten de/aktivieren
