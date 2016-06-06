@@ -1,10 +1,18 @@
 ## Arbeiten im Publisher und Drag-and-Drop-Publisher (DnD) ##
 
-Im Publisher können Sie Nachrichten von einer Liste in eine zweite Liste verschieben – dabei ist es egal, ob es sich hierbei um eine öffentliche Liste, die in einem Web-Client angezeigt wird, oder eine private (z.B. redaktionelle Vorbereitungs-) Liste handelt.
+#### Der Publisher ####
 
-Verschoben werden die Nachrichten immer von links nach rechts. Löschen Sie Nachrichten aus der jeweiligen Liste, indem Sie auf das `X` klicken.
+Im Publisher können Sie Nachrichten von der linken Liste in die rechte Liste verschieben – dabei ist es egal, ob es sich hierbei um eine öffentliche Liste, die in einem Web-Client angezeigt wird, oder eine private (z.B. redaktionelle Vorbereitungs-) Liste handelt.
 
-Welche Listen dargestellt werden wählen Sie im jeweiligen Aufklappmenü über den Listen für die Quelle (links) und das Ziel (rechts) aus. Aktivieren Sie die "Pause"-Taste, wenn die Nachrichten nicht automatisch einlaufen sollen. FlypSite zeigt dann an, wieviele Nachrichten zwischenzeitlich eingegangen sind; sie werden sichtbar, wenn Sie den automatischen Einlauf wieder erlauben.
+![Publisher](handbuch/publisherAllgemein.png)
+
+1. Welche Listen dargestellt werden wählen Sie im jeweiligen Aufklappmenü über den Listen für die Quelle (links) und das Ziel (rechts) aus. 
+2. Aktivieren Sie die "Pause"-Taste, wenn die Nachrichten nicht automatisch einlaufen sollen. FlypSite zeigt dann an, wieviele Nachrichten zwischenzeitlich eingegangen sind; sie werden sichtbar, wenn Sie den automatischen Einlauf wieder erlauben.
+3. Benutzen Sie die Suche um Nachrichten in der ausgewählten Liste wiederzufinden. 
+4. FlypSite bietet zusätzlich drei Filter an. Alle/Keine Nachrichten, Markierte/Nicht-markierte Nachrichten, gesendete/nicht-gesendete Nachrichten (Broadcast-Events only)
+5. Eigene Nachrichten anlegen: Klick auf `new message` am Kopf der Listen im Publisher öffnet den Nachrichten-Editor. Sie können dieser Nachricht eine Headline und einen Text eingeben, ein Bild von Ihrer Festplatte hochladen und unter show more, einen Link und eine Infozeile hinzufügen. Der Nachrichten-Editor bleibt geöffnet, bis Sie wieder auf `close editor` klicken. Sie können den Editor auch auf einer öffentlichen Liste öffnen, dann publizieren Sie mit dem Abschicken der Nachricht automatisch in diese Liste.
+
+Neben der Eingabe von Überschrift und Text können Sie hier auch ein Bild hochladen (Klick für Datei-öffnen-Dialog, oder per Drag-and-Drop).
 
 Der Drag-n-Drop-Publisher (DnD) bietet mehr Komfort zum Befüllen des Classic-Clients. Hier ziehen Sie Nachrichten aus der Liste auf eine Position des Classic-Grids; danach wird die Vorschau der Nachricht (in allen zur Verfügung stehenden Layouts) sichtbar. Wählen Sie ein Layout und evtl. auch einen Style und klicken Sie dann auf die Nachricht, um sie zu veröffentlichen.
 
@@ -31,11 +39,7 @@ Der Drag-n-Drop-Publisher (DnD) bietet mehr Komfort zum Befüllen des Classic-Cl
 17. Nachrichten-Zeitpunkt (Zeitpunkt des Postens)
 18. Das grüne Rechteck zeigt an, dass diese Nachricht in mindestens einer öffentlichen Liste publiziert wurde
 
-#### Eigene Nachrichten anlegen ####
 
-Klick auf `new message` am Kopf der Listen im Publisher öffnet den Nachrichten-Editor. Er bleibt geöffnet, bis Sie wieder auf `close editor` klicken. Sie können den Editor auch auf eine öffentlichen Liste öffnen, dann publizieren Sie mit dem Abschicken der Nachricht automatisch in diese Liste.
-
-Neben der Eingabe von Überschrift und Text können Sie hier auch ein Bild hochladen (Klick für Datei-öffnen-Dialog, oder per Drag-and-Drop).
 
 #### Nachrichten im Publisher editieren ####
 
