@@ -24,6 +24,8 @@ Der Drag-n-Drop-Publisher (D&D) bietet mehr Komfort zum Befüllen des Classic-Cl
 4. Sie können aber auch einen anderen Style auswählen. 
 5. Klicken Sie auf die Nachricht, um sie zu veröffentlichen. *Tipp: Manchmal, z.B. bei Videonachrichten, ist die ganze Nachrichtenfläche mit interaktiven Funktionen belegt. Klicken Sie im DnD dann auf den Layout-Namen, um die Nachricht zu veröffentlichen!*
 
+#### Die Nachricht ####
+
 ![Nachricht](handbuch/nachricht.jpg)
 
 1. User-Icon
