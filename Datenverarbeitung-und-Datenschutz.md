@@ -47,8 +47,11 @@ Die hier eingesammelten Daten werden von Usern in den Angeboten von Drittanbiete
   * Vine: 
     * <a href="https://vine.co/privacy" target="_blank">Datenschutz</a>
     * <a href="https://vine.co/logo" target="_blank">Displaying Vine videos</a>
-
-
+  * Slack
+    * <a href="https://slack.com/privacy-policy">Datenschutz</a>
+    * <a href="https://slack.com/terms-of-service">Terms of Service</a>
+  * Scribble Live
+    * <a href="http://www.scribblelive.com/legal/">Acceptable Use / Privacy / Terms of Service</a>
 
 
 ##### Mail: #####
