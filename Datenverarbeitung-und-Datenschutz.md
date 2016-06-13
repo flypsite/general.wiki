@@ -91,10 +91,12 @@ FlypSite benutzt die Websocket-Technologie, um Inhalte zeitnah an den Webbrowser
 
 FlypSite setzt im Betrieb folgende Cookies:
 
-  * "FLYP-USER": beim Aufruf der FlypSite-Website, beinhaltet den FlypSite-Session-Key
-  * "FLYP-NICK": wenn der Benutzer Kommentare absendet, beinhaltet den vom Benutzer selbst angegebenen Namen/Pseudonym
+  * "FLYPID": beim Aufruf der FlypSite-Website, beinhaltet den FlypSite-Session-Key
+  * "FLYPEV": beim Aufruf der FlypSite-Website, beinhaltet die Liste der besuchten Events
+  * "FLYPNN": wenn der Benutzer Kommentare absendet, beinhaltet den vom Benutzer selbst angegebenen Namen/Pseudonym
+  * "FLYP-POLL-{pollid}: wenn der Benutzer eine Poll-Option wählt, beinhaltet eine ID für die gewählte Option
 
-Die Cookies werden temporär, für 7 Tage, gesetzt.
+Die Cookies werden temporär, für ein Jahr, gesetzt.
 
 ##### Polls #####
 
