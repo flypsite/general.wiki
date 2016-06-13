@@ -12,10 +12,17 @@ Im Publisher können Sie Nachrichten von der linken Liste in die rechte Liste v
 4. FlypSite bietet zusätzlich drei Filter an. Alle/Keine Nachrichten, Markierte/Nicht-markierte Nachrichten, gesendete/nicht-gesendete Nachrichten (Broadcast-Events only)
 5. a+b: Eigene Nachrichten anlegen: Klick auf `new message` am Kopf der Listen im Publisher öffnet den Nachrichten-Editor. Sie können eine Headline und einen Text eingeben, ein Bild von Ihrer Festplatte hochladen (Klick für Datei-öffnen-Dialog, oder per Drag-and-Drop) und unter `show more`, einen Link und eine Infozeile hinzufügen. Der Nachrichten-Editor bleibt geöffnet, bis Sie wieder auf `close editor` klicken. Sie können den Editor auch auf einer öffentlichen Liste öffnen, dann publizieren Sie mit dem Abschicken der Nachricht automatisch in diese Liste.
 
+#### Der Drag-n-Drop-Publisher (D&D) ####
 
-Der Drag-n-Drop-Publisher (DnD) bietet mehr Komfort zum Befüllen des Classic-Clients. Hier ziehen Sie Nachrichten aus der Liste auf eine Position des Classic-Grids; danach wird die Vorschau der Nachricht (in allen zur Verfügung stehenden Layouts) sichtbar. Wählen Sie ein Layout und evtl. auch einen Style und klicken Sie dann auf die Nachricht, um sie zu veröffentlichen.
+Der Drag-n-Drop-Publisher (D&D) bietet mehr Komfort zum Befüllen des Classic-Clients. 
 
-*Tipp: Manchmal, z.B. bei Videonachrichten, ist die ganze Nachrichtenfläche mit interaktiven Funktionen belegt. Klicken Sie im DnD dann auf den Layout-Namen, um die Nachricht zu veröffentlichen!*
+![D&D-Publisher](handbuch/DDpublisher.png)
+
+1. Ihre ausgewählte Liste 
+2. Sie ziehen Nachrichten aus der Liste auf eine Position des Classic-Grids. 
+3. Danach wird eine Vorschau der Nachricht (in allen zur Verfügung stehenden Layouts) sichtbar. Jeder Position im Grid ist ein Style zugeordnet 
+4. Sie können aber auch einen anderen Style auswählen. 
+5. Klicken Sie auf die Nachricht, um sie zu veröffentlichen. *Tipp: Manchmal, z.B. bei Videonachrichten, ist die ganze Nachrichtenfläche mit interaktiven Funktionen belegt. Klicken Sie im DnD dann auf den Layout-Namen, um die Nachricht zu veröffentlichen!*
 
 ![Nachricht](handbuch/nachricht.jpg)
 
