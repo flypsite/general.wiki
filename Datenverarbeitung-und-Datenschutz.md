@@ -1,6 +1,6 @@
 ## FlypSite: Technische und organisatorische Maßnahmen nach BDSG ##
 
-Stand: 26.11.2014
+Stand: 13.06.2016
 
 ### Funktionsweise von FlypSite
 
