@@ -174,7 +174,9 @@ Es gibt keine technischen Maßnahmen, die einen Redakteur davon abhalten, Nachri
 4=1 stellt durch Monitoring sicher, dass Ausfälle kurzfristig bemerkt werden. 
 Notfallhandbücher beschreiben die Vorgehensweisen im Havarie-Fall. Ein Bereitschaftsdienst ist organisiert.
 
-4=1 stellt durch die Nutzung von Content Delivery Networks (Akamai bzw. Amazon Cloudfront) sicher, dass Hochlast-Situationen abgefangen werden, ohne die eigenen Server zu beeinträchtigen.
+4=1 stellt durch die Nutzung von Content Delivery Networks (Akamai bzw. Amazon S3/Cloudfront) sicher, dass Hochlast-Situationen abgefangen werden, ohne die eigenen Server zu beeinträchtigen. 
+
+4=1 liefert die Initialdaten der öffentlichen Streams für die FlypSite-Clients über die Google AppEngine aus. Damit ist die nötige Flexibilität der Auslieferung (laufend veränderte Initialdaten) bei maximaler Skalierbarkeit sichergestellt. Über die Google AppEngine kann auch die Live-Ausspielung bedient werden (Poll-Kommunikation als Fallback), falls Pusher.com ausfällt.  
  
 **4.) ... jederzeit personenbezogene Daten ihrem Ursprung zugeordnet werden können (Authentizität).**
 
