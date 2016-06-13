@@ -6,11 +6,11 @@ Im Publisher können Sie Nachrichten von der linken Liste in die rechte Liste v
 
 ![Publisher](handbuch/publisherAllgemein.png)
 
-1. Welche Listen dargestellt werden wählen Sie im jeweiligen Aufklappmenü über den Listen für die Quelle (links) und das Ziel (rechts) aus. 
-2. Aktivieren Sie die "Pause"-Taste, wenn die Nachrichten nicht automatisch einlaufen sollen. FlypSite zeigt dann an, wieviele Nachrichten zwischenzeitlich eingegangen sind; sie werden sichtbar, wenn Sie den automatischen Einlauf wieder erlauben.
+1. a+b: Welche Listen dargestellt werden wählen Sie im jeweiligen Aufklappmenü über den Listen für die Quelle (links) und das Ziel (rechts) aus. 
+2. a+b: Aktivieren Sie die "Pause"-Taste, wenn die Nachrichten nicht automatisch einlaufen sollen. FlypSite zeigt dann an, wieviele Nachrichten zwischenzeitlich eingegangen sind; sie werden sichtbar, wenn Sie den automatischen Einlauf wieder erlauben.
 3. Benutzen Sie die Suche um Nachrichten in der ausgewählten Liste wiederzufinden. 
 4. FlypSite bietet zusätzlich drei Filter an. Alle/Keine Nachrichten, Markierte/Nicht-markierte Nachrichten, gesendete/nicht-gesendete Nachrichten (Broadcast-Events only)
-5. Eigene Nachrichten anlegen: Klick auf `new message` am Kopf der Listen im Publisher öffnet den Nachrichten-Editor. Sie können eine Headline und einen Text eingeben, ein Bild von Ihrer Festplatte hochladen (Klick für Datei-öffnen-Dialog, oder per Drag-and-Drop) und unter `show more`, einen Link und eine Infozeile hinzufügen. Der Nachrichten-Editor bleibt geöffnet, bis Sie wieder auf `close editor` klicken. Sie können den Editor auch auf einer öffentlichen Liste öffnen, dann publizieren Sie mit dem Abschicken der Nachricht automatisch in diese Liste.
+5. a+b: Eigene Nachrichten anlegen: Klick auf `new message` am Kopf der Listen im Publisher öffnet den Nachrichten-Editor. Sie können eine Headline und einen Text eingeben, ein Bild von Ihrer Festplatte hochladen (Klick für Datei-öffnen-Dialog, oder per Drag-and-Drop) und unter `show more`, einen Link und eine Infozeile hinzufügen. Der Nachrichten-Editor bleibt geöffnet, bis Sie wieder auf `close editor` klicken. Sie können den Editor auch auf einer öffentlichen Liste öffnen, dann publizieren Sie mit dem Abschicken der Nachricht automatisch in diese Liste.
 
 
 Der Drag-n-Drop-Publisher (DnD) bietet mehr Komfort zum Befüllen des Classic-Clients. Hier ziehen Sie Nachrichten aus der Liste auf eine Position des Classic-Grids; danach wird die Vorschau der Nachricht (in allen zur Verfügung stehenden Layouts) sichtbar. Wählen Sie ein Layout und evtl. auch einen Style und klicken Sie dann auf die Nachricht, um sie zu veröffentlichen.
