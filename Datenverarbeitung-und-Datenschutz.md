@@ -174,7 +174,7 @@ Es gibt keine technischen Maßnahmen, die einen Redakteur davon abhalten, Nachri
 4=1 stellt durch Monitoring sicher, dass Ausfälle kurzfristig bemerkt werden. 
 Notfallhandbücher beschreiben die Vorgehensweisen im Havarie-Fall. Ein Bereitschaftsdienst ist organisiert.
 
-4=1 stellt durch die Nutzung eines Content Delivery Networks (Akamai) sicher, dass Hochlast-Situationen abgefangen werden, ohne die eigenen Server zu beeinträchtigen.
+4=1 stellt durch die Nutzung von Content Delivery Networks (Akamai bzw. Amazon Cloudfront) sicher, dass Hochlast-Situationen abgefangen werden, ohne die eigenen Server zu beeinträchtigen.
  
 **4.) ... jederzeit personenbezogene Daten ihrem Ursprung zugeordnet werden können (Authentizität).**
 
