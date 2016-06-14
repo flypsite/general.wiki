@@ -1,6 +1,6 @@
 #### Die Nachricht - Grundaufbau ####
 
-![Nachricht](handbuch/nachricht.jpg)
+![Nachricht](handbuch/nachricht.png)
 
 1. User-Icon
 2. User-Name
