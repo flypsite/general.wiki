@@ -5,16 +5,18 @@
 1. User-Icon
 2. User-Name
 3. User-Handle sowie die Quelle, und ggf. der Modus, mit dem die Nachricht gefunden wurde
-4. Headline
-5. Nachrichtentext
-6. ggf. ein Link (nur sinnvoll bei "..._link"-, "iframe" und "video"-Layouts)
-7. Medientyp, wenn ein Bild/Video vorhanden ist
-8. Quickpublish: Shortcut, um in die Soziale Ausgangsliste zu publizieren (das Ziel ist im Plumber änderbar)
-9. "Medienklammer": s.u.
-10. Nachricht aus dieser Liste löschen
-11. Publizieren: Lässt die Nachricht in die rechts ausgewählte Zielliste einlaufen
-12. Miniatur des Bildes bzw. Vorschaubildes des angehängten Videos (bei Klick: Bild-Editor)
-13. Diese Nachricht markieren
+4. Bei Mouseover sichtbar: klick auf edit führt zu den Usereinstellungen. s.u.
+5. Bei Mouseover sichtbar: mit dem Klick auf den Stift wird die Nachricht bearbeitbar. s.u.
+6. Headline
+7. Nachrichtentext
+8. ggf. ein Link (nur sinnvoll bei "..._link"-, "iframe" und "video"-Layouts)
+9. Angabe des Medientyp, wenn ein Bild/Video vorhanden ist
+10. "Quickpublish"-Button: Shortcut, um in die Soziale Ausgangsliste zu publizieren (das Ziel ist im Plumber änderbar)
+11. "Medienklammer"-Button: Bilder und Videos zu einer Nachricht hinzufügen oder Slideshow-Nachricht erzeugen. s.u.
+12. "Papierkorb"-Button: Nachricht aus dieser Liste löschen
+13. "Rechtspfeil"-Button: die Nachricht wird in rechts ausgewählte Zielliste geschoben.
+14. Miniatur des Bildes bzw. Vorschaubildes des angehängten Videos (bei Klick: Bild-Editor)
+15. "Stern"-Button: Diese Nachricht markieren
 14. Style der Nachricht
 15. zugewiesenes Layout
 16. zugewiesene Größe
