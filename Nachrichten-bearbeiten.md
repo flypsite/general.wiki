@@ -33,7 +33,7 @@ Mit Klick auf das Stift-Icon (s.o. Nr 5) können Sie Nachrichten im Publisher un
 
 ***Wichtig: Eine Nachricht gibt es in FlypSite normalerweise genau einmal - im ganzen Event. Selbst wenn die Nachricht in mehreren Listen existiert, ist es immer dieselbe Nachricht und eine Änderung wirkt sich in allen diesen Instanzen der Nachricht gleichermaßen aus. Editieren Sie also eine Nachricht im Eingang, die bereits veröffentlicht ist, so wird auch die veröffentlichte Nachricht geändert!*** Benötigen Sie eine Kopie der Nachricht (einen "Clone"), so haben Sie im [Plumber](Plumber) die Möglichkeit, diese herzustellen; die Funktion ist im Filter-Dialog angesiedelt.
 
-#### Die "Medienklammer" ####
+#### Die "Medienklammer" (s.o. Nr 11)  ####
 
 Das kleine Büroklammer-Icon an jeder Nachricht öffnet einen Dialog mit einem Eingabefeld. Fügen Sie hier
 
@@ -43,17 +43,17 @@ Das kleine Büroklammer-Icon an jeder Nachricht öffnet einen Dialog mit einem E
 
 ein, um der Nachricht das Medium zuzuweisen. Nicht in jedem Fall wird FlypSite ein Medium finden; dann ändert sich die Nachricht nicht. Im Normalfall sollte das gewünschte Medium importiert werden, und die Nachricht sich automatisch aktualisieren.
 
-*Tipp: Hinter der Medienklammer verstecken sich noch einige Spezialfunktionen. Geben Sie im Dialog `#slideshow Ein Name` ein, um eine benannte, leere Slideshow zu erzeugen. Es erscheint eine Anzeige `Dieser Container enthält 0 Nachrichten (xxxxx)  show >`. Klicken Sie auf `show`, um die Inhaltsliste für die Slideshow (die noch leer ist) im rechten Publisher-Bereich zu öffnen. Hierher können Sie nun eigene Nachrichten (Texte und Bilder) in die Slideshow verschieben.
+*Tipp: Hinter der Medienklammer verstecken sich noch einige Spezialfunktionen. Geben Sie im Dialog `#slideshow Ein Name` ein, um eine benannte, leere Slideshow zu erzeugen. Es erscheint eine Anzeige `Dieser Container enthält 0 Nachrichten (xxxxx)  show >`. Klicken Sie auf `show`, um die Inhaltsliste für die Slideshow (die noch leer ist) im rechten Publisher-Bereich zu öffnen. Hierher können Sie nun gesammelte/eigene Nachrichten (Texte und Bilder) in die Slideshow verschieben. 
 
-#### Der Bildausschnitt-Editor ####
+#### Der Bildausschnitt-Editor (s.o. Nr 14)  ####
+
+Öffnen Sie den Bildausschnitt-Editor im Publisher/D&D mit einem Klick auf das Bild.
 
 ![Bildausschnitt-Editor](handbuch/bildeditor.jpg)
 
-Öffnen Sie den Bildausschnitt-Editor im Publisher/DnD mit einem Klick auf das Bild.
-
 * Legen Sie anhand der gelb-gestrichelten Linie den Bildausschnitt fest.
 * Mit einem Klick ins Bild können Sie zudem die Bildmitte festlegen.
-* Aktivieren Sie "Zoom", um in Listenclients den Bildausschnitt zu erzwingen.
+* Aktivieren Sie "Zoom", um den Bildausschnitt zu erzwingen.
 * In der Preview sehen Sie die getätigten Veränderung des Bildausschnitts in verschiedenen Seitenverhältnissen.
 * Verlassen Sie den Bildausschnitt-Editor mit einem Klick auf den Haken.
 
