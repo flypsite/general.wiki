@@ -49,13 +49,13 @@ ein, um der Nachricht das Medium zuzuweisen. Nicht in jedem Fall wird FlypSite e
 
 Öffnen Sie den Bildausschnitt-Editor im Publisher/D&D mit einem Klick auf das Bild.
 
-![Bildausschnitt-Editor](handbuch/bildeditor.jpg)
+![Bildausschnitt-Editor](handbuch/Bildeditor.png)
 
-* Legen Sie anhand der gelb-gestrichelten Linie den Bildausschnitt fest.
-* Mit einem Klick ins Bild können Sie zudem die Bildmitte festlegen.
-* Aktivieren Sie "Zoom", um den Bildausschnitt zu erzwingen.
-* In der Preview sehen Sie die getätigten Veränderung des Bildausschnitts in verschiedenen Seitenverhältnissen.
-* Verlassen Sie den Bildausschnitt-Editor mit einem Klick auf den Haken.
+1. Legen Sie anhand der gelb-gestrichelten Linie den Bildausschnitt fest.
+2. Mit einem Klick ins Bild können Sie zudem die Bildmitte festlegen.
+3. Aktivieren Sie "Zoom", um den Bildausschnitt zu erzwingen.
+4. In der Preview sehen Sie die getätigten Veränderung des Bildausschnitts in verschiedenen Seitenverhältnissen.
+5. Verlassen Sie den Bildausschnitt-Editor mit einem Klick auf den Haken.
 
 Im Classic-Client, im FlypSite Teaser und u.U. in anderen Verwendungen (Sendegrafik) werden Sie u.U. nicht genau den festgelegten Bildausschnitt sehen. Diese Clients nutzen die Informationen, um den optimalen Bildausschnitt zu ermitteln, *der dann im vom Client festgelegten Seitenverhältnis dargestellt wird.* Der festgelegte Bildmittelpunkt wird dabei immer sichtbar sein.
 
