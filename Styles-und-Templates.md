@@ -1,6 +1,6 @@
-## Styles und Templates anwenden ##
+## Styles und Layouts anwenden ##
 
-Beim Editieren von Nachrichten im Publisher sowie bei automatischen Weiterleitungen können Sie Styles und Templates der Nachrichten festlegen.
+Beim Editieren von Nachrichten im Publisher sowie bei automatischen Weiterleitungen können Sie Styles und Layouts der Nachrichten festlegen.
 
 ### Publisher ###
 
@@ -10,11 +10,11 @@ Beim Editieren von Nachrichten im Publisher sowie bei automatischen Weiterleitun
 * Wählen sie das Layout oder den Style aus der Liste aus.
 * Speichern Sie mit Klick auf den Haken.
 
-#### Styles und Templates für User, bei Auto-Forward und im Plumber setzen ####
+#### Styles und Layouts für User, bei Auto-Forward und im Plumber setzen ####
 
 * Setzen Sie einen userspezifischen Style, in dem Sie im Publisher auf das Usericon klicken und auf der User-editieren-Seite einen Style zuweisen. Wenn auch Nachrichten, die bereits ausgespielt wurden, geändert werden sollen, klicken Sie auf `Update messages`.
-* Setzen Sie für eine Quelle (Collectors-Seite) oder Liste (Streams-Seite) einen Style und ein Template, indem Sie eine Weiterleitung zuweisen und dann auf `Filter zuweisen` klicken. Im sich öffnenden Dialog können Sie "Modifier" aktivieren und dann Style-, Template- und Size-Einstellungen vornehmen.
-* Nutzen Sie den [Plumber](Plumber), um für Quellen und Listen Style- und Template-Zuweisungen vorzunehmen (Klick auf den "IN"- oder "OUT"-Knopf, im sich öffnenden Dialog können Sie "Modifier" aktivieren und dann Style-, Template- und Size-Einstellungen vornehmen.)
+* Setzen Sie für eine Quelle (Collectors-Seite) oder Liste (Streams-Seite) einen Style und ein Layout, indem Sie eine Weiterleitung einrichten und dann auf `Filter zuweisen` klicken. Im sich öffnenden Dialog können Sie "Modifier" aktivieren und dann Style-, Layout- und Size-Einstellungen vornehmen.
+* Nutzen Sie den [Plumber](Plumber), um für Quellen und Listen Style- und Layout-Zuweisungen vorzunehmen (Klick auf den "IN"- oder "OUT"-Knopf, im sich öffnenden Dialog können Sie "Modifier" aktivieren und dann Style-, Layout- und Size-Einstellungen vornehmen.)
 
 ### Welche Werte stehen zur Verfügung? ###
 
@@ -27,7 +27,7 @@ Die `s`-Styles sind vordefinierte CSS-Klassen im Standard-Umfang von FlypSite. U
 
 ![Standard-Styles](handbuch/styles.jpg)
 
-Folgende Nachrichten-**Templates** stehen zur Verfügung (2. Spalte):
+Folgende Nachrichten-**Layoutys** stehen zur Verfügung (2. Spalte):
 
 ![Layouts](handbuch/layouts.jpg)
 
@@ -66,4 +66,4 @@ Einstellmöglichkeiten für `size`:
 * `double`: zwei Einheiten waagrecht
 * `grande`: vier Einheiten quadratisch
 
-Der Drag-and-Drop-Editor (DnD) setzt die `size`-Angaben für den Classic-Client automatisch. Im Listen-Client haben die `size`-Angaben keine Auswirkung.
+Der Drag-and-Drop-Editor (D&D) setzt die `size`-Angaben für den Classic-Client automatisch. Im Listen-Client haben die `size`-Angaben keine Auswirkung.
