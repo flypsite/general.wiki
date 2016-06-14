@@ -23,9 +23,9 @@
 17. Nachrichten-Zeitpunkt (Zeitpunkt des Postens)
 18. Das grüne Rechteck zeigt an, dass diese Nachricht in mindestens einer öffentlichen Liste publiziert wurde
 
-#### Nachrichten im Publisher editieren ####
+#### Nachrichten im Publisher editieren (s.o. Nr 5) ####
 
-Mit Klick auf das Stift-Icon (s.o. Nr 5) können Sie Nachrichten im Publisher und D&D zum Editieren "öffnen". Klicken Sie auf den Haken, um Ihre Änderung zu sichern oder auf das kleine x links unten, um die Nachricht ohne Änderungen wieder zu schließen. 
+Mit Klick auf das Stift-Icon können Sie Nachrichten im Publisher und D&D zum Editieren "öffnen". Klicken Sie auf den Haken, um Ihre Änderung zu sichern oder auf das kleine x links unten, um die Nachricht ohne Änderungen wieder zu schließen. 
 
 ![Nachricht editieren](handbuch/nachrichtEditText.png)
 
