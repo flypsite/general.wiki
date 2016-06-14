@@ -25,7 +25,7 @@
 
 #### Nachrichten im Publisher editieren ####
 
-Mit Klick auf das Stift-Icon können Sie Nachrichten im Publisher und DnD zum Editieren "öffnen". Klicken Sie auf den Haken, um Ihre Änderung zu sichern.
+Mit Klick auf das Stift-Icon (s.o. Nr 5) können Sie Nachrichten im Publisher und D&D zum Editieren "öffnen". Klicken Sie auf den Haken, um Ihre Änderung zu sichern oder auf das kleine x links unten, um die Nachricht ohne Änderungen wieder zu schließen. 
 
 ![Nachricht editieren](handbuch/nachrichtEditText.png)
 
