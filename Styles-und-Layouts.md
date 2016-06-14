@@ -27,7 +27,7 @@ Die `s`-Styles sind vordefinierte CSS-Klassen im Standard-Umfang von FlypSite. U
 
 ![Standard-Styles](handbuch/styles.jpg)
 
-Folgende Nachrichten-**Layoutys** stehen zur Verfügung (2. Spalte):
+Folgende Nachrichten-**Layouts** stehen zur Verfügung (2. Spalte):
 
 ![Layouts](handbuch/layouts.jpg)
 
