@@ -57,7 +57,7 @@ Öffnen Sie den Bildausschnitt-Editor im Publisher/D&D mit einem Klick auf das 
 4. In der Preview sehen Sie die getätigten Veränderung des Bildausschnitts in verschiedenen Seitenverhältnissen.
 5. Verlassen Sie den Bildausschnitt-Editor mit einem Klick auf den Haken.
 
-Im Classic-Client, im FlypSite Teaser und u.U. in anderen Verwendungen (Sendegrafik) werden Sie u.U. nicht genau den festgelegten Bildausschnitt sehen. Diese Clients nutzen die Informationen, um den optimalen Bildausschnitt zu ermitteln, *der dann im vom Client festgelegten Seitenverhältnis dargestellt wird.* Der festgelegte Bildmittelpunkt wird dabei immer sichtbar sein.
+Im Classic-Client, im FlypSite Teaser und in anderen Verwendungen (Sendegrafik) werden Sie u.U. nicht genau den festgelegten Bildausschnitt sehen. Diese Clients nutzen die Informationen, um den optimalen Bildausschnitt zu ermitteln, *der dann im vom Client festgelegten Seitenverhältnis dargestellt wird.* Der festgelegte Bildmittelpunkt wird dabei immer sichtbar sein.
 
 #### User blockieren ####
 
