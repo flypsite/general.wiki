@@ -63,6 +63,6 @@ Im Classic-Client, im FlypSite Teaser und in anderen Verwendungen (Sendegrafik) 
 
 ![User editieren](handbuch/useredit.jpg)
 
-User, deren Nachrichten Sie für Ihre redaktionelle Berichterstattung nicht benötigen, können Sie mit zwei Klicks blockieren: Klicken Sie auf das User-Icon im Publisher, um auf die User-editieren-Seite zu kommen. Dort klicken Sie auf `User blockieren`.
+User, deren Nachrichten Sie für Ihre redaktionelle Berichterstattung nicht benötigen, können Sie mit zwei Klicks blockieren: Klicken Sie auf das User-Icon im Publisher oder auf Edit neben dem User-Namen, um auf die User-editieren-Seite zu kommen. Dort klicken Sie auf `User blockieren`.
 
 Insbesondere bei automatisch veröffentlichten Streams ist diese Funktion nützlich. Blockieren Sie User, die nichts zu Thema beitragen (z.B. auch "Trending"-Autotweets). Bereits veröffentlichte Nachrichten müssen Sie leider manuell im Publisher löschen.
