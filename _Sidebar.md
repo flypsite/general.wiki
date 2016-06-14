@@ -14,7 +14,7 @@
 1. [Styles und Layouts](Styles-und-Layouts)
 1. [Plumber](Plumber)
 1. [FlypSite-Clients](FlypSite-Clients)
-1. [User-Verwaltung](User-Verwaltung)
+1. [Author-Verwaltung](Author-Verwaltung)
 1. [Zählpixel](Zaehlpixel)
 1. [FlypSite Tipps & Tricks](FlypSite-Tips-Tricks)
 1. [Sendegrafik-Aufbau](Sendegrafik-Aufbau)
