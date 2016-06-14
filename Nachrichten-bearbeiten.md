@@ -16,7 +16,7 @@
 12. Miniatur des Bildes bzw. Vorschaubildes des angehängten Videos (bei Klick: Bild-Editor)
 13. Diese Nachricht markieren
 14. Style der Nachricht
-15. zugewiesenes Template
+15. zugewiesenes Layout
 16. zugewiesene Größe
 17. Nachrichten-Zeitpunkt (Zeitpunkt des Postens)
 18. Das grüne Rechteck zeigt an, dass diese Nachricht in mindestens einer öffentlichen Liste publiziert wurde
