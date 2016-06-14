@@ -27,6 +27,8 @@
 
 Mit Klick auf das Stift-Icon können Sie Nachrichten im Publisher und DnD zum Editieren "öffnen". Klicken Sie auf den Haken, um Ihre Änderung zu sichern.
 
+![Nachricht editieren](handbuch/nachrichtEditText.png)
+
 *Tipp: Sie können Style, Layout und Size ebenfalls verändern. "Öffnen" Sie die Nachricht mit Klick auf das Stift-Icon und klicken Sie beispielsweise auf die Style-Angabe `plain`. Es öffnet sich eine Liste der vorhandenen Styles. Wählen sie einen anderen Style aus. [Styles und Templates](Styles-und-Templates) sind im entsprechenden Abschnitt erläutert. Die Size-Angabe (z.B. `base`) sollten Sie nicht ändern (wird im DnD automatisch geändert).*
 
 ***Wichtig: Eine Nachricht gibt es in FlypSite normalerweise genau einmal - im ganzen Event. Selbst wenn die Nachricht in mehreren Listen existiert, ist es immer dieselbe Nachricht und eine Änderung wirkt sich in allen diesen Instanzen der Nachricht gleichermaßen aus. Editieren Sie also eine Nachricht im Eingang, die bereits veröffentlicht ist, so wird auch die veröffentlichte Nachricht geändert!*** Benötigen Sie eine Kopie der Nachricht (einen "Clone"), so haben Sie im [Plumber](Plumber) die Möglichkeit, diese herzustellen; die Funktion ist im Filter-Dialog angesiedelt.
