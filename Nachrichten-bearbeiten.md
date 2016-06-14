@@ -22,7 +22,6 @@
 18. Das grüne Rechteck zeigt an, dass diese Nachricht in mindestens einer öffentlichen Liste publiziert wurde
 
 
-
 #### Nachrichten im Publisher editieren ####
 
 Mit Klick auf das Stift-Icon können Sie Nachrichten im Publisher und DnD zum Editieren "öffnen". Klicken Sie auf den Haken, um Ihre Änderung zu sichern.
