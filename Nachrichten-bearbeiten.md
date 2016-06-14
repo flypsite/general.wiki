@@ -1,4 +1,4 @@
-#### Die Nachricht ####
+#### Die Nachricht - Grundaufbau ####
 
 ![Nachricht](handbuch/nachricht.jpg)
 
