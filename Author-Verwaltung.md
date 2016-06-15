@@ -1,7 +1,9 @@
 ## Manage Authors ##
 Über “Manage Authors” haben Sie die Möglichkeit neue Benutzer einzuladen und Einstellungen für diese vorzunehmen. "Manage Authors" erfordert das Recht "Manager". Die Funktion ist im [User-Menü oben links](Login,-Dashboard-und-Menüs#men%C3%BCs-auf-allen-backend-seiten) zu finden.
 
-* new author: hiermit können Sie einen neuen Benutzer einladen
+![Manage Authors](handbuch/manageAuthors.png)
+
+* ****new author:**** hiermit können Sie einen neuen Benutzer einladen
 * Name: Name des Benutzers
 * Mail: Mail-Adresse des Benutzers
 * Event: Sie können einen Benutzer auf ein einzelnes Event einschränken, oder ihm Zugriff auf "Alle Events" Ihres Owners geben.
