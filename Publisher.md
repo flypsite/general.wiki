@@ -1,4 +1,10 @@
-## Arbeiten im Publisher und Drag-and-Drop-Publisher (DnD) ##
+## Mit Listen im Publisher und Drag-and-Drop-Publisher (D&D) arbeiten ##
+
+In FlypSite werden alle Nachrichten in Listen verwaltet. Es gibt private (= nur im redaktionellen Backend sichtbare), und öffentliche (= in die Öffentlichkeit ausgespielte) Listen.
+Dies ermöglicht es, eine beliebig komplexe Struktur für einen Event anzufertigen: Von einem Selbstfahrer-Event und autopublizierten Nachrichten, bis hin zu einem Mega-Event mit einer großen Redaktion. Bei einem großen Event können die Nachrichten je nach Quelle auf verschiedene Eingangslisten verteilt und dann in aufeinanderfolgende Ausgangslisten gefiltert und publiziert werden (‘staging’).
+
+Keine Angst, jede neu eingerichtete FLYPSITE ist bereits mit einem sinnvollen Set von Listen ausgestacet, Sie können sofort loslegen.
+
 
 #### Der Publisher ####
 
