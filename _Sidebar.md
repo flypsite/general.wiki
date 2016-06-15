@@ -9,7 +9,7 @@
 1. [FlypSite-Events](FlypSite-Events)
 1. [Kollektoren](Kollektoren)
 1. [Browser-Plugin](Browser-Plugin)
-1. [Publisher / DnD / Listen](Publisher)
+1. [Publisher / D&D / Listen](Publisher)
 1. [Nachrichten bearbeiten](Nachrichten-bearbeiten)
 1. [Styles und Layouts](Styles-und-Layouts)
 1. [Plumber](Plumber)
