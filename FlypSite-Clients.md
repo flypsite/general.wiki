@@ -4,11 +4,11 @@ Folgende Anpassungen können Sie über die Schalter vornehmen:
 
 ![Client-Einstellungen](handbuch/client.jpg)
 
-1. Hier können Sie den Default Client Ihrer FlypSite einstellen. Default Client bedeutet, dass Sie damit den Link schreiben, der im Backend im Menü oben rechts auf dem Namen des Events liegt.
+1. Hier können Sie den "Default Client" Ihrer FlypSite einstellen. Der "Default Client" ist immer unter der URL https://live.flyp.tv/{owner}/{event}/index.html zu finden. Auch der Link auf dem Eventnamen im FlypSite-backend zeigt stets auf den "Default Client".
 2. Hier können Sie für den TwoList-Client die Überschriften (Reiter) anpassen.
 3. Über die HTML-Injection können Sie HTML-Code (z.B. für Zähl-Pixel) in den “head”-
 Bereich und am Ende des “body”-Bereichs, sowie z.B. einen Impressumslink in die Menubar einfügen.
-4. Blenden Sie die Menubar mit den Sharing-Funktionen für Facebook, Twitter und Google+ ein. Falls Sie in der HTML-Incection Links eingetragen haben werden diese dann angezeigt.
+4. Blenden Sie die Menubar mit den Sharing-Funktionen für Facebook, Twitter, Google+ und Pinterest ein. Falls Sie in der HTML-Injection Links eingetragen haben, werden diese dann angezeigt.
 5. Deaktivieren Sie hier die Chatfunktion ihres Clients oder passen Sie die Größe an.
 6. Kommentarmöglichkeit für die einzelnen Nachrichten de/aktivieren
 7. Videobereich beim Laden des Clients öffnen/schließen (Classic und TwoListWithVideo)
