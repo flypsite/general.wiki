@@ -47,6 +47,6 @@ In der Menuleiste oben links finden Sie Informationen zu Ihrem Account:
 2. Über “Account” gelangen Sie in die Account-Einstellungen, in denen Sie u.a. ihr Passwort und ihre E-Mail-Adresse ändern können.
 3. Sofern Sie die Berechtigung haben, können Sie über “[Manage Authors](Author-Verwaltung)” neue Benutzer hinzufügen und deren Accountdetails editieren.
 4. Über “Logout” loggen Sie sich aus dem FlypSite-Backend aus.
-5. ![Owner-Wechsel](handbuch/3menu2.png) 
-Klicken Sie auf den Eventnamen rechts oben, um von jeder Backend-Seite aus den aktuellen (Default-)Client aufzurufen. 
-6. Oben rechts in der Menüleiste steht der Name Ihrer Firma oder Redaktion. Wenn Sie zu mehreren Redaktionen gehören, können Sie mithilfe des DropDown-Menüs zwischen diesen wechseln.
+5. Klicken Sie auf den Eventnamen rechts oben, um von jeder Backend-Seite aus den aktuellen (Default-)Client aufzurufen. 
+6.  ![Owner-Wechsel](handbuch/3menu2.png) 
+Oben rechts in der Menüleiste steht der Name Ihrer Firma oder Redaktion. Wenn Sie zu mehreren Redaktionen gehören, können Sie mithilfe des DropDown-Menüs zwischen diesen wechseln.
