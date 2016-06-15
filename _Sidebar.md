@@ -12,8 +12,10 @@
 1. [Publisher / D&D / Listen](Publisher)
 1. [Nachrichten bearbeiten](Nachrichten-bearbeiten)
 1. [Styles und Layouts](Styles-und-Layouts)
-1. [Plumber](Plumber)
 1. [FlypSite-Clients](FlypSite-Clients)
+---
+1. [Streams (Expertenfunktion)](Streams)
+1. [Plumber (Expertenfunktion)](Plumber)
 1. [Autoren-Verwaltung](Author-Verwaltung)
 1. [Zählpixel](Zaehlpixel)
 1. [FlypSite Tipps & Tricks](FlypSite-Tips-Tricks)
