@@ -25,7 +25,7 @@ Der Drag-n-Drop-Publisher (D&D) bietet mehr Komfort zum Befüllen des Classic-Cl
 ![D&D-Publisher](handbuch/DDpublisher.png)
 
 1. Ihre ausgewählte Liste 
-2. Sie ziehen Nachrichten aus der Liste auf eine Position des Classic-Grids. 
+2. Sie ziehen Nachrichten aus der Liste auf eine Position des Grids. 
 3. Danach wird eine Vorschau der Nachricht (in allen zur Verfügung stehenden Layouts) sichtbar. Jeder Position im Grid ist ein CSS-Style zugeordnet. 
 4. Sie können mit Klick aber auch einen anderen CSS-Style auswählen. 
 5. Klicken Sie auf die Nachricht, um sie zu veröffentlichen. *Tipp: Manchmal, z.B. bei Videonachrichten, ist die ganze Nachrichtenfläche mit interaktiven Funktionen belegt. Klicken Sie dann auf den Layout-Namen, um die Nachricht zu veröffentlichen!*
