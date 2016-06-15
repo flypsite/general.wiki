@@ -45,7 +45,7 @@ In der Menuleiste oben links finden Sie Informationen zu Ihrem Account:
 
 1. Ihr  persönlicher Username.
 2. Über “Account” gelangen Sie in die Account-Einstellungen, in denen Sie u.a. ihr Passwort und ihre E-Mail-Adresse ändern können.
-3. Sofern Sie die Berechtigung haben, können Sie über “Manage Authors” neue Benutzer hinzufügen und deren Accountdetails editieren.
+3. Sofern Sie die Berechtigung haben, können Sie über “[Manage Authors](Author-Verwaltung)” neue Benutzer hinzufügen und deren Accountdetails editieren.
 4. Über “Logout” loggen Sie sich aus dem FlypSite-Backend aus.
 
 #### Direktlink zum Client des aktuellen Events (5.) ####
