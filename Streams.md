@@ -13,5 +13,7 @@ In FlypSite werden alle Nachrichten in Streams verwaltet. Es gibt private (= nur
 7. Das Feld `Size` zeigt die Anzahl der enthaltenen Messages an. 
 8. Mit dem Aufklapper `Autoforward` können Sie eine automatische Weiterleitung von einer Liste in die andere anlegen. 
 9. Ebenso können Sie auch `Filter` dazuschalten. Die hier angelegten Weiterleitungen finden Sie dann auch im Plumber wieder. 
-10. Bei einem Klick auf `leeren` entfernen Sie alle im Stream enthaltenen Nachrichten. Der Stream selbst kann nicht gelöscht werden. 
+10. Bei einem Klick auf `leeren` entfernen Sie alle im Stream enthaltenen Nachrichten. 
+
+***Tipp:*** *Wenn Sie eine Liste auf der Streams-Seite leeren, weiß die Ausspielung für die Web-Clients davon noch nichts. Erst wenn Sie im Publisher eine Nachricht in den geleerten Stream publizieren, wird auch die Ausspielung aktualisisert.* 
 
