@@ -1,5 +1,7 @@
 ## Streams (Listen) verwalten ##
 
+Die Streams-Seite ist nur für "Expert"-Benutzer sichtbar.
+
 In FlypSite werden alle Nachrichten in Streams verwaltet. Es gibt private (= nur im redaktionellen Backend sichtbare), und öffentliche (= für die Webclients ausgespielte) Streams.
 
 ![Streams](handbuch/streams.png)
