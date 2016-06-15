@@ -11,4 +11,4 @@
 6. ***Manager:*** Der Benutzer darf neue Benutzer einladen und Rechte vergeben.
 7. ***User-Interface:***  "Author": Der Benutzer hat Zugang zu allen grundlegenden Funktionen von FlypSite. " Expert": Der Benutzer hat Zugang zum "Special"-Menu (u.a. CSS, Reports und Polls) und auf Funktionen für fortgeschrittene Flypper, insbesondere auf die Seiten "Streams" und "Plumber".
 8. ***Last Login:*** Der Zeitpunkt des letzten Logins.
-9. ***delete:*** Zum Löschen eines Users klicken Sie auf den Papierkorb am Ende der Zeile.
+9. ***delete:*** Klicken Sie auf den Papierkorb, um einen Benutzer zu löschen.
