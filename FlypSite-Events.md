@@ -32,8 +32,8 @@ Nach dem  Anlegen des Events gelangt man zur Checkliste. In der Checkliste könn
 ## Eventtypen ##
 
 #### TwoList-Event ####
-Der Two-List Event ist der klassische Listen-Event von FylpSite. Der Event besteht aus zwei Listen, die im Frontend nebeneinander dargestellt werden. Die erste Liste bildet den “Redaktionellen Stream” und die zweite den “Social Stream”. Beide Listen können auch einzeln dargestellt werden.
-Im Twolist-Event stehen Ihnen folgende Web-Clients zur Verfügung: "One-List", "TwoList", "TwoListWithVideo", "ResponsiveTiles" und "FlypSite Teaser". 
+Der Two-List Event ist der klassische Listen-Event von FlypSite. Der Event besteht aus zwei Listen, die im Frontend nebeneinander dargestellt werden. Die erste Liste bildet den “Redaktionellen Stream” und die zweite den “Social Stream”. Beide Listen können auch einzeln dargestellt werden.
+Im Twolist-Event stehen Ihnen folgende Web-Clients zur Verfügung: "One-List", "TwoList", "TwoListWithVideo" (enthält ein Banner und optional Video), "ResponsiveTiles" (enthält ein Banner, optional Video und rendert die Nachrichtenliste als Kacheln) und der "FlypSite Teaser". 
 
 #### Classic-Event ####
 Der Classic Event zeichnet sich durch das Kachel-Grid aus. Das Kachel-Grid besteht aus sieben Kacheln, wobei fünf Kacheln im 16:9 Format und zwei Kacheln im 16:18 Format dargestellt werden. Visuell ansprechende Inhalte lassen sich mit diesem Event gut in Szene setzen. Neben dem Kachel-Grid ist der Classic Event mit einer direkten Kommentar-Eingabe und einem Livestream/Video-Element ausgestattet.
