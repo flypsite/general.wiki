@@ -19,7 +19,7 @@ Einen Funktionstest können Sie für die einzelnen Services so machen:
 * Instagram: vgl. Twitter.
 * Facebook/Google+: Es werden die aktuellsten 12 Posts eingesammelt, Sie sehen also sofort, dass der Kollektor sammelt. Kommentare werden nicht rückwirkend eingesammelt, zum Test also einen aktuellen Post in Facebook kommentieren.
 * RSS: Es wird der aktuelle Bestand des eingetragenen RSS-Feeds initial eingesammelt.
-* Mail: senden Sie eine Mail an die im Dashboard angezeigte Mailadresse (oder eine der zusätzlich konfigurierten)
+* Mail: Senden Sie eine Mail an die im Dashboard angezeigte Mailadresse (oder an eine der zusätzlich konfigurierten).
 
 #### Autorisierung ####
 
@@ -29,7 +29,7 @@ Twitter-, Facebook- und Instagram-Kollektoren müssen autorisiert sein (eine Use
 
 #### Arbeiten mit Kollektoren und Listen ####
 
-Alle eigehenden Nachrichten landen zunächst in der Liste "Eingang". Darüber hinaus sind bereits folgende Auto-Weiterleitungen eingerichtet: Importe (via Browserextension), Polls und Mails landen in der Liste "Importe, Polls und Mails", Kommentare und Chat (beides direkt im FlypSite-Client eingegeben) in der entsprechenden Liste "Kommentare und Chat".
+Alle eingehenden Nachrichten landen zunächst in der Liste "Eingang". Darüber hinaus sind bereits folgende Auto-Weiterleitungen eingerichtet: Importe (via Browserextension), Polls und Mails landen in der Liste "Importe, Polls und Mails", Kommentare und Chat (beides direkt im FlypSite-Client eingegeben) in der entsprechenden Liste "Kommentare und Chat".
 
 Benötigen Sie weitere Listen zur Strukturierung Ihrer Arbeit (z.B. eine Twitter-Liste), so können Sie als "Experte" (Userrecht) diese unter "Streams" anlegen. Diese Listen sollten im Normalfall "private" sein.
 
@@ -41,6 +41,6 @@ Weitergehende Auto-Weiterleitungen richten Sie am Besten im [Plumber](Plumber) e
 
 ## Mail als Anlieferungsweg ##
 
-Die im Dashboard angezeigte Mailadresse des Events können Sie nutzen, um Nachrichten direkt an den FlypSite-Event zu senden. Sie können auch Bilder anhängen (JPEG, PNG); die Bilder werden von FlypSite auf die Maximalgröße 1000x1000 Pixel eingepasst und ggf. automatisch rotiert.
+Die im Dashboard angezeigte Mailadresse des Events können Sie nutzen, um Nachrichten direkt an das FlypSite-Event zu senden. Sie können auch Bilder anhängen (JPEG, PNG); die Bilder werden von FlypSite auf die Maximalgröße 1000x1000 Pixel eingepasst und ggf. automatisch rotiert.
 
 Eine Bilderstrecke können Sie auch per Mail erstellen: setzen Sie einen aussagekräftigen Titel für die Mail (Subject) und hängen Sie einige Bilder an. Die Nachricht läuft dann als Slideshow im Publisher ein, inkl. einer (editierbaren) Subliste mit den eigenen Bildern.
