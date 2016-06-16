@@ -5,6 +5,11 @@ Ein "Event" ist die Ordnungseinheit in FlypSite. Für jede Ihrer Veranstaltungen
 
 Die beiden Eventtypen für Webausspielungen enthalten mehrere Web-Clients, die verschiedene Darstellungsoptionen anbieten. Im Twolist-Event können Sie zwischen "One-List", "TwoList", "TwoListWithVideo", "ResponsiveTiles" und dem "FlypSite Teaser" wählen.  Im Classic-Event haben sie die Wahl zwischen “The Classic FlypSite Client" (Standard Kachel-Client), “The Classic FlypSite Wall" (das ist eine Signage-Lösung für große Screens), “The Classic FlypSite with a little space" (Kacheln mit Abstand), "FlypSite Teaser" und dem "The Mobile FlypSite Client". Sie können auch einen Client wählen, der die Mobilausspielung integriert. Weitergehende Einstellungen für Ihre Webclients nehmen Sie unter <a href="https://github.com/flypsite/general/wiki/FlypSite-Clients">FlypSite-Clients</a> vor.
 
+| "One-List" | 1 Liste  |
+| "TwoList" | zwei Listen  |
+| "TwoListWithVideo" | zwei Listen mit Banner und optional Video |
+
+
 Sie können eventspezifische Designänderungen für die Web-Clients vornehmen (unter Specials/CSS-Editor/event.css).
 
 Sie können Autoren für genau einen Event einladen und Sie bearbeiten alleine oder gemeinsam mit anderen die Nachrichten eines Events.
