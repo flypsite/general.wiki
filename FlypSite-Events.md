@@ -31,12 +31,15 @@ Nach dem  Anlegen des Events gelangt man zur Checkliste. In der Checkliste könn
 
 ## Eventtypen ##
 
-#### Broadcast-Event ####
-Dieser Eventtyp enthält einen Minimalbestand an Listen; nutzen Sie ihn für die Sendegrafik-Ausspielung mit FlypCaster, wenn keine Webausspielung geplant ist.
-
-#### TwoList-Event, TwoListWithVideo-Event ####
-Nutzen Sie die Twolist-Eventtypen, um einen Event mit FlypSite-Listen einzurichten. Im Twolist-Event können Sie zwischen "One-List", "TwoList", "TwoListWithVideo", "ResponsiveTiles" und dem "FlypSite Teaser" wählen. 
+#### TwoList-Event ####
+Der Two-List Event ist der klassische Listen-Event von FylpSite. Der Event besteht aus zwei Listen, die im Frontend nebeneinander dargestellt werden. Die erste Liste bildet den “Redaktionellen Stream” und die zweite den “Social Stream”. Beide Listen können auch einzeln dargestellt werden.
+Im Twolist-Event stehen Ihnen folgende Web-Clients zur Verfügung: "One-List", "TwoList", "TwoListWithVideo", "ResponsiveTiles" und "FlypSite Teaser". 
 
 #### Classic-Event ####
-Nutzen Sie den Classic-Eventtyp, um einen Event mit dem FlypSite-Grid-Client einzurichten. Classic Events können über den Publisher und den Drag-n-Drop-Publisher bestückt werden.
-Im Classic-Event haben sie die Wahl zwischen “The Classic FlypSite Client" (Standard Kachel-Client), “The Classic FlypSite Wall" (das ist eine Signage-Lösung für große Screens), “The Classic FlypSite with a little space" (Kacheln mit Abstand), "FlypSite Teaser" und dem "The Mobile FlypSite Client". Sie können auch einen Client wählen, der die Mobilausspielung integriert. 
+Der Classic Event zeichnet sich durch das Kachel-Grid aus. Das Kachel-Grid besteht aus sieben Kacheln, wobei fünf Kacheln im 16:9 Format und zwei Kacheln im 16:18 Format dargestellt werden. Visuell ansprechende Inhalte lassen sich mit diesem Event gut in Szene setzen. Neben dem Kachel-Grid ist der Classic Event mit einer direkten Kommentar-Eingabe und einem Livestream/Video-Element ausgestattet.
+Mit dem Drag & Drop Editor lassen sich die einzelnen Kacheln bestücken und so Sinnzusammenhänge und Korrespondenzen zwischen Beiträgen aubauen.
+Beispiel: Die Europawahl 2014 auf tagesschau.de
+Ein Classic Event bietet folgende Web-clients an: “The Classic FlypSite Client" (Standard Kachel-Client), “The Classic FlypSite Wall" (das ist eine Signage-Lösung für große Screens), “The Classic FlypSite with a little space" (Kacheln mit Abstand), "FlypSite Teaser" und dem "The Mobile FlypSite Client". Sie können auch einen Client wählen, der die Mobilausspielung integriert. 
+
+#### Broadcast-Event ####
+Dieser Eventtyp enthält einen Minimalbestand an Listen; nutzen Sie ihn für die Sendegrafik-Ausspielung mit FlypCaster, wenn keine Webausspielung geplant ist.
