@@ -3,7 +3,7 @@
 ### Was ist ein "Event"? ###
 Ein "Event" ist die Ordnungseinheit in FlypSite. Für jede Ihrer Veranstaltungen legen Sie ein neues FlypSite-Event an. Drei verschiedene Eventtypen stehen Ihnen zur Verfügung: für Webausspielungen den TwoList-Event (enthält auch den Client TwoListWithVideo) und den Classic-Event und für Ihre Sendegrafik den Broadcast-Event. 
 
-Die beiden Eventtypen für Webausspielungen enthalten mehrere Web-Clients, die verschiedene Darstellungsoptionen anbieten. Im Twolist-Event können Sie zwischen "One-List", "TwoList", "TwoListWithVideo", "ResponsiveTiles" und dem "FlypSite Teaser" wählen.  Im Classic-Event haben sie die Wahl zwischen “The Classic FlypSite Client" (Standard Kachel-Client), “The Classic FlypSite Wall" (das ist eine Signage-Lösung für große Screens), “The Classic FlypSite with a little space" (Kacheln mit Abstand), "FlypSite Teaser" und dem "The Mobile FlypSite Client". Sie können auch einen Client wählen, der die Mobilausspielung integriert. Weitergehende Einstellungen für Ihre Webclients nehmen Sie unter <a href="https://github.com/flypsite/general/wiki/FlypSite-Clients">FlypSite-Clients</a> vor.
+Die beiden Eventtypen für Webausspielungen, Twolist und Classic, enthalten mehrere Web-Clients, die verschiedene Darstellungsoptionen anbieten, s.u. Weitergehende Einstellungen für Ihre Web-Clients nehmen Sie unter [FlypSite-Clients](FlypSite-Clients) vor.
 
 Sie können eventspezifische Designänderungen für die Web-Clients vornehmen (unter Specials/CSS-Editor/event.css).
 
@@ -35,7 +35,8 @@ Nach dem  Anlegen des Events gelangt man zur Checkliste. In der Checkliste könn
 Dieser Eventtyp enthält einen Minimalbestand an Listen; nutzen Sie ihn für die Sendegrafik-Ausspielung mit FlypCaster, wenn keine Webausspielung geplant ist.
 
 #### TwoList-Event, TwoListWithVideo-Event ####
-Nutzen Sie die Twolist-Eventtypen, um einen Event mit FlypSite-Listen einzurichten. 
+Nutzen Sie die Twolist-Eventtypen, um einen Event mit FlypSite-Listen einzurichten. Im Twolist-Event können Sie zwischen "One-List", "TwoList", "TwoListWithVideo", "ResponsiveTiles" und dem "FlypSite Teaser" wählen. 
 
 #### Classic-Event ####
 Nutzen Sie den Classic-Eventtyp, um einen Event mit dem FlypSite-Grid-Client einzurichten. Classic Events können über den Publisher und den Drag-n-Drop-Publisher bestückt werden.
+Im Classic-Event haben sie die Wahl zwischen “The Classic FlypSite Client" (Standard Kachel-Client), “The Classic FlypSite Wall" (das ist eine Signage-Lösung für große Screens), “The Classic FlypSite with a little space" (Kacheln mit Abstand), "FlypSite Teaser" und dem "The Mobile FlypSite Client". Sie können auch einen Client wählen, der die Mobilausspielung integriert. 
