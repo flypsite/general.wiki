@@ -7,7 +7,7 @@ Die beiden Eventtypen für Webausspielungen enthalten mehrere Web-Clients, die v
 
 Sie können eventspezifische Designänderungen für die Web-Clients vornehmen (unter Specials/CSS-Editor/event.css).
 
-Sie können Autoren für genau einen Event einladen und Sie bearbeiten alleine oder gemeinsam mit anderen die Nachrichten eines Events.[Author-Verwaltung](Author-Verwaltung)
+Sie können Autoren für genau einen Event einladen [Author-Verwaltung](Author-Verwaltung) und Sie bearbeiten alleine oder gemeinsam mit anderen die Nachrichten eines Events.
 
 Die Dauer eines Events kann dabei sehr unterschiedlich sein: Bei der Berichterstattung über ein Konzert ist das Event vielleicht nur 4 Stunden lang; beim Liveblog einer <a href="https://live.flyp.tv/ndr/europa-grenzenlos/index.html" target="_blank">Wanderung durch die Alpen</a> kann es auch einmal drei Monate lang sein. Auch Dauerevents, die ein Jahr oder länger laufen, sind denkbar.
 
