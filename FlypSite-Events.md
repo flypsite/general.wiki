@@ -32,7 +32,7 @@ Nach dem  Anlegen des Events gelangt man zur Checkliste. In der Checkliste könn
 ## Eventtypen ##
 
 #### TwoList-Event ####
-Der Two-List Event beruht im wesentlichen auf zwei öffentlichen Listen (´out1´ und ´out2´ bzw. "Redaktionelle Ausgangsliste" und "Soziale Ausgangsliste" benannt), die in den zugehörigen Clients beide dargestellt werden können – oder es wird nur eine der Liste präsentiert.
+Der Two-List Event beruht im wesentlichen auf zwei öffentlichen Listen (´out1´ und ´out2´, bzw. "Redaktionelle Ausgangsliste" und "Soziale Ausgangsliste", benannt), die in den zugehörigen Clients beide dargestellt werden können – oder es wird nur eine der Liste präsentiert.
 Die Clients und ihre Besonderheiten sind:
 
 * **TwolistWithVideo**: zwei Listen (links Red. Ausgangsliste, rechts Soz. Ausgangsliste) sowie zusätzlich Banner und Video – ideal zur Stand-alone-Präsentation. Voll responsiv.
@@ -41,12 +41,16 @@ Die Clients und ihre Besonderheiten sind:
 * **Twolist, Onelist1, Onelist2**: embedbare, responsive Clients ohne Banner und Videobereich. Stellen beide Listen bzw. nur die red. Ausgangsliste (Onelist 1) oder nur die soz. Ausgangsliste (Onelist 2) dar.
 
 #### Classic-Event ####
-Der Classic Event zeichnet sich durch das Kachel-Grid aus. Das Kachel-Grid besteht aus sieben Kacheln, wobei fünf Kacheln im 16:9 Format und zwei Kacheln im 16:18 Format dargestellt werden. Visuell ansprechende Inhalte lassen sich mit diesem Event gut in Szene setzen. Neben dem Kachel-Grid ist der Classic Event mit einer direkten Kommentar-Eingabe und einem Livestream/Video-Element ausgestattet.
-Mit dem Drag & Drop Editor lassen sich die einzelnen Kacheln bestücken und so Sinnzusammenhänge und Korrespondenzen zwischen Beiträgen aubauen.
-Beispiel: Die Europawahl 2014 auf tagesschau.de
-Ein Classic Event bietet folgende Web-clients an: “The Classic FlypSite Client" (Standard Kachel-Client), “The Classic FlypSite Wall" (das ist eine Signage-Lösung für große Screens), “The Classic FlypSite with a little space" (Kacheln mit Abstand), "FlypSite Teaser" und dem "The Mobile FlypSite Client". Sie können auch einen Client wählen, der die Mobilausspielung integriert. 
+Der Classic Event zeichnet sich durch ein Grid aus, das sieben Kacheln präsentiert. Visuell ansprechende Inhalte lassen sich mit diesem Eventtyp gut in Szene setzen. In diesem Eventtyp gibt es zahlreiche öffentliche Listen, so dass die Bestückung im Publisher mühsam ist. Nutzen Sie stattdessen den Drag-and-Drop-Editor (D&D im Menü), mit dem Sie direkt die einzelnen Positionen des Grids bespielen können.
 
-z.B. <a href"https://live.flyp.tv/messefrankfurt/tendence/classic1080.html">Tendence - Messe Frankfurt</a>
+Ein Classic Event bietet folgende Web-Clients an: 
+* **The Classic FlypSite Client**: Standard Kachel-Client mit Video- und Bannerbereich sowie Social-Stream-Kachel und Chateingabe. Werden Nachrichten aus dem Kachelbereich durch neue ersetzt "fallen" Sie in den Content Stream im unteren Seitenbereich.
+* **The Classic FlypSite with a little space**: etwas "Luft" zwischen den Kacheln, sonst entsprechend The Classic FlypSite Client
+* **The Classic FlypSite Wall**: Nur Banner und Kachelbereich zur Präsentation auf Displays.
+* **FlypSite Teaser**: Vollbild-Präsentation der Nachrichten im Content-Stream.
+* **The Mobile FlypSite Client**: Adaption des Classic FlypSite Clients für Mobilausspielungen.
+
+Die automatische Umschaltung zwischen 'Mobile' und 'Classic' bzw. zwischen 'Mobile' und 'Classic with a little Space' erfolgt durch die beiden Weichen, die Sie ebenfalls auf der Clientseite vorfinden.
 
 #### Broadcast-Event ####
 Dieser Eventtyp enthält einen Minimalbestand an Listen; nutzen Sie ihn für die Sendegrafik-Ausspielung mit FlypCaster, wenn keine Webausspielung geplant ist.
