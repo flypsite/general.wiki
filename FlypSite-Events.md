@@ -35,11 +35,15 @@ Nach dem  Anlegen des Events gelangt man zur Checkliste. In der Checkliste könn
 Der Two-List Event ist der klassische Listen-Event von FlypSite. Der Event besteht aus zwei Listen, die im Frontend nebeneinander dargestellt werden. Die erste Liste bildet den “Redaktionellen Stream” und die zweite den “Social Stream”. Beide Listen können auch einzeln dargestellt werden.
 Im Twolist-Event stehen Ihnen folgende Web-Clients zur Verfügung: "One-List", "TwoList", "TwoListWithVideo" (enthält ein Banner und optional Video), "ResponsiveTiles" (enthält ein Banner, optional Video und rendert die Nachrichtenliste als Kacheln) und der "FlypSite Teaser". 
 
+z.B. <a href="https://live.flyp.tv/eurovision/esc-finale2016/index.html">Der Eurovision Song Contest 2016</a>
+
 #### Classic-Event ####
 Der Classic Event zeichnet sich durch das Kachel-Grid aus. Das Kachel-Grid besteht aus sieben Kacheln, wobei fünf Kacheln im 16:9 Format und zwei Kacheln im 16:18 Format dargestellt werden. Visuell ansprechende Inhalte lassen sich mit diesem Event gut in Szene setzen. Neben dem Kachel-Grid ist der Classic Event mit einer direkten Kommentar-Eingabe und einem Livestream/Video-Element ausgestattet.
 Mit dem Drag & Drop Editor lassen sich die einzelnen Kacheln bestücken und so Sinnzusammenhänge und Korrespondenzen zwischen Beiträgen aubauen.
 Beispiel: Die Europawahl 2014 auf tagesschau.de
 Ein Classic Event bietet folgende Web-clients an: “The Classic FlypSite Client" (Standard Kachel-Client), “The Classic FlypSite Wall" (das ist eine Signage-Lösung für große Screens), “The Classic FlypSite with a little space" (Kacheln mit Abstand), "FlypSite Teaser" und dem "The Mobile FlypSite Client". Sie können auch einen Client wählen, der die Mobilausspielung integriert. 
+
+z.B. <a href"https://live.flyp.tv/messefrankfurt/tendence/classic1080.html">Tendence - Messe Frankfurt</a>
 
 #### Broadcast-Event ####
 Dieser Eventtyp enthält einen Minimalbestand an Listen; nutzen Sie ihn für die Sendegrafik-Ausspielung mit FlypCaster, wenn keine Webausspielung geplant ist.
