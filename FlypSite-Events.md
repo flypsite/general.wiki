@@ -3,9 +3,11 @@
 ### Was ist ein "Event"? ###
 Ein "Event" ist die Ordnungseinheit in FlypSite. Für jede Ihrer Veranstaltungen legen Sie ein neues FlypSite-Event an. Drei verschiedene Eventtypen stehen Ihnen zur Verfügung: für Webausspielungen den TwoList-Event (enthält auch den Client TwoListWithVideo) und den Classic-Event und für Ihre Sendegrafik den Broadcast-Event. 
 
-Sie können Autoren für genau einen Event einladen und Sie bearbeiten alleine oder gemeinsam mit anderen die Nachrichten eines Events.
+Die beiden Events für Webausspielungen enthalten mehrere Web-Clients, die verschiedene Darstellungsoptionen anbieten. Im Twolist-Event können Sie zwischen "One-List", "TwoList", TwoListWithVideo, ResponsiveTiles und dem FlypSite Teaser wählen.  Im Classic-Event haben sie die Wahl zwischen “The Classic FlypSite Client" (Standard Kachel-Client), “The Classic FlypSite Wall" (das ist eine Signage-Lösung für große Screens), “The Classic FlypSite with a little space" (Kacheln mit Abstand) und der "“The Mobile FlypSite Client". Sie können auch einen Client wählen, der die Mobilausspielung integriert. Weitergehende Einstellungen für Ihre Webclients nehmen Sie unter https://github.com/flypsite/general/wiki/FlypSite-Clients vor.
 
 Sie können eventspezifische Designänderungen für die Web-Clients vornehmen (unter Specials/CSS-Editor/event.css).
+
+Sie können Autoren für genau einen Event einladen und Sie bearbeiten alleine oder gemeinsam mit anderen die Nachrichten eines Events.
 
 Die Dauer eines Events kann dabei sehr unterschiedlich sein: Bei der Berichterstattung über ein Konzert ist das Event vielleicht nur 4 Stunden lang; beim Liveblog einer <a href="https://live.flyp.tv/ndr/europa-grenzenlos/index.html" target="_blank">Wanderung durch die Alpen</a> kann es auch einmal drei Monate lang sein. Auch Dauerevents, die ein Jahr oder länger laufen, sind denkbar.
 
