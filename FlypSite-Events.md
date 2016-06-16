@@ -36,9 +36,9 @@ Der Two-List Event beruht im wesentlichen auf zwei öffentlichen Listen (´out1�
 Die Clients und ihre Besonderheiten sind:
 
 * **TwolistWithVideo**: zwei Listen (links Red. Ausgangsliste, rechts Soz. Ausgangsliste) sowie zusätzlich Banner und Video – ideal zur Stand-alone-Präsentation. Voll responsiv.
-* Responsive Tiles: nur die red. Ausgangsliste, präsentiert als voll-responsive Liste von quadratischen Kacheln. Mit Banner und optionalem Video auch für Stand-alone-Präsentation geeignet.
-* The FlypSite Teaser: die red. Ausgangsliste, wobei die Nachrichten im Vollbild präsentiert werden. Geeignet als Teaser-Element oder auch für die Display-Bespielung (z.B. LED-Wand). Voll responsiv.
-* Twolist, Onelist1, Onelist2: embedbare, responsive Clients ohne Banner und Videobereich. Stellen beide Listen bzw. nur die red. Ausgangsliste (Onelist 1) oder nur die soz. Ausgangsliste (Onelist 2) dar.
+* **Responsive Tiles**: nur die red. Ausgangsliste, präsentiert als voll-responsive Liste von quadratischen Kacheln. Mit Banner und optionalem Video auch für Stand-alone-Präsentation geeignet.
+* **The FlypSite Teaser**: die red. Ausgangsliste, wobei die Nachrichten im Vollbild präsentiert werden. Geeignet als Teaser-Element oder auch für die Display-Bespielung (z.B. LED-Wand). Voll responsiv.
+* **Twolist, Onelist1, Onelist2**: embedbare, responsive Clients ohne Banner und Videobereich. Stellen beide Listen bzw. nur die red. Ausgangsliste (Onelist 1) oder nur die soz. Ausgangsliste (Onelist 2) dar.
 
 #### Classic-Event ####
 Der Classic Event zeichnet sich durch das Kachel-Grid aus. Das Kachel-Grid besteht aus sieben Kacheln, wobei fünf Kacheln im 16:9 Format und zwei Kacheln im 16:18 Format dargestellt werden. Visuell ansprechende Inhalte lassen sich mit diesem Event gut in Szene setzen. Neben dem Kachel-Grid ist der Classic Event mit einer direkten Kommentar-Eingabe und einem Livestream/Video-Element ausgestattet.
