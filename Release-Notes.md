@@ -2,7 +2,7 @@ Neueste oben...
 ### 2.4.2 (2016-06) Instagram, Datenschutz, ...
 
 - **Neue Instagram-API:** Zum 1. Juni stellte Instagram auf neue Autorisierungsmechanismen und ein neues Rechtesystem um. Der FlypSite-Sammler wurde reviewed und freigeschaltet.
-- **Aktualisierte Datenschutzerklärung:** 
+- **Aktualisierte Datenschutzerklärung:** [Datenverarbeitung-und-Datenschutz](Die FlypSite-Datenschutzerklärung) wurde auf aktuellen Stand gebracht und um einen Erklärung für die Browser-Extensions erweitert.
 
 ### 2.4 (2016-04) HTTPS, Delfine, Logo, Homepage-Modul
 
