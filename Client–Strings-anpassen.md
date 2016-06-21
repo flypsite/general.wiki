@@ -41,10 +41,10 @@ Folgende Zeilen einfügen:
 Servicenamen werden in FlypSite gemeinhin klein geschrieben (twitter, facebook, etc.). Wenn Sie das ändern wollen, können Sie die Einträge in der Service-map überschreiben:
 
 	SVCMAP = {
-		twitter: "Twitter",
-		facebook: "Facebook",
-		chat: "Kommentar",
-		comment: "Kommentar",
-		google: "Google",
+		twitter:   "Twitter",
+		facebook:  "Facebook",
+		chat:      "Kommentar",
+		comment:   "Kommentar",
+		google:    "Google",
 		instagram: "Instagram"
 	};
