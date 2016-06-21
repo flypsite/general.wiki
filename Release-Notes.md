@@ -8,8 +8,8 @@ Neueste oben...
 - **Pinterest** kann nun gesammelt werden und hat ein schickes Icon.
 - **Heartbeat:** Die Clientzählung wurde umgestellt, für die Kunden hat dies keine Auswirkungen. 
 - **Github Handbuch** Das FlypSite Handbuch wird nach der Umstellung auf das Github-Wiki ständig verbessert und erweitert.
-- **Bugfixes:** Kleinere Bugfixes, die hier keine besondere Erwähnung finden
 - **Im Publisher** können Style, Layout und Größe einer Nachricht nun über Aufklapper eingestellt werden. Wir finden: Très chic! 
+- **Bugfixes:** Kleinere Bugfixes, die hier keine besondere Erwähnung finden
 
 #### 2.3 (2015-10-14) Responsive Tiles, HTTPS vor der Tür
 
