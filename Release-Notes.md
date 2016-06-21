@@ -4,13 +4,15 @@ Neueste oben...
 - **Neue Instagram-API:** Zum 1. Juni stellte Instagram auf neue Autorisierungsmechanismen und ein neues Rechtesystem um. Der FlypSite-Sammler wurde reviewed und freigeschaltet. Kunden müssen die FlypSite-App auf Ihrem Instagram-Account de-autorisieren und dann die neue Rechteanfrage (public posts) akzeptieren.
 - **Aktualisierte Datenschutzerklärung:** [Die FlypSite-Datenschutzerklärung](Datenverarbeitung-und-Datenschutz) wurde auf aktuellen Stand gebracht und um eine Erklärung für die Browser-Extensions erweitert.
 - **Neue Kollektoren:** Wer möchte, kann nun auch Slack-Nachrichten einsammeln und ScribbleLive-API-Anfragen machen! Die Kollektoren werden auf Wunsch von 4=1 bereitgestellt, einfach bei uns anfragen! Auch für hochfrequente Twitter-Sammler (#em2016 !!) und für komplexe Facebook-Sammler gibt es bei uns praktische Unterstützung.
+- Die **Strings** in den Clients können nun modifiziert/übersetzt werden: [Doku](Client-Strings-anpassen).
+
  
 
 ### 2.4 (2016-04) HTTPS, Delfine, Logo, Homepage-Modul
 
 - **HTTPS:** Die Ausspielung wurde umgestellt, neue und alte FlypSites sind nun über https:// erreichbar. Die Links im Backend wurden dementsprechend angepasst. Die [JavaScript-iFrame-Einbindung](Dynamischer-iFrame-leicht-gemacht) wurde aktualisiert.
 - **Die Delfine sind da!** Das FlypSite-Logo hat sich geändert: Sagt Hallo zu diesem kleinen, türkisen Delphin! 
-- Der **Flypsite Teaser**-Client hat ein Facelift erhalten: Via URL-Parameter steuerbare Optionen und ein neuer Überblendmodus für Bilder.
+- Der **Flypsite Teaser**-Client hat ein Facelift erhalten: Via URL-Parameter steuerbare Optionen und ein neuer Überblendmodus für Bilder. Außerdem ist der Client jetzt in jedem Event
 - **Zählpixel:**: feinere Steuerung, wann welches Zählpixel abgerufen werden soll
 - **Im Publisher** können Style, Layout und Größe einer Nachricht nun über Aufklapper verändert werden. Wir finden: Très chic! 
 - **Sharing-Funktionen erweitert:** Pinterest-Sharing ist jetzt in der "Menüleiste" der Clients verfügbar.
