@@ -1,9 +1,9 @@
 In den FlypSite-Standard-Clients gibt es eine Reihe von Strings, die sprachspezifisch sind. Wenn Sie also eine englischsprachige FlypSite machen wollen, oder auch nur von der Standard-"Sie"-Ansprache auf "Du" umschalten wollen, können Sie den Client umkonfigurieren.
 
 Öffnen Sie auf der Clients-Seite die HTML-Injection für den gewünschten Client und fügen Sie einen Script-Tag ein:
-    <script>
+    &lt;script>
       // hierher das Script
-    </script>
+    &lt;/script>
 
 ### Englisch ###
 
