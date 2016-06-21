@@ -20,7 +20,6 @@ Neueste oben...
 - **Heartbeat:** Die Clientzählung wurde auf eine eigene Lösung umgestellt, die Zuverlässigkeit der Reports wurde verbessert. 
 - **Github-Handbuch:** Das FlypSite-Handbuch wird nach der Umstellung auf das Github-Wiki ständig verbessert und erweitert.
 - **Bugfixes:** Kleinere Bugfixes, die hier keine besondere Erwähnung finden
-- **#qa:** 
 
 #### 2.3 (2015-10-14) Responsive Tiles, HTTPS vor der Tür
 
