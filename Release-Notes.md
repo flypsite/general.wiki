@@ -10,7 +10,8 @@ Neueste oben...
 
 - **HTTPS:** Die Ausspielung wurde umgestellt, neue und alte FlypSites sind nun über https:// erreichbar. Die Links im Backend wurden dementsprechend angepasst.
 - **Die Delfine sind da!** Das FlypSite-Logo hat sich geändert: Sagt Hallo zu diesem kleinen, türkisen Delphin! 
-- **Der Flypsite Teaser** hat ein Facelift erhalten: Mehr via URL-Parameter steuerbare Optionen, feinere Steuerung wann welches Zählpixel abgerufen werden soll, neuer Überblendmodus für Bilder.
+- Der **Flypsite Teaser**-Client hat ein Facelift erhalten: Via URL-Parameter steuerbare Optionen und ein neuer Überblendmodus für Bilder.
+- **Zählpixel:**: feinere Steuerung, wann welches Zählpixel abgerufen werden soll
 - **Im Publisher** können Style, Layout und Größe einer Nachricht nun über Aufklapper verändert werden. Wir finden: Très chic! 
 - **Sharing-Funktionen erweitert:** Pinterest-Sharing ist jetzt in der "Menüleiste" der Clients verfügbar.
 - **Heartbeat:** Die Clientzählung wurde umgestellt, für die Kunden hat dies keine Auswirkungen. 
