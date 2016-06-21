@@ -26,3 +26,12 @@ Folgende Zeilen einfügen:
 	ThirdScreenConfig.DEFAULT_CHAT_HEADLINE    = "Diskutiere mit";
 	ThirdScreenConfig.DEFAULT_CHAT_SUBMIT_TEXT = "senden";
 	ThirdScreenConfig.NO_COMMENTS_MESSAGE      = "<div><p>Es liegen noch keine Kommentare vor.<br />Sei der Erste, der diese Nachricht kommentiert...</p></div>";
+
+### Defaults ###
+
+	ThirdScreenConfig.DEFAULT_CHAT_TEXT        = "Ihr Kommentar";
+	ThirdScreenConfig.CHAT_USERNAME_TEXT       = "Bitte geben Sie Ihren Chatnamen an:";
+	ThirdScreenConfig.MESSAGE_SENT_COMPLETE    = "Danke, Ihr Beitrag wird gleich freigeschaltet";
+	ThirdScreenConfig.DEFAULT_CHAT_HEADLINE    = "Diskutieren Sie mit";
+	ThirdScreenConfig.DEFAULT_CHAT_SUBMIT_TEXT = "senden";
+	ThirdScreenConfig.NO_COMMENTS_MESSAGE      = "<div><p>Es liegen noch keine Kommentare vor.<br />Seien Sie der Erste, der diese Nachricht kommentiert...</p></div>";
