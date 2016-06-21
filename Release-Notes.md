@@ -5,6 +5,7 @@ Neueste oben...
 - **Aktualisierte Datenschutzerklärung:** [Die FlypSite-Datenschutzerklärung](Datenverarbeitung-und-Datenschutz) wurde auf aktuellen Stand gebracht und um eine Erklärung für die Browser-Extensions erweitert.
 - **Neue Kollektoren:** Wer möchte, kann nun auch Slack-Nachrichten einsammeln und ScribbleLive-API-Anfragen machen! Die Kollektoren werden auf Wunsch von 4=1 bereitgestellt, einfach bei uns anfragen! Auch für hochfrequente Twitter-Sammler (#em2016 !!) und für komplexe Facebook-Sammler gibt es bei uns praktische Unterstützung.
 - Die **Strings** in den Clients können nun modifiziert/übersetzt werden: [Doku](Client-Strings-anpassen).
+- **Questions&Answers:** Neue Funktion und [Doku](Nachrichten-mit-Sublisten).
 
  
 
