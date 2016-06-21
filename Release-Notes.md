@@ -1,8 +1,9 @@
 Neueste oben...
 
-### 2.4
+### 2.4 (2016-05-11) HTTPS, Delfine, Logo, Homepage-Modul
 
 - HTTPS
+
 Die Ausspielung wurde umgestellt, neue und alte FlypSites sind nun über https:// erreichbar. Die Links im Backend wurden dementsprechend angepasst.
 - Die Delfine sind da
 Das FlypSite-Logo hat sich geändert: Sagt Hallo zu diesem kleinen, türkisen Delphin! 
