@@ -1,7 +1,7 @@
 Neueste oben...
 ### 2.4.2 (2016-06) Instagram, Datenschutz, Slack, Scribble...
 
-- **Neue Instagram-API:** Zum 1. Juni stellte Instagram auf neue Autorisierungsmechanismen und ein neues Rechtesystem um. Der FlypSite-Sammler wurde reviewed und freigeschaltet.
+- **Neue Instagram-API:** Zum 1. Juni stellte Instagram auf neue Autorisierungsmechanismen und ein neues Rechtesystem um. Der FlypSite-Sammler wurde reviewed und freigeschaltet. Kunden müssen die FlypSite-App auf Ihrem Instagram-Account de-autorisieren und dann die neue Rechteanfrage (public posts) akzeptieren.
 - **Aktualisierte Datenschutzerklärung:** [Die FlypSite-Datenschutzerklärung](Datenverarbeitung-und-Datenschutz) wurde auf aktuellen Stand gebracht und um eine Erklärung für die Browser-Extensions erweitert.
 - **Neue Kollektoren:** Wer möchte, kann nun auch Slack-Nachrichten einsammeln und ScribbleLive-API-Anfragen machen! Die Kollektoren werden auf Wunsch von 4=1 bereitgestellt, einfach bei uns anfragen! Auch für hochfrequente Twitter-Sammler (#em2016 !!) und für komplexe Facebook-Sammler gibt es bei uns praktische Unterstützung.
  
@@ -17,6 +17,7 @@ Neueste oben...
 - **Heartbeat:** Die Clientzählung wurde auf eine eigene Lösung umgestellt, die Zuverlässigkeit der Reports wurde verbessert. 
 - **Github-Handbuch:** Das FlypSite-Handbuch wird nach der Umstellung auf das Github-Wiki ständig verbessert und erweitert.
 - **Bugfixes:** Kleinere Bugfixes, die hier keine besondere Erwähnung finden
+- **#qa:** 
 
 #### 2.3 (2015-10-14) Responsive Tiles, HTTPS vor der Tür
 
