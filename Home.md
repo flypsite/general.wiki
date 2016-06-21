@@ -1,7 +1,7 @@
 Welcome to the FlypSite wiki!
 
 ## Aktuelle Infos ##
-* Informationen zum FlypSite-Release vom 04.08. und zu den vorangehenden Releases in den [Release-Notes](Release-Notes)
+* Die [Release-Notes](Release-Notes) sind aktualisiert!
 * [Bildauslieferung über HTTPS](Cloudfront-Auslieferung) seit 21.05.2015
 
 ## FlypSite Tipps & Tricks ##
