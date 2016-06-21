@@ -14,8 +14,8 @@ Neueste oben...
 - **Zählpixel:**: feinere Steuerung, wann welches Zählpixel abgerufen werden soll
 - **Im Publisher** können Style, Layout und Größe einer Nachricht nun über Aufklapper verändert werden. Wir finden: Très chic! 
 - **Sharing-Funktionen erweitert:** Pinterest-Sharing ist jetzt in der "Menüleiste" der Clients verfügbar.
-- **Heartbeat:** Die Clientzählung wurde umgestellt, für die Kunden hat dies keine Auswirkungen. 
-- **Github Handbuch** Das FlypSite Handbuch wird nach der Umstellung auf das Github-Wiki ständig verbessert und erweitert.
+- **Heartbeat:** Die Clientzählung wurde auf eine eigene Lösung umgestellt, die Zuverlässigkeit der Reports wurde verbessert. 
+- **Github-Handbuch:** Das FlypSite-Handbuch wird nach der Umstellung auf das Github-Wiki ständig verbessert und erweitert.
 - **Bugfixes:** Kleinere Bugfixes, die hier keine besondere Erwähnung finden
 
 #### 2.3 (2015-10-14) Responsive Tiles, HTTPS vor der Tür
