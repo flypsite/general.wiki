@@ -1,8 +1,10 @@
 Neueste oben...
-### 2.4.2 (2016-06) Instagram, Datenschutz, ...
+### 2.4.2 (2016-06) Instagram, Datenschutz, Slack, Scribble...
 
 - **Neue Instagram-API:** Zum 1. Juni stellte Instagram auf neue Autorisierungsmechanismen und ein neues Rechtesystem um. Der FlypSite-Sammler wurde reviewed und freigeschaltet.
 - **Aktualisierte Datenschutzerklärung:** [Die FlypSite-Datenschutzerklärung](Datenverarbeitung-und-Datenschutz) wurde auf aktuellen Stand gebracht und um eine Erklärung für die Browser-Extensions erweitert.
+- **Neue Kollektoren:** Wer möchte, kann nun auch Slack-Nachrichten einsammeln und ScribbleLive-API-Anfragen machen! Die Kollektoren werden auf Wunsch von 4=1 bereitgestellt, einfach bei uns anfragen! Auch für hochfrequente Twitter-Sammler (#em2016 !!) und für komplexe Facebook-Sammler gibt es bei uns praktische Unterstützung.
+ 
 
 ### 2.4 (2016-04) HTTPS, Delfine, Logo, Homepage-Modul
 
