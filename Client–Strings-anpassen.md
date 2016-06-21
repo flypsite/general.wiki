@@ -2,9 +2,9 @@ In den FlypSite-Standard-Clients gibt es eine Reihe von Strings, die sprachspezi
 
 Öffnen Sie auf der Clients-Seite die HTML-Injection für den gewünschten Client und fügen Sie einen Script-Tag ein:
 
-	&lt;script>
+	<script>
 	// hierher das Script
-	&lt;/script>
+	</script>
 
 ### Englisch ###
 
