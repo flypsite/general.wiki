@@ -17,7 +17,7 @@ Folgende Zeilen einfügen:
 	ThirdScreenConfig.DEFAULT_CHAT_SUBMIT_TEXT = "send";
 	ThirdScreenConfig.NO_COMMENTS_MESSAGE      = "<div><p>No comments yet.<br />Be the first to comment this message.</p></div>";
 
-### Deutsch, Du ###
+### Deutsch, "Du" ###
 
 Folgende Zeilen einfügen:
 
