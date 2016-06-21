@@ -1,0 +1,28 @@
+In den FlypSite-Standard-Clients gibt es eine Reihe von Strings, die sprachspezifisch sind. Wenn Sie also eine englischsprachige FlypSite machen wollen, oder auch nur von der Standard-"Sie"-Ansprache auf "Du" umschalten wollen, können Sie den Client umkonfigurieren.
+
+Öffnen Sie auf der Clients-Seite die HTML-Injection für den gewünschten Client und fügen Sie einen Script-Tag ein:
+    <script>
+      // hierher das Script
+    </script>
+
+### Englisch ###
+
+Folgende Zeilen einfügen:
+
+	ThirdScreenConfig.DEFAULT_CHAT_TEXT        = "Your Comment";
+	ThirdScreenConfig.CHAT_USERNAME_TEXT       = "Your name:";
+	ThirdScreenConfig.MESSAGE_SENT_COMPLETE    = "Thank you";
+	ThirdScreenConfig.DEFAULT_CHAT_HEADLINE    = "Join the discussion";
+	ThirdScreenConfig.DEFAULT_CHAT_SUBMIT_TEXT = "send";
+	ThirdScreenConfig.NO_COMMENTS_MESSAGE      = "<div><p>No comments yet.<br />Be the first to comment this message.</p></div>";
+
+### Deutsch, Du ###
+
+Folgende Zeilen einfügen:
+
+	ThirdScreenConfig.DEFAULT_CHAT_TEXT        = "Dein Kommentar";
+	ThirdScreenConfig.CHAT_USERNAME_TEXT       = "Bitte gib Deinen Chatnamen an:";
+	ThirdScreenConfig.MESSAGE_SENT_COMPLETE    = "Danke, Dein Beitrag wird gleich freigeschaltet";
+	ThirdScreenConfig.DEFAULT_CHAT_HEADLINE    = "Diskutiere mit";
+	ThirdScreenConfig.DEFAULT_CHAT_SUBMIT_TEXT = "senden";
+	ThirdScreenConfig.NO_COMMENTS_MESSAGE      = "<div><p>Es liegen noch keine Kommentare vor.<br />Sei der Erste, der diese Nachricht kommentiert...</p></div>";
