@@ -35,3 +35,16 @@ Folgende Zeilen einfügen:
 	ThirdScreenConfig.DEFAULT_CHAT_HEADLINE    = "Diskutieren Sie mit";
 	ThirdScreenConfig.DEFAULT_CHAT_SUBMIT_TEXT = "senden";
 	ThirdScreenConfig.NO_COMMENTS_MESSAGE      = "<div><p>Es liegen noch keine Kommentare vor.<br />Seien Sie der Erste, der diese Nachricht kommentiert...</p></div>";
+
+### Servicenamen ###
+
+Servicenamen werden in FlypSite gemeinhin klein geschrieben (twitter, facebook, etc.). Wenn Sie das ändern wollen, können Sie die Einträge in der Service-map überschreiben:
+
+	SVCMAP = {
+		twitter: "Twitter",
+		facebook: "Facebook",
+		chat: "Kommentar",
+		comment: "Kommentar",
+		google: "Google",
+		instagram: "Instagram"
+	};
