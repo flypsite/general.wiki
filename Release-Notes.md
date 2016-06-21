@@ -5,7 +5,7 @@ Neueste oben...
 - **HTTPS:** Die Ausspielung wurde umgestellt, neue und alte FlypSites sind nun über https:// erreichbar. Die Links im Backend wurden dementsprechend angepasst.
 - **Die Delfine sind da!** Das FlypSite-Logo hat sich geändert: Sagt Hallo zu diesem kleinen, türkisen Delphin! 
 - **Der Flypsite Teaser** hat ein Facelift erhalten: Mehr via URL-Parameter steuerbare Optionen, feinere Steuerung wann welches Zählpixel abgerufen werden soll, neuer Überblendmodus für Bilder.
-- **Im Publisher** können Style, Layout und Größe einer Nachricht nun über Aufklapper eingestellt werden. Wir finden: Très chic! 
+- **Im Publisher** können Style, Layout und Größe einer Nachricht nun über Aufklapper verändert werden. Wir finden: Très chic! 
 - **Pinterest** kann nun gesammelt werden und hat ein schickes Icon.
 - **Heartbeat:** Die Clientzählung wurde umgestellt, für die Kunden hat dies keine Auswirkungen. 
 - **Github Handbuch** Das FlypSite Handbuch wird nach der Umstellung auf das Github-Wiki ständig verbessert und erweitert.
