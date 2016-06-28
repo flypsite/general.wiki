@@ -3,7 +3,7 @@ Im Juni 2016 hat sich die Rechteabfrage bei Instagram verändert. Um weiter Inst
 So geht das:
 
 - Mit dem Account, der verwendet werden soll, im Browser bei www.instagram.com anmelden.
-- Auf das Mnnchen / „Profil bearbeiten“ klicken.
+- Auf das Männchen / „Profil bearbeiten“ klicken.
 - Im Overlay auf „Autorisierte Anwendungen“ klicken.
 - Den FlypSite-Eintrag suchen und „Zugriff widerrufen“ klicken.
 
