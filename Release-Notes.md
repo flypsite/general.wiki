@@ -7,6 +7,7 @@ Neueste oben...
 - Die **Strings** in den Clients können nun modifiziert/übersetzt werden: [Doku](Client-Strings-anpassen).
 - **Questions&Answers:** Neue Funktion und [Doku](Nachrichten-mit-Sublisten).
 - Im Listenclient Nachrichten **festpinnen**: Es gibt eine neue Liste "Pinned Content", die über der redaktionellen Ausgangsliste angezeigt wird – und zum Festpinnen über der sozialen Ausgangsliste ist die Liste "Chateingabe" geeignet. Gleich ausprobieren!
+- Zum Abspielen von youtube-Videos wird nun der "No-Cookie-Player" genutzt (vgl. (hier[http://www.heise.de/ct/ausgabe/2016-1-YouTube-Videos-datenschutzkonform-einbetten-3046316.html#p_12]
 
  
 
