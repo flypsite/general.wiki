@@ -3,6 +3,7 @@ Welcome to the FlypSite wiki!
 ## Aktuelle Infos ##
 * Die [Release-Notes](Release-Notes) sind aktualisiert!
 * [Bildauslieferung über HTTPS](Cloudfront-Auslieferung) seit 21.05.2015
+* [Das Media-Objekt](media) defined
 
 ## FlypSite Tipps & Tricks ##
 
