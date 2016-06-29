@@ -6,6 +6,7 @@ Neueste oben...
 - **Neue Kollektoren:** Wer möchte, kann nun auch Slack-Nachrichten einsammeln und ScribbleLive-API-Anfragen machen! Die Kollektoren werden auf Wunsch von 4=1 bereitgestellt, einfach bei uns anfragen! Auch für hochfrequente Twitter-Sammler (#em2016 !!) und für komplexe Facebook-Sammler gibt es bei uns praktische Unterstützung.
 - Die **Strings** in den Clients können nun modifiziert/übersetzt werden: [Doku](Client-Strings-anpassen).
 - **Questions&Answers:** Neue Funktion und [Doku](Nachrichten-mit-Sublisten).
+- Im Listenclient Nachrichten **festpinnen**: Es gibt eine neue Liste "Pinned Content", die über der redaktionellen Ausgangsliste angezeigt wird – und zum Festpinnen über der sozialen Ausgangsliste ist die Liste "Chateingabe" geeignet. Gleich ausprobieren!
 
  
 
