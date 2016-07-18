@@ -1,10 +1,11 @@
-### URLs ###
+### URLs im Media-Objekt ###
 
-* media.av.url : enthält das direkt im `<video>`/`<audio>`-Tag oder im Nicht-Web-Kontext abspielbare Medium (z.B. eine mp4-URL)
-* media.av.playerurl : enthält den vom Service bereitgestellten embeddable Player
+* `media.av.url` : enthält das direkt im `<video>`/`<audio>`-Tag oder im Nicht-Web-Kontext abspielbare Medium (z.B. eine mp4-URL)
+* `media.av.playerurl` : enthält den vom Service bereitgestellten embeddable Player
 * media.image.url: enthält das direkt im `<img>`-Tag oder im Nicht-Web-Kontext anzeigbare Bild (z.B. eine JPEG-URL)
-* media.source : URL zur Quelle des Media-Objekts (z.B. youtube-Seite)
-* media.key : servicespezifischer Key des Mediums (z.B. youtube-Key), kann z.B. clientseitig als Fallback für die Generierung von Abspiel-URLs genutzt werden
+* `media.source` : URL zur Quelle des Media-Objekts (z.B. youtube-Seite)
+* `media.key` : servicespezifischer Key des Mediums (z.B. youtube-Key), kann z.B. clientseitig als Fallback für die Generierung von Abspiel-URLs genutzt werden
+* `media.url`, `media.poster`: obsolete
 
 ### Als nicht definiert gelten: ###
 
@@ -17,7 +18,7 @@ Die FlypSite-API und -JSON-Auslieferung SOLLEN für alle folgenden Felder nutzba
 * media.image.center: {x:0, y:0}
 * media.image.detail: {x:0, y:0, width:0, height:0}
 
-### über API V2 sind abrufbar: ###
+### Über API V2 sind abrufbar: ###
 https://flyphq.com/v2 – genutzt vom FlypCaster.
 
 	message.media
@@ -49,7 +50,7 @@ https://flyphq.com/v2 – genutzt vom FlypCaster.
 			height
 			duration
 
-### über API V1 sind abrufbar: ###
+### Über API V1 sind abrufbar: ###
 https://flyphq.com/v2 – Kundenanbindungen 2015ff.
 
 	message.media
