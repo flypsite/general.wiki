@@ -81,6 +81,11 @@ Entfernen (obsolete):
 * media.url
 * media.data
 
+**Achtung**, API V1 spielt media.poster und media.url aus. Diese Felder sind neu zu mappen:
+
+* (API V1) media.poster : (Java) media.image.url
+* (API V1) media.url    : (Java) media.image.url oder media.av.url, je nach media.type
+
 Datentyp ändern:
 
 * av_duration ==> double
