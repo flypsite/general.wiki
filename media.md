@@ -95,7 +95,7 @@ Die Ausspielung erfolgt analog zu API V2; zusätzlich enthält das JSON-Playout:
 
 ### TODO: nötige Änderungen in Datenbank, Java-Objekten und JSON-Playout ###
 
-**Entfernen (obsolete): **
+**Entfernen (obsolete):**
 
 * media.ext
 * media.poster
