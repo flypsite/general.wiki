@@ -9,7 +9,7 @@ Die folgenden Ausführungen legen fest, wie bestimmte Properties des Media-Objek
 * media.image.url: enthält das direkt im `<img>`-Tag oder im Nicht-Web-Kontext anzeigbare Bild (z.B. eine JPEG-URL)
 * `media.source` : URL zur Quelle des Media-Objekts (z.B. youtube-Seite)
 * `media.key` : servicespezifischer Key des Mediums (z.B. youtube-Key), kann z.B. clientseitig als Fallback für die Generierung von Abspiel-URLs genutzt werden
-* `media.url`, `media.poster`: ***obsolete***
+* `media.url`, `media.poster`: ***obsolete***, aber in API V1 noch verfügbar
 
 Clients SOLLEN einen Fallback-Mechanismus implementieren. Für einen HTML-Client könnte dies z.B. so aussehen:
 
