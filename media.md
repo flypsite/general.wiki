@@ -7,10 +7,10 @@
 
 ### Als nicht definiert gelten: ###
 
-media.av.width/.height: 0,0
-media.image.width/.height: 0,0
-media.image.center.x/.y: 0,0
-media.image.detail.x/.y/.width/.height: 0,0,0,0
+* media.av.width/.height: 0,0
+* media.image.width/.height: 0,0
+* media.image.center.x/.y: 0,0
+* media.image.detail.x/.y/.width/.height: 0,0,0,0
 
 ### über API V2 sind abrufbar: ###
 
