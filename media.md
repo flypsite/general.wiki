@@ -23,8 +23,10 @@ https://flyphq.com/v2 – genutzt vom FlypCaster. Zukünftige Kundenanbindungen.
 
 	message.media
 		id
-		type
-		service
+		type        image, video, poll, binary
+		service     download, facebook, flickr, flyp, flyphq, http, 
+                            instagram, opengraph, owly, sophorandr, sophorats, 
+                            tsvideo, twitpic, twitter, vimeo, vine, youtube
 		key
 		source
 		image
@@ -69,22 +71,25 @@ https://flyphq.com/v2 – Kundenanbindungen 2015ff.
 	     height
 	   poster
 
-### nötige Datenbank-Änderungen ###
+### nötige Änderungen in Datenbank, Java-Objekten und JSON-Playout ###
 
-Entfernen: 
+Entfernen (obsolete): 
 
 * media.ext
 * media.poster
 * media.url
 * media.data
 
-Datentypen:
+Datentyp ändern:
 
 * av_duration ==> double
 
-Bedeutung:
+JSON-Playout, Datenfelder nicht ausspielen. Mit diesen Änderungen entspricht das Media in der JSON-Ausspielung dann dem aktuellen Stand der API V2:
 
-* av_duration (in Sekunden)
-* av_in (in Sekunden)
-* av_out (in Sekunden)
-* av_volume (0-100)
+* media.av.controls
+* media.av.volume
+* media.av.loop
+* media.av.in
+* media.av.out
+* media.av.autoplay
+* media.image.notfound
