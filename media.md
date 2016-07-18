@@ -90,7 +90,7 @@ Entfernen (obsolete):
 
 **Achtung**, API V1 spielt media.poster und media.url aus. Diese Felder sind neu zu mappen:
 
-* (API V1) media.poster : (Java) media.image.url
+* (API V1) media.poster : (Java) wenn media.type = video: media.image.url, sonst nicht definiert
 * (API V1) media.url    : (Java) media.image.url oder media.av.url, je nach media.type
 
 Datentyp ändern:
