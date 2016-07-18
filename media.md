@@ -110,7 +110,9 @@ Datentyp ändern:
 
 * av_duration ==> double
 
-JSON-Playout, Datenfelder nicht ausspielen. Mit diesen Änderungen entspricht das Media in der JSON-Ausspielung dann dem aktuellen Stand der API V2:
+JSON-Playout, Datenfelder nicht ausspielen. 
+
+Diese Datenfelder werden noch nicht sinnvoll gefüllt. Mit diesen Änderungen entspricht das Media in der JSON-Ausspielung dann dem aktuellen Stand der API V2:
 
 * media.av.controls
 * media.av.volume
