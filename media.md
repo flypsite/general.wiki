@@ -1,18 +1,18 @@
-=== Player-URLs ===
+### Player-URLs ###
 
 * media.av.url : enthält das direkt im <video>/<audio>-Tag oder im Nicht-Web-Kontext abspielbare Medium (z.B. eine mp4-URL)
 * media.av.playerurl : enthält den vom Service bereitgestellten embeddable Player
 * media.source : URL zur Quelle des Media-Objekts (z.B. youtube-Seite)
 * media.key : servicespezifischer Key des Mediums (z.B. youtube-Key), kann z.B. clientseitig als Fallback für die Generierung von Abspiel-URLs genutzt werden
 
-=== Als nicht definiert gelten: ===
+### Als nicht definiert gelten: ###
 
 media.av.width/.height: 0,0
 media.image.width/.height: 0,0
 media.image.center.x/.y: 0,0
 media.image.detail.x/.y/.width/.height: 0,0,0,0
 
-=== über API V2 sind abrufbar: ===
+### über API V2 sind abrufbar: ###
 
 	message.media
 		id
@@ -43,7 +43,7 @@ media.image.detail.x/.y/.width/.height: 0,0,0,0
 			height
 			duration
 
-=== über API V1 sind abrufbar: ===
+### über API V1 sind abrufbar: ###
 
 	message.media
 	   id
@@ -61,7 +61,7 @@ media.image.detail.x/.y/.width/.height: 0,0,0,0
 	     height
 	   poster
 
-=== nötige Datenbank-Änderungen ===
+### nötige Datenbank-Änderungen ###
 
 Entfernen: 
 
@@ -80,5 +80,3 @@ Bedeutung:
 * av_in (in Sekunden)
 * av_out (in Sekunden)
 * av_volume (0-100)
-
-
