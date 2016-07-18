@@ -1,5 +1,7 @@
 ### URLs im Media-Objekt ###
 
+Die folgenden Ausführungen legen fest, wie bestimmte Properties des Media-Objekts in FlypSite genutzt werden sollen. 
+
 * `media.av.url` : enthält das direkt im `<video>`/`<audio>`-Tag oder im Nicht-Web-Kontext abspielbare Medium (z.B. eine mp4-URL)
 * `media.av.playerurl` : enthält den vom Service bereitgestellten embeddable Player
 * media.image.url: enthält das direkt im `<img>`-Tag oder im Nicht-Web-Kontext anzeigbare Bild (z.B. eine JPEG-URL)
@@ -81,12 +83,15 @@ https://flyphq.com/v2 – Kundenanbindungen 2015ff.
 	     height
 	   poster
 
-### zusätzlich im JSON-Playout: ###
+### JSON-Playout: ###
+https://flypsite.appspot.com/v1/.../initial.json – Webclients
+
+Die Ausspielung erfolgt analog zu API V2; zusätzlich enthält das JSON-Playout:
 
     media
         data    für Poll
 
-### nötige Änderungen in Datenbank, Java-Objekten und JSON-Playout ###
+### TODO: nötige Änderungen in Datenbank, Java-Objekten und JSON-Playout ###
 
 Entfernen (obsolete): 
 
