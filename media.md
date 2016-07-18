@@ -33,7 +33,7 @@ Die FlypSite-API und -JSON-Auslieferung SOLLEN für alle folgenden Felder nutzba
 Sowohl `media` als auch `media.av`, `media.image` und `media.page` können undefiniert sein. Clients SOLLEN damit angemessen umgehen können.
 
 ### Über API V2 sind abrufbar: ###
-https://flyphq.com/v2 – genutzt vom FlypCaster. Zukünftige Kundenanbindungen.
+https://flyphq.com/v2/ – genutzt vom FlypCaster. Zukünftige Kundenanbindungen.
 
 	message.media
 		id
@@ -67,7 +67,7 @@ https://flyphq.com/v2 – genutzt vom FlypCaster. Zukünftige Kundenanbindungen.
 			duration
 
 ### Über API V1 sind abrufbar: ###
-https://flyphq.com/v1 – Kundenanbindungen 2014ff.
+https://flyphq.com/v1/ – Kundenanbindungen 2014ff.
 
 	message.media
 	   id
