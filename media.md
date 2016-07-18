@@ -19,7 +19,7 @@ Die FlypSite-API und -JSON-Auslieferung SOLLEN für alle folgenden Felder nutzba
 * media.image.detail: {x:0, y:0, width:0, height:0}
 
 ### Über API V2 sind abrufbar: ###
-https://flyphq.com/v2 – genutzt vom FlypCaster.
+https://flyphq.com/v2 – genutzt vom FlypCaster. Zukünftige Kundenanbindungen.
 
 	message.media
 		id
