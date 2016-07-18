@@ -67,7 +67,7 @@ https://flyphq.com/v2 – genutzt vom FlypCaster. Zukünftige Kundenanbindungen.
 			duration
 
 ### Über API V1 sind abrufbar: ###
-https://flyphq.com/v2 – Kundenanbindungen 2014ff.
+https://flyphq.com/v1 – Kundenanbindungen 2014ff.
 
 	message.media
 	   id
