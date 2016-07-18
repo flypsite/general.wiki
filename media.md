@@ -30,7 +30,7 @@ Die FlypSite-API und -JSON-Auslieferung SOLLEN für alle folgenden Felder nutzba
 * media.image.center: {x:0, y:0}
 * media.image.detail: {x:0, y:0, width:0, height:0}
 
-Sowohl media als auch media.av, media.image und media.page können undefiniert sein. Clients SOLLEN damit angemessen umgehen können.
+Sowohl `media` als auch `media.av`, `media.image` und `media.page` können undefiniert sein. Clients SOLLEN damit angemessen umgehen können.
 
 ### Über API V2 sind abrufbar: ###
 https://flyphq.com/v2 – genutzt vom FlypCaster. Zukünftige Kundenanbindungen.
@@ -61,7 +61,7 @@ https://flyphq.com/v2 – genutzt vom FlypCaster. Zukünftige Kundenanbindungen.
 			meta
 		av
 			url
-			player (playerurl im Java-Objekt)
+			playerurl
 			width
 			height
 			duration
@@ -100,6 +100,10 @@ Die Ausspielung erfolgt analog zu API V2; zusätzlich enthält das JSON-Playout:
 * media.ext
 * media.poster
 * media.url
+
+**Umbenennen:**
+
+* (API V2) media.av.player > media.av.playerurl
 
 **Achtung**, API V1 spielt media.poster und media.url aus. Diese Felder sind neu zu mappen:
 
