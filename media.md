@@ -13,6 +13,7 @@ Die FlypSite-API und -JSON-Auslieferung SOLLEN für alle folgenden Felder nutzba
 
 * media.av.width: 0
 * media.av.height: 0
+* media.av.duration : 0
 * media.image.width: 0
 * media.image.height: 0
 * media.image.center: {x:0, y:0}
