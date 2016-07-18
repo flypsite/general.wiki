@@ -100,6 +100,8 @@ Die Ausspielung erfolgt analog zu API V2; zusätzlich enthält das JSON-Playout:
 * media.ext
 * media.poster
 * media.url
+* (API V2) media.title
+* (API V2) media.description
 
 **Umbenennen:**
 
