@@ -1,6 +1,6 @@
 ### Player-URLs ###
 
-* media.av.url : enthält das direkt im <video>/<audio>-Tag oder im Nicht-Web-Kontext abspielbare Medium (z.B. eine mp4-URL)
+* media.av.url : enthält das direkt im `<video>`/`<audio>`-Tag oder im Nicht-Web-Kontext abspielbare Medium (z.B. eine mp4-URL)
 * media.av.playerurl : enthält den vom Service bereitgestellten embeddable Player
 * media.source : URL zur Quelle des Media-Objekts (z.B. youtube-Seite)
 * media.key : servicespezifischer Key des Mediums (z.B. youtube-Key), kann z.B. clientseitig als Fallback für die Generierung von Abspiel-URLs genutzt werden
