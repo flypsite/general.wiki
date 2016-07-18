@@ -1,6 +1,8 @@
-### URLs im Media-Objekt ###
+# media #
 
 Die folgenden Ausführungen legen fest, wie bestimmte Properties des Media-Objekts in FlypSite genutzt werden sollen. 
+
+### URLs im Media-Objekt ###
 
 * `media.av.url` : enthält das direkt im `<video>`/`<audio>`-Tag oder im Nicht-Web-Kontext abspielbare Medium (z.B. eine mp4-URL)
 * `media.av.playerurl` : enthält den vom Service bereitgestellten embeddable Player
