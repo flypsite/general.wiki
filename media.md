@@ -95,7 +95,7 @@ Die Ausspielung erfolgt analog zu API V2; zusätzlich enthält das JSON-Playout:
 
 ### TODO: nötige Änderungen in Datenbank, Java-Objekten und JSON-Playout ###
 
-Entfernen (obsolete): 
+**Entfernen (obsolete): **
 
 * media.ext
 * media.poster
@@ -106,11 +106,11 @@ Entfernen (obsolete):
 * (API V1) media.poster : (Java) wenn media.type = video: media.image.url, sonst nicht definiert
 * (API V1) media.url    : (Java) media.image.url oder media.av.url, je nach media.type
 
-Datentyp ändern:
+**Datentyp ändern:**
 
 * av_duration ==> double
 
-JSON-Playout, Datenfelder nicht ausspielen. 
+**JSON-Playout, Datenfelder nicht ausspielen.**
 
 Diese Datenfelder werden noch nicht sinnvoll gefüllt. Mit diesen Änderungen entspricht das Media in der JSON-Ausspielung dann dem aktuellen Stand der API V2:
 
