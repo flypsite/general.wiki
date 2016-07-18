@@ -26,6 +26,8 @@ Die FlypSite-API und -JSON-Auslieferung SOLLEN für alle folgenden Felder nutzba
 * media.image.center: {x:0, y:0}
 * media.image.detail: {x:0, y:0, width:0, height:0}
 
+Sowohl media als auch media.av, media.image und media.page können undefiniert sein. Clients SOLLEN damit angemessen umgehen können.
+
 ### Über API V2 sind abrufbar: ###
 https://flyphq.com/v2 – genutzt vom FlypCaster. Zukünftige Kundenanbindungen.
 
@@ -79,6 +81,11 @@ https://flyphq.com/v2 – Kundenanbindungen 2015ff.
 	     height
 	   poster
 
+### zusätzlich im JSON-Playout: ###
+
+    media
+        data    für Poll
+
 ### nötige Änderungen in Datenbank, Java-Objekten und JSON-Playout ###
 
 Entfernen (obsolete): 
@@ -86,7 +93,6 @@ Entfernen (obsolete):
 * media.ext
 * media.poster
 * media.url
-* media.data
 
 **Achtung**, API V1 spielt media.poster und media.url aus. Diese Felder sind neu zu mappen:
 
