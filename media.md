@@ -7,6 +7,13 @@
 * `media.key` : servicespezifischer Key des Mediums (z.B. youtube-Key), kann z.B. clientseitig als Fallback für die Generierung von Abspiel-URLs genutzt werden
 * `media.url`, `media.poster`: ***obsolete***
 
+Clients SOLLEN einen Fallback-Mechanismus implementieren. Für einen HTML-Client könnte dies z.B. so aussehen:
+
+    media.av.playerurl > 
+        media.key, um Player-URL im Client zu generieren > 
+            media.av.url für video-Tag nutzen >
+                media.source für Link auf Originalseite nutzen
+
 ### Als nicht definiert gelten: ###
 
 Die FlypSite-API und -JSON-Auslieferung SOLLEN für alle folgenden Felder nutzbare Werte ausliefern. Clients SOLLEN aber dennoch folgende Werte als "nicht definiert" interpretieren, falls sie in der Auslieferung vorkommen:
