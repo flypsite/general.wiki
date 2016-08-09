@@ -3,7 +3,7 @@ Neueste oben...
 
 - Instagram-Nachtien werden nun mit Instagram verlinkt
 - Der Drag & Drop Editor funktioniert nun auch auf Touch-Devices
-- Skalierte / gecroppte Banner werden beim Sklaieren der Seite nun richtig mitskaliert 
+- Skalierte / gecroppte Banner werden beim Skalieren der Seite nun richtig mitskaliert 
 
 ### 2.4.2 (2016-06) Instagram, Datenschutz, Slack, Scribble...
 
