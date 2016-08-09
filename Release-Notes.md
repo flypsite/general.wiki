@@ -1,5 +1,5 @@
 Neueste oben...
-### 2.4.5 (2016-08) Instagram, Drag & Drop, Banner
+### 2.4.5 (2016-08) Instagram, Drag & Drop, Banner, Video, Bildskalierung
 
 - Instagram-Nachtien werden nun mit Instagram verlinkt
 - Der Drag & Drop Editor funktioniert nun auch auf Touch-Devices
