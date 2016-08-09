@@ -8,6 +8,15 @@ Neueste oben...
 - NaN Problem beim Nachladen gefixt
 - Pollzeit angepasst
 - Bildskalierung im Teaserlayout gefixt
+- Nun mögliche Videoformate: 
+    youtube
+    vimeo
+    twitter
+    facebook
+    instagram
+    raw mp4 URLs
+    vine
+    periscope
 
 ### 2.4.2 (2016-06) Instagram, Datenschutz, Slack, Scribble...
 
