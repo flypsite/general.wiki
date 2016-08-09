@@ -9,7 +9,7 @@ Neueste oben...
 - Pollzeit angepasst
 - Bildskalierung im Teaserlayout gefixt
 - Nun mögliche Videoformate: youtube, vimeo, twitter, facebook, instagram, raw mp4 URLs, vine, periscope
-- FlypCaster kann ebenfalls oben angegebene Formate abzüglich vine und periscope.
+- FlypCaster kann ebenfalls oben angegebene Formate abzüglich vine und periscope ausspielen.
 
 ### 2.4.2 (2016-06) Instagram, Datenschutz, Slack, Scribble...
 
