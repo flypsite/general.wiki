@@ -10,10 +10,10 @@ zum Beispiel: https://live.flyp.tv/meisenbach-verlag/dasspielzeug/teaser.html
 Grundlegende Einstellungen können Sie nun über das Anhängen von URL-Parametern vornehmen:
 
     pollinterval: Neuladen der Ausspielung alle x Millisekunden (default: 120000)
-    interval: Slide-Umschaltung alle x Millisekunden (default: 3000)
+    interval:     Slide-Umschaltung alle x Millisekunden (default: 3000)
     displayitems: x Nachrichten werden dargestellt (default: 20)
-    stream: interner Name des anzurufenden öffentlichen Streams 
-           (default: out1 beim Listenclient, content beim Classicclient)
+    stream:       interner Name des anzurufenden öffentlichen Streams 
+                  (default: out1 beim Listenclient, content beim Classicclient)
 
 Beispiel:
 https://live.flyp.tv/meisenbach-verlag/dasspielzeug/teaser.html?interval=1000&displayitems=10
