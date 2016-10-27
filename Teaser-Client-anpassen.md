@@ -3,11 +3,9 @@
 Öffnen Sie den FlypSite-Teaser-Client mit Klick auf den Link im Dashboard oder auf der Clients-Seite im FlypSite-Backend.
 Die URL lautet:
 
-    https://live.flyp.tv/{{IhrOwner}}/{{IhrEvent}}/teaser.html ,
+    https://live.flyp.tv/{{IhrOwner}}/{{IhrEvent}}/teaser.html
 
-zum Beispiel:
-
-    https://live.flyp.tv/meisenbach-verlag/dasspielzeug/teaser.html
+zum Beispiel: https://live.flyp.tv/meisenbach-verlag/dasspielzeug/teaser.html
 
 Grundlegende Einstellungen können Sie nun über das Anhängen von URL-Parametern vornehmen:
 
