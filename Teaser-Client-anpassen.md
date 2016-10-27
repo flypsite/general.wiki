@@ -16,8 +16,9 @@ Grundlegende Einstellungen können Sie nun über das Anhängen von URL-Parameter
                   (default: out1 beim Listenclient, content beim Classicclient)
 
 Beispiele:
-https://live.flyp.tv/meisenbach-verlag/dasspielzeug/teaser.html?interval=1000&displayitems=10
-https://live.flyp.tv/meisenbach-verlag/dasspielzeug/teaser.html?interval=5000&stream=out2
+
+* https://live.flyp.tv/meisenbach-verlag/dasspielzeug/teaser.html?interval=1000&displayitems=10
+* https://live.flyp.tv/meisenbach-verlag/dasspielzeug/teaser.html?interval=5000&stream=out2
 
 # FlypSite-Teaser-Client über HTML-Injection anpassen
 
