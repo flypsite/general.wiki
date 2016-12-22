@@ -13,6 +13,7 @@ Welcome to the FlypSite wiki!
 * Der einfachste Weg eine Slideshow zu erstellen? »» einfach eine Mail mit mehreren Bildern an die Event-Mailadresse schicken!
 * Die FlypSite sagt "Sie", Du willst Deine User aber duzen? [»» So](Client–Strings-anpassen) geht's!
 * Den „Teaser-Client“ anpassen: [»» so](Teaser-Client-anpassen) geht's!
+* In wenigen Schritten zum eigenen FlypSite-Client! Unsere Kurzdoku [»» erklärt's](http://developer.flyp.tv/vienna.html)
 
 ## Milestones in work ##
 
