@@ -1,4 +1,4 @@
-##Filter und Weiterleitungen im "Plumber"##
+## Filter und Weiterleitungen im "Plumber" ##
 
 Im "Plumber" genannten Tool (erreichbar im Hauptmenü für alle "Experten", für normale Autoren nicht sichtbar) können Sie selbst Klempner spielen: Verbinden Sie Quellen und Listen und routen Sie so automatisch die Nachrichten; filtern Sie nach verschiedenen Kriterien; oder legen Sie eine eigene `Engine` an, in der Sie FlypSite-Nachrichten auf mehrere Ausgänge routen können.
 
