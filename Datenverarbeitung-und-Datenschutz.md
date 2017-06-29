@@ -34,7 +34,7 @@ Die hier eingesammelten Daten werden von Usern in den Angeboten von Drittanbiete
   * Twitter: 
     * <a href="https://twitter.com/privacy" target="_blank">Datenschutz</a>
     * <a href="https://about.twitter.com/de/press/brand-assets" target="_blank">Anzeigen von Tweets und anderen Twitter Inhalten</a>
-    * <a href="https://support.twitter.com/articles/318867-richtlinien-fur-die-verwendung-von-tweets-in-broadcasts" target="_blank">Richtlinien für die Verwendung von Tweets in Broadcasts</a>
+    * <a xhref="https://support.twitter.com/articles/318867-richtlinien-fur-die-verwendung-von-tweets-in-broadcasts" target="_blank">Richtlinien für die Verwendung von Tweets in TV-Broadcasts (leider nicht mehr verfügbar)</a>
   * Facebook: 
     * <a href="https://de-de.facebook.com/about/privacy/" target="_blank">Datenschutz</a>
     * <a href="http://de-de.facebook.com/terms.php?locale=DE" target="_blank">Teilen deiner Inhalte und Informationen</a>
@@ -49,7 +49,7 @@ Die hier eingesammelten Daten werden von Usern in den Angeboten von Drittanbiete
     * <a href="https://vine.co/logo" target="_blank">Displaying Vine videos</a>
   * Slack
     * <a href="https://slack.com/privacy-policy">Datenschutz</a>
-    * <a href="https://slack.com/terms-of-service">Terms of Service</a>
+    * <a href="https://slack.com/terms-of-service/api">API Terms of Service</a>
   * Scribble Live
     * <a href="http://www.scribblelive.com/legal/">Acceptable Use / Privacy / Terms of Service</a>
 
