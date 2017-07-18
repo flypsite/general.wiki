@@ -1,7 +1,16 @@
 Neueste oben...
+
+### 2.5. - 2.5.5 (2017-07)
+
+- Eventtyp "Classic extended" bietet neue Kachelclients für Web und Signage-Displays (3x1, 3x2, 4x2)
+- FlypBox is here: FlypSite im Intranet mit internen Quellen betreiben!
+- CSS-Styleswitch auf der Clients-Seite: 15 neue Optiken für Ihre Clients, von "Hamburger Jung" bis "Kämpferisch Rot"
+- "Hidden Treasures": Was man wo konfigurieren kann: https://docs.google.com/document/d/1niBKY9xldHJJIjMoDzkX2QOyd_LXiHgWPgWpaCOU2wE/
+- Neuer Videoplayer für Facebook-Videos: Zeigt nun auch wieder eine Player-GUI an.
+
 ### 2.4.5 (2016-08) Instagram, Drag & Drop, Banner, Video, Bildskalierung
 
-- Instagram-Nachtien werden nun mit Instagram verlinkt
+- Instagram-Nachrichten werden nun mit Instagram verlinkt
 - Der Drag & Drop Editor funktioniert nun auch auf Touch-Devices
 - Skalierte / gecroppte Banner werden beim Skalieren der Seite nun richtig mitskaliert 
 - #scrollToTopBtn richtig platziert
