@@ -6,6 +6,7 @@ Neueste oben...
 - FlypBox is here: FlypSite im Intranet mit internen Quellen betreiben!
 - CSS-Styleswitch auf der Clients-Seite: 15 frische Optiken für Ihre Clients, von "Hamburger Jung" bis "Kämpferisch Rot".
 - Neuer Videoplayer für Facebook-Videos: Nach Facebook-seitiger Änderung des Embeddable Video Players zeigen wir nun einen anderen Player an, bei dem Play-Button und -Branding funktionieren.
+- Facebook-Caroussels (eine Werbeform) werden nun als Slideshow importiert.
 - Extended Tweets: Unter bestimmten Voraussetzungen können Tweets länger sein als 140 Zeichen. FlypSite nutzt seit einiger Zeit die neuen API-Funktionen und stellt die längeren Tweets vollständig dar.
 - Twolist-Client: Spaltenbreiten können jetzt konfiguriert werden. Mehr "Hidden Treasures" sind hier [dokumentiert](https://docs.google.com/document/d/1niBKY9xldHJJIjMoDzkX2QOyd_LXiHgWPgWpaCOU2wE/).
 
