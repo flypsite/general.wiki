@@ -2,7 +2,7 @@ Unter dem Menüpunkt Clients können Sie die Ausspielung des der HTML-Clients n
 
 Folgende Anpassungen können Sie über die Schalter vornehmen:
 
-![Client-Einstellungen](handbuch/client.jpg)
+![Client-Einstellungen](handbuch/clients.jpg)
 
 1. Hier können Sie den "Default Client" Ihrer FlypSite einstellen. Der "Default Client" ist immer unter der URL https://live.flyp.tv/{owner}/{event}/index.html zu finden. Auch der Link auf dem Eventnamen im FlypSite-backend zeigt stets auf den "Default Client".
 2. Hier können Sie für den TwoList-Client die Überschriften (Reiter) anpassen.
