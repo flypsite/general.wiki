@@ -15,7 +15,7 @@ Bild 1 zeigt den Gesamtaufbau, Bild 2 die Rückseite des Blackmagic Ultrastudio 
 ***Tipp***: Es kann vorkommen, dass die Macbook-Akkus leer sind. In diesem Fall bitte 5 Minuten ans Netzteil hängen und dann lange auf den Einschaltknopf drücken, um den jeweiligen Rechner zu starten.
 
 ![Bild 2](handbuch/sg2.jpg) 
-[größer] (handbuch/sg2.jpg)
+[größer](handbuch/sg2.jpg)
 
 * Blackmagic Ultrastudio 4K mit Strom verbinden.
 * Thunderbolt anschließen (Blitz-Icon)
@@ -32,7 +32,7 @@ Bild 1 zeigt den Gesamtaufbau, Bild 2 die Rückseite des Blackmagic Ultrastudio 
 Alternativ zum Ultrastudio 4K kann ein SDI-Sendebild auch mit den kleinen "Express"-Boxen von Blackmagic ausgegeben werden (nur Fill). Der Rechner-Aufbau entspricht dem bereits gezeigten, die Blackmagic-Box bezieht Strom über das Thunderbolt-Kabel vom Rechner. Da kein Key-Signal ausgegeben wird, ist das Senden von Bauchbinden u.ä. mit diesem Setup nicht möglich.
 
 ![Bild 3](handbuch/sg3.jpg) 
-[größer] (handbuch/sg3.jpg)
+[größer](handbuch/sg3.jpg)
 
 * Thunderbolt an Blackmagic Ultrastudio Express anschließen (Blitz-Icon)
 * SDI-Kabel aus der Senderegie an `SDI Out` (Fill) anschließen.
@@ -66,7 +66,7 @@ Das Homepage-Element aus FlypSite ist eine Browser-Anwendung, die im Browser ins
 Alternativ bieten wir ein Hardware-Setup zur Ausgabe von SDI an, bestehend aus einem fertig konfigurierten Macbook mit HDMI-Ausgang und einem Blackmagic HDMI-SDI-Mini-Converter.
 
 ![Bild 4](handbuch/sg4.jpg) 
-[größer] (handbuch/sg4.jpg)
+[größer](handbuch/sg4.jpg)
 
 * Blackmagic Mini Converter mit Netzteil/Strom verbinden.
 * Macbook mit Mini Converter verbinden (HDMI-Kabel)
