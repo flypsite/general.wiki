@@ -14,6 +14,7 @@ Welcome to the FlypSite wiki!
 * Die FlypSite sagt "Sie", Du willst Deine User aber duzen? [»» So](Client–Strings-anpassen) geht's!
 * Den „Teaser-Client“ anpassen: [»» so](Teaser-Client-anpassen) geht's!
 * In wenigen Schritten zum eigenen FlypSite-Client! Unsere Kurzdoku [»» erklärt's](http://developer.flyp.tv/vienna.html)
+* Responsive Tiles-Client auf eine andere öffentliche Liste umstellen? Einfach in der HTML-Injection des Clients die folgende Zeile einfügen ('out2' ist der Name der gewünschten öffentlichen Liste, hier der Sozialen Ausgangsliste): `<script>ThirdScreenConfig.TETRIS_SOURCE = 'out2';</script>`
 
 ## Milestones in work ##
 
