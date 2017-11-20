@@ -233,10 +233,8 @@ Die Easy FlypSite-Extension erlaubt Ihnen, Webinhalte an ein spezifische FlypSit
 Aus diesem Grund werden folgende Daten in Ihrem Browser gespeichert:
 
 - Ein eventspezifisches FlypSite-Token. Sie erhalten dieses Token, wenn Sie im FlypSite-Backend ein Event auswählen und dann auf das Icon der FlypSite-Extension klicken. Es erlaubt Ihnen in der Folge, Webinhalte an das FlypSite-Backend zu schicken, um dort neue Nachrichten zu erzeugen. Dieses Token wird mit jedem Request der Easy FlypSite-Extension zur Bestimmung des richtigen Events zurückgeschickt.
-- Wenn Sie Facebook-Posts einsammeln wollen: Ein Facebook-OAuth-Token, das wir in einem Anmeldedialog von Ihnen abfragen. Dieses Token wird NICHT an das FlypSite-Backend gesendet.
 
 In folgenden Fällen werden Daten an das FlypSite-Backend übertragen:
-- Wenn Sie das Icon der Easy FlypSite-Extension auf einer Facebook-Seite anklicken: die Extension nutzt das im Browser gespeicherte OAuth-Token, um die Bestandteile des Facebook-Posts zu erhalten, und überträgt nur den Facebook-Post an das FlypSite-Backend.
 - Wenn Sie die Easy FlypSite-Extension per Rechtsklick auf einem Tweet oder per Klick auf das Extension-Icon aktivieren, während Sie auf twitter.com sind: Es wird die Tweet-ID des betreffenden Tweets an das FlypSite-Backend übertragen.
 - Wenn Sie das Icon der FlypSite-Extension auf einer beliebigen anderen Webseite anklicken: Es wird die URL an das FlypSite-Backend übertragen.
 
