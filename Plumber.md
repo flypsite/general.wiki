@@ -50,6 +50,7 @@ Eigenschaften von `message` (r: read, w: write):
 - `layout` (r/w)   - der Nachricht zugewiesenes Layout (CSS-Klasse, z.B. postcard_text)
 - `style` (r/w)    - der Nachricht zugewiesener Stil (CSS-Klasse, z.B. s1-s8, e1-e4)
 - `size` (r/w)     - der Nachricht zugewiesene Basisgröße (CSS-Klasse, z.B. base, double im Classic-Client)
+- `user` (r)       - der User der Nachricht mit den Properties `autopublish`, `handle`, `icon`, `key`, `link`, `name`, `service`, `style`, `uuid` und der Funktion `isNull()`.
 
 ### Praktische Anwendung: #hamburg ###
 
