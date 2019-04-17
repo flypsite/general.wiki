@@ -96,3 +96,14 @@ Ein einfache Filter wie oben soll ebenfalls zentral wirksam sein (kein #berlin, 
 	  }
 	  if (!routed) engine.flush(message, defaultoutput);
 	}
+
+# Beispiel: Email-Filter #
+
+Das folgende Skript für die Nashorn-Engine leitet Emails mit einer Absender-Mailadresse von der Domain viergleicheins.de an den Ausgang OUT1 weiter, alle anderen an den Ausgang OUT2:
+
+	var m = message.user.handle;
+	if (m.match(/\@viergleicheins\.de/gi) == null) {
+	  engine.flush(message, 'OUT2');
+	} else {
+	  engine.flush(message, 'OUT1');
+	}
