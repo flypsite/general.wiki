@@ -1,6 +1,5 @@
 Nachrichten können als Youtube-Playlisten erstellt werden. Was dazu führt das Sie mehrere Youtube-Videos nacheinander automatisch abspielen lassen können.
 Sie benötigen hierfür die Youtube-Playlist-ID, dafür surfen Sie auf youtube.com, starten die gewünschte Playlist und in der URL-Leiste des Browsers nach dem Parameter `&list=` finden Sie die Playlist-ID. Die Playlist-ID **muss mit PL** starten um in diesem Konzept zu funktionieren.
-youtube-PL-id.png
 
 Im FlypSite-Publisher haben wir zwei verschiedene Möglichkeiten:
 
