@@ -1,16 +1,16 @@
 Nachrichten können als Youtube-Playlisten erstellt werden. Was dazu führt das Sie mehrere Youtube-Videos nacheinander automatisch abspielen lassen können.
 Sie benötigen hierfür die Youtube-Playlist-ID, dafür surfen Sie auf youtube.com, starten die gewünschte Playlist und in der URL-Leiste des Browsers nach dem Parameter `&list=` finden Sie die Playlist-ID. Die Playlist-ID **muss mit PL** starten um in diesem Konzept zu funktionieren.
 
-Im FlypSite-Publisher haben wir zwei verschiedene Möglichkeiten:
+## Im FlypSite-Publisher haben wir zwei verschiedene Möglichkeiten:
 
-1. Eine vorhandene Youtube-Nachricht im Publisher modifizieren:
+### 1. Eine vorhandene Youtube-Nachricht im Publisher modifizieren:
 
 > Sie haben im Publisher eine vorhandene Youtube-Nachricht, diese Nachricht bearbeiten mit `Klick auf den Stift` und in das `Feld Info` folgende Zeile eintragen:
 > `mute=1&controls=0&fs=0&autoplay=1&loop=1&list=IHRE_PLAYLIST_ID&listType=playlist&cc_load_policy=1&playsinline=1&showinfo=0`
 > **IHRE_PLAYLIST_ID** mit der gewünschten Youtube-Playlist-ID ersetzen und den Bearbeitungsmodus schließen.
 > Die Erklärung der weiteren Parameter finden Sie weiter unten.
 
-2. Eine neue Nachricht im Publisher erstellen und per Iframe einbinden:
+### 2. Eine neue Nachricht im Publisher erstellen und per Iframe einbinden:
 
 > Im Publisher eine neue Nachricht `New message` erstellen, mit `Klick auf Show more` erscheinen 2 weitere Felder, in das `Feld Link` folgende Zeile eintragen:
 > `https://www.youtube.com/embed?mute=1&controls=0&fs=0&autoplay=1&loop=1&list=IHRE_PLAYLIST_ID&listType=playlist&cc_load_policy=1&playsinline=1&showinfo=0`
@@ -18,7 +18,7 @@ Im FlypSite-Publisher haben wir zwei verschiedene Möglichkeiten:
 
 Weitere Informationen zur Bearbeitung einer Nachricht finden Sie hier: https://github.com/flypsite/general/wiki/Nachrichten-bearbeiten
 
-Youtube-Iframe-Api-Parameter:
+## Youtube-Iframe-Api-Parameter:
 
 Die komplette Auflistung finden Sie unter: https://developers.google.com/youtube/player_parameters
 * `mute` Muss auf 1 gesetzt sein damit Youtube Videos automatisch wiedergeben kann ohne User-Interaktion.
