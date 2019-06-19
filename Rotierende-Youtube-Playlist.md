@@ -24,10 +24,6 @@ Youtube-Iframe-Api-Parameter:
 Die komplette Auflistung finden Sie unter: https://developers.google.com/youtube/player_parameters
 * `mute` Muss auf 1 gesetzt sein damit Youtube Videos automatisch wiedergeben kann ohne User-Interaktion.
 * `controls` Werte: 0, 1 oder 2. Die Standardeinstellung ist 1. Dieser Parameter legt fest, ob die Steuerung des Videoplayers eingeblendet wird. 
-
->*  `controls=0` – Steuerung des Players wird nicht angezeigt. Bei IFrame-Einbettungen wird der Flash Player sofort geladen.
->*  `controls=1` – Steuerung des Players wird angezeigt. Bei IFrame-Einbettungen wird die Steuerung sofort angezeigt, und auch der Flash Player wird sofort geladen.
->*  `controls=2` – Steuerung des Players wird angezeigt. Bei IFrame-Einbettungen wird die Steuerung angezeigt und der Flash Player wird geladen, nachdem der Nutzer die Videowiedergabe gestartet hat.
 * `fs` Werte: 0 oder 1. Der Standardwert ist 1. Diese Einstellung bewirkt, dass die Schaltfläche für den Vollbildmodus angezeigt wird. Wird dieser Parameter hingegen auf 0 gesetzt, wird die Schaltfläche für den Vollbildmodus nicht angezeigt.
 * `autoplay` Werte: 0 oder 1. Die Standardeinstellung ist 0. Legt fest, ob das erste Video automatisch wiedergegeben wird, nachdem der Player geladen wurde. 
 * `loop` Werte: 0 oder 1. Die Standardeinstellung ist 0. Falls der Player zur Wiedergabe eines einzelnen Videos konfiguriert ist, wird dieses Video fortwährend wiederholt, wenn dieser Parameter auf 1 gesetzt wird. Falls es sich um einen Playlist-Player oder einen benutzerdefinierten Player handelt, wird die gesamte Playlist abgespielt und anschließend vollständig wiederholt.
