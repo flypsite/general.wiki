@@ -18,7 +18,7 @@ Sie benötigen hierfür die Youtube-Playlist-ID, dafür surfen Sie auf youtube.c
 
 ## Youtube-Playlist mit Video-IDs erstellen
 Eine Playlist lässt sich auch mit einzelnen Youtube-Video-IDs erstellen. Die Youtube-Nachricht im Publisher bearbeiten mit `Klick auf den Stift` und in das `Feld Info` folgende Zeile eintragen:
-mute=1&controls=1&fs=1&autoplay=1&loop=1&playlist=VIDEO_ID,VIDEO_ID&listType=playlist&cc_load_policy=1&playsinline=1&showinfo=0 Dem Parameter `playlist=` werden die Youtube-Video-IDs übergeben, einfach die IDs Komma getrennt auflisten.
+`mute=1&controls=1&fs=1&autoplay=1&loop=1&playlist=VIDEO_ID,VIDEO_ID&listType=playlist&cc_load_policy=1&playsinline=1&showinfo=0` Dem Parameter `playlist=` werden die Youtube-Video-IDs übergeben, einfach die IDs Komma getrennt auflisten.
 Funktioniert mit Möglichkeit 1 und 2.
 
 Weitere Informationen zur Bearbeitung einer Nachricht finden Sie hier: https://github.com/flypsite/general/wiki/Nachrichten-bearbeiten
