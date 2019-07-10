@@ -25,6 +25,7 @@ Funktioniert mit Möglichkeit 1 und 2.
 Eine Playlist lässt sich auch anhand einer Suche auf Youtube erstellen. Die Youtube-Nachricht im Publisher bearbeiten mit `Klick auf den Stift` und in das `Feld Info` folgende Zeile eintragen:
 `mute=1&cc_load_policy=1&controls=1&fs=1&autoplay=1&loop=1&playsinline=1&showinfo=0&listType=search&list=SUCHE` Dem Parameter `list=` wird der Suchbegriff übergeben, bei einer Hashtag-Suche den Hashtag encodieren (%23). 
 Beispiel für den Suchbegriff:
+
 `&listType=search&list=tetris` (Playlist anhand einer Suche auf Youtube mit **tetris**)
 `&listType=search&list=%23tetris` (Playlist anhand einer Suche auf Youtube mit **#tetris**)
 Funktioniert mit Möglichkeit 1 und 2.
