@@ -21,7 +21,7 @@ Eine Playlist lässt sich auch mit einzelnen Youtube-Video-IDs erstellen. Die Yo
 `mute=1&controls=1&fs=1&autoplay=1&loop=1&playlist=VIDEO_ID,VIDEO_ID&listType=playlist&cc_load_policy=1&playsinline=1&showinfo=0` Dem Parameter `playlist=` werden die Youtube-Video-IDs übergeben, einfach die IDs Komma getrennt auflisten.
 Funktioniert mit Möglichkeit 1 und 2.
 
-## Youtube-Playlist mit Suchbegriffen erstellen
+## Youtube-Playlist mit Suchbegriff erstellen
 **Bitte beachten**\
 Bei dieser Methode bekommen Sie Ergebnisse die personalisiert sind von Google. Auch die Besucher Ihrer FlypSite würden somit personalisierte Ergebnisse bekommen.
 
