@@ -15,7 +15,7 @@ Welcome to the FlypSite wiki!
 * Den „Teaser-Client“ anpassen: [»» so](Teaser-Client-anpassen) geht's!
 * In wenigen Schritten zum eigenen FlypSite-Client! Unsere Kurzdoku [»» erklärt's](http://developer.flyp.tv/vienna.html)
 * Responsive Tiles-Client auf eine andere öffentliche Liste umstellen? Einfach in der HTML-Injection des Clients die folgende Zeile einfügen ('out2' ist der Name der gewünschten öffentlichen Liste, hier der Sozialen Ausgangsliste): `<script>ThirdScreenConfig.TETRIS_SOURCE = 'out2';</script>`
-
+* Eine Youtube-Playlist in FlypSite abspielen, [so geht´s](Youtube-Playlist-einbinden-und-abspielen)
 ## Milestones in work ##
 
 sh. [Release-Notes](Release-Notes)
