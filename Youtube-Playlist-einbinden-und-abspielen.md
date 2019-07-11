@@ -6,14 +6,14 @@ Sie benötigen hierfür die Youtube-Playlist-ID, dafür surfen Sie auf youtube.c
 ### 1. Eine vorhandene Youtube-Nachricht im Publisher modifizieren:
 
 > Sie haben im Publisher eine vorhandene Youtube-Nachricht, diese Nachricht bearbeiten mit `Klick auf den Stift` und in das `Feld Info` folgende Zeile eintragen:
-> `mute=1&controls=0&fs=0&autoplay=1&loop=1&list=IHRE_PLAYLIST_ID&listType=playlist&cc_load_policy=1&playsinline=1&showinfo=0`
+> `mute=1&controls=1&fs=1&autoplay=1&loop=1&list=IHRE_PLAYLIST_ID&listType=playlist&cc_load_policy=1&playsinline=1&showinfo=0`
 > **IHRE_PLAYLIST_ID** mit der gewünschten Youtube-Playlist-ID ersetzen und den Bearbeitungsmodus schließen.
 > Die Erklärung der weiteren Parameter finden Sie weiter unten.
 
 ### 2. Eine neue Nachricht im Publisher erstellen und per Iframe einbinden:
 
 > Im Publisher eine neue Nachricht `New message` erstellen, mit `Klick auf Show more` erscheinen 2 weitere Felder, in das `Feld Link` folgende Zeile eintragen:
-> `https://www.youtube.com/embed?mute=1&controls=0&fs=0&autoplay=1&loop=1&list=IHRE_PLAYLIST_ID&listType=playlist&cc_load_policy=1&playsinline=1&showinfo=0`
+> `https://www.youtube.com/embed?mute=1&controls=1&fs=1&autoplay=1&loop=1&list=IHRE_PLAYLIST_ID&listType=playlist&cc_load_policy=1&playsinline=1&showinfo=0`
 > **IHRE_PLAYLIST_ID** mit der gewünschten Youtube-Playlist-ID ersetzen, das `Layout auf iframe` setzen und die Nachricht erstellen lassen mit Klick auf den Pfeil nach unten.
 
 ## Youtube-Playlist mit Video-IDs erstellen
