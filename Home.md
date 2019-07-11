@@ -1,7 +1,6 @@
 Welcome to the FlypSite wiki!
 
 ## Aktuelle Infos ##
-* Die [Release-Notes](Release-Notes) sind aktualisiert!
 * [Bildauslieferung über HTTPS](Cloudfront-Auslieferung) seit 21.05.2015
 * [Das Media-Objekt](media) defined
 
@@ -17,5 +16,3 @@ Welcome to the FlypSite wiki!
 * Responsive Tiles-Client auf eine andere öffentliche Liste umstellen? Einfach in der HTML-Injection des Clients die folgende Zeile einfügen ('out2' ist der Name der gewünschten öffentlichen Liste, hier der Sozialen Ausgangsliste): `<script>ThirdScreenConfig.TETRIS_SOURCE = 'out2';</script>`
 * Eine Youtube-Playlist in FlypSite abspielen, [so geht´s](Youtube-Playlist-einbinden-und-abspielen)
 ## Milestones in work ##
-
-sh. [Release-Notes](Release-Notes)
